@@ -1,7 +1,7 @@
 SUMMARY
 1. [Home](https://github.com/yuryalencar/YTL/wiki#todo)
-2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home#systematic-mapping-study)
-   - [Review SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home)
+2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home)
+   - [Review SMS](https://github.com/yuryalencar/YTL/wiki/Review---SMS)
    - [Planning](https://github.com/yuryalencar/YTL/wiki/Planning)
      - [Protocol](https://github.com/yuryalencar/YTL/wiki/Planning#protocol)
      - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Planning#quality-assessment-checklist)
