@@ -1,4 +1,4 @@
-# Review Details
+# Mapping Details
 ***
 ## Title: DSLs for functional tests
 
