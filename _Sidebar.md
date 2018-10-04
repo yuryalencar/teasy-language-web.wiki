@@ -1,7 +1,18 @@
 SUMMARY
 1. [Home](https://github.com/yuryalencar/YTL/wiki#todo)
-2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home#todo)
-   - [Review SMS](https://github.com/yuryalencar/YTL/wiki/Review---SMS#review-details)
+2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home#systematic-mapping-study)
+   - [Review SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home)
+   - [Planning](https://github.com/yuryalencar/YTL/wiki/Planning)
+     - [Protocol](https://github.com/yuryalencar/YTL/wiki/Planning#protocol)
+     - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Planning#quality-assessment-checklist)
+     - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Planning#data-extraction-form)
+   - [Conducting](https://github.com/yuryalencar/YTL/wiki/Conducting)
+     - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Conducting#search-strings)
+     - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Conducting#import-studies)
+     - [Study Selection](https://github.com/yuryalencar/YTL/wiki/Conducting#study-selection)
+     - [Quality Assessment](https://github.com/yuryalencar/YTL/wiki/Conducting#quality-assessment)
+     - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Conducting#data-extraction)
+     - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Conducting#data-analysis)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
