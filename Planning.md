@@ -52,7 +52,7 @@ This Systematic Mapping is intended to map the features of DSLs
 | IC01 | Papers should contain in the title or abstract one of the terms related to the specific domain language and functional software tests based on models. |
 | IC02 | Papers should contain some assessment related to the application of DSL. |
 
-| ID | Inclusion Criteria |
+| ID | Exclusion Criteria |
 | ------------- | ------------- |
 | EC01 | Papers should be written in English. |
 | EC02 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
