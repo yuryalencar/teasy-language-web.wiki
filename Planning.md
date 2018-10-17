@@ -36,22 +36,24 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 | Name Source | URL | Search String | Quantidade de Artigos Retornados
 | ------------- | ------------- | ------------- | ------------- |
-| ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 12 Resultados |
-| IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*")) | 339 Resultados |
+| ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 12 |
+| IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*")) | 339 |
 | Science Direct | http://www.sciencedirect.com | @TODO | ------------- |
-| Scopus | http://www.scopus.com | TITLE-ABS-KEY((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) AND (LIMIT-TO (SUBJAREA, "COMP")) AND (LIMIT-TO(LANGUAGE, "English")) | 28 Resultados |
-| Springer Link | http://link.springer.com | ((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 268 Resultados |
+| Scopus | http://www.scopus.com | TITLE-ABS-KEY((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) AND (LIMIT-TO (SUBJAREA, "COMP")) AND (LIMIT-TO(LANGUAGE, "English")) | 28 |
+| Springer Link | http://link.springer.com | ((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 268 |
 
 #### Selection Criteria
 | ID | Inclusion Criteria |
 | ------------- | ------------- |
-| IC01 | The article should explicitly present a DSL for functional testing. |
-| IC02 | Papers should contain some assessment related to the application of DSL. |
+| IC01 | The primary study should explicitly propose a DSL for functional testing. |
+| IC02 | The secondary study should explicitly present the use of a DSL for functional tests. |
 
 | ID | Exclusion Criteria |
 | ------------- | ------------- |
 | EC01 | Articles written in languages ​​other than English. |
-| EC02 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
+| EC02 | Studies that present a portion of the DSL for functional testing only for some study in which the main objective is not the use of DSL. |
+| EC03 | Secondary studies that do not contain some type of evaluation and do not contain some type of analysis, showing the results achieved. |
+| EC04 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
 
 ### Quality Assessment Checklist
 ***
