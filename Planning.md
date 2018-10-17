@@ -38,13 +38,13 @@ This Systematic Mapping is intended to map the features of DSLs
 | ------------- |
 | ("Domain-Specific" OR "Domain Specific" OR "DSL " OR "DSML" OR "Functional " OR "Automation" OR "Black box" OR "Black-box" OR "Regression " OR "Language " OR "ADL " OR "Architectural Definition Language" OR " Architectural Description Language" OR "Metamodel " OR "Modeling " OR "Modelling " OR "U2TP " OR "UML " OR "UML Profile" OR "Unified Modeling Language" OR "Model-Based Test" OR "MBT" OR "Software " OR "App " OR "Application " OR "Design" OR "Model " OR "System " OR "Test " OR "Testing") |
 
-| Name Source | URL | Search String |
-| ------------- | ------------- | ------------- |
-| ACM Digital Library | http://portal.acm.org | @TODO |
-| IEEE Digital Library | http://ieeexplore.ieee.org | @TODO |
-| Science Direct | http://www.sciencedirect.com | @TODO |
-| Scopus | http://www.scopus.com | @TODO |
-| Springer Link | http://link.springer.com | @TODO |
+| Name Source | URL | Search String | Quantidade de Artigos Retornados
+| ------------- | ------------- | ------------- | ------------- |
+| ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("functional test*" OR "black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 12 Resultados |
+| IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*")) | 339 Resultados |
+| Science Direct | http://www.sciencedirect.com | @TODO | ------------- |
+| Scopus | http://www.scopus.com | TITLE-ABS-KEY((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("functional test*" OR "black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) AND (LIMIT-TO (SUBJAREA, "COMP")) AND (LIMIT-TO(LANGUAGE, "English")) | 28 Resultados |
+| Springer Link | http://link.springer.com | ((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("functional test*" OR "black box test*" OR "black-box test*" OR "functional test*" OR "regression test*")) | 268 Resultados |
 
 #### Selection Criteria
 | ID | Inclusion Criteria |
