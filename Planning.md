@@ -50,7 +50,7 @@ This Systematic Mapping is intended to map the features of DSLs
 
 | ID | Exclusion Criteria |
 | ------------- | ------------- |
-| EC01 | Papers should be written in English. |
+| EC01 | Articles written in languages ​​other than English. |
 | EC02 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
 
 ### Quality Assessment Checklist
