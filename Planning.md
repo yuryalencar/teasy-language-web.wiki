@@ -25,18 +25,14 @@ This Systematic Mapping is intended to map the features of DSLs
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
-| Domain-Specific  | Domain Specific, DSL, DSML | Intervention |
-| Functional | Automation, Black box, Black-box, Regression | Intervention |
-| Language | ADL, Architectural Definition Language, Architectural Description Language, Metamodel, Modeling, Modelling, U2TP, UML, UML Profile, Unified Modeling Language | Intervention |
-| Model-Based Test | MBT | Intervention |
-| Software | App, Application, Design, Model, System | Intervention |
-| Test | Testing | Intervention |
+| Domain-Specific Language | domain specific language, domain-specific-language, domain specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Intervention |
+| Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing | Intervention |
 
 #### Search String and Sources
 
 | Base Search String |
 | ------------- |
-| ("Domain-Specific" OR "Domain Specific" OR "DSL " OR "DSML" OR "Functional " OR "Automation" OR "Black box" OR "Black-box" OR "Regression " OR "Language " OR "ADL " OR "Architectural Definition Language" OR " Architectural Description Language" OR "Metamodel " OR "Modeling " OR "Modelling " OR "U2TP " OR "UML " OR "UML Profile" OR "Unified Modeling Language" OR "Model-Based Test" OR "MBT" OR "Software " OR "App " OR "Application " OR "Design" OR "Model " OR "System " OR "Test " OR "Testing") |
+| ("domain-specific language" OR "domain specific language" OR "domain-specific-language" OR "domain specific modeling language" OR "domain-specific modeling language" OR "domain-specific-modeling language" OR "domain-specific-modeling-language" OR "DSL " OR "DSML") AND ("functional testing" OR "black box test" OR "black-box test" OR "black box testing" OR "black-box testing" OR "functional test" OR "regression test" OR "regression testing") |
 
 | Name Source | URL | Search String | Quantidade de Artigos Retornados
 | ------------- | ------------- | ------------- | ------------- |
