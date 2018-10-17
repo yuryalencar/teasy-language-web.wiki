@@ -2,7 +2,7 @@
 ***
 
 #### Objectives
-This Systematic Mapping is intended to map the features of DSLs
+This Systematic Mapping is intended to map the DSLs to functional tests and their features.
 
 #### PICOC
 * **Population:** The population of this SMS is Industry and Academic
@@ -25,7 +25,7 @@ This Systematic Mapping is intended to map the features of DSLs
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
-| Domain-Specific Language | domain specific language, domain-specific-language, domain specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Intervention |
+| Domain-Specific Language | domain specific language, domain-specific-language, domain specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Outcome|
 | Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing | Intervention |
 
 #### Search String and Sources
