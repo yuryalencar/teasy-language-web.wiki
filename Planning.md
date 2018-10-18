@@ -46,17 +46,20 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | ID | Inclusion Criteria |
 | ------------- | ------------- |
 | IC01 | The primary study should explicitly propose a DSL for functional testing. |
-| IC02 | The secondary study should explicitly present the use of a DSL for functional tests. |
+| IC02 | The primary study should explicitly present the use of a DSL for functional tests. |
 
 | ID | Exclusion Criteria |
 | ------------- | ------------- |
 | EC01 | Articles written in languages ​​other than English. |
 | EC02 | Studies that present a portion of the DSL for functional testing only for some study in which the main objective is not the use of DSL. |
-| EC03 | Secondary studies that do not contain some type of evaluation and do not contain some type of analysis, showing the results achieved. |
-| EC04 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
 
 ### Quality Assessment Checklist
 ***
+| ID | Quality Assessment |
+| ------------- | ------------- |
+| QA01 | Primary studies that do not contain some type of evaluation and do not contain some type of analysis, showing the results achieved. |
+| QA02 | Works whose content does not present a DSL for functional tests on the form of metamodel or conceptual demonstration. |
+
 
 ### Data Extraction Form
 ***
