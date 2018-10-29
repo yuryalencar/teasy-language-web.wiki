@@ -20,7 +20,6 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * In case of sequence generation of functional tests, what are the methods or techniques implemented by these DSLs? 
 * Can DSL store and import models in which formats? The objective is to verify and classify the mechanisms of interchange of models used (XMI, JSON or other).
 * Which studies present some evaluation using empirical methods? The objective is to verify if there is and the way in which these studies are evaluated.
-* What events / journals have published DSL studies for model-based functional testing? The objective is to map the media adopted by the authors of the research area.
 
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
