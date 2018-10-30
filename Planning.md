@@ -14,11 +14,10 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 #### Research Questions
 1. What are the main features of DSL for functional testing presented?
 2. What technologies were used for the development of DSL functional testing?
-3. What is the percentage coverage of the generated test cases?*
-4. Which method for sequence generation is used?
-5. How are System Under Testing (SUT) related test data being entered into the models?
-6. What is the storage format and model import used by DSL for functional testing?
-7. What are the benefits and problems reported in the DSL for functional testing studies investigated in the functional testing process?
+3. What technique / approach / method does DSL use to ensure coverage of the generated tests?
+4. How are System Under Testing (SUT) related test data being entered into the models?
+5. What is the storage format and model import used by DSL for functional testing?
+6. What are the benefits and problems reported in the DSL for functional testing studies investigated in the functional testing process?
 
 #### Search Strategy
 * For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
@@ -40,7 +39,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 | Name Source | URL | Search String | Quantidade de Artigos Retornados
 | ------------- | ------------- | ------------- | ------------- |
-| ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) | 12 |
+| ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) | 16 |
 | IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*" OR "acceptance test*")) | 341 |
 | Science Direct | http://www.sciencedirect.com | (("domain specific language" OR "domain specific model language" OR "DSL " OR "DSML") AND ("black box test" OR "functional test" OR "regression test" OR "acceptance test")) | 192 |
 | Scopus | http://www.scopus.com | TITLE-ABS-KEY((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) AND (LIMIT-TO (SUBJAREA, "COMP")) AND (LIMIT-TO(LANGUAGE, "English")) | 26 |
@@ -56,9 +55,8 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | ID | Exclusion Criteria |
 | ------------- | ------------- |
 | EC01 | Articles written in languages ​​other than English. |
-| EC02 | Studies that present a portion of the DSL for functional testing only for some study in which the main objective is not the use of DSL. |
-| EC03 | The study does not present a DSL for functional tests or the use of one. |
-| EC04 | Studies that have less than 4 pages. |
+| EC02 | The study does not present a DSL for functional tests or the use of one. |
+| EC03 | Studies that have less than 4 pages. |
 
 ### Quality Assessment Checklist
 ***
@@ -77,6 +75,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | QA09 | Does the study present benefits encountered in using DSL for functional testing purposes? |
 | QA10 | Does the study present DSL for functional tests in the form of a metamodel or conceptual demonstration? |
 | QA11 | Does the study contain any type of assessment and contain some sort of analysis, showing the results achieved? |
+| QA12 | Studies that present a portion of the DSL for functional testing only for some study in which the main objective is not the use of DSL. |
 
 #### Answers
 | Description | Weight |
