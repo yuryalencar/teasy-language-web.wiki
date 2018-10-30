@@ -77,8 +77,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Year of publication | |
 | Time | Time when study took place (rather than date of publication) |
 | Study objective clearly stated? | |
-| Study objective as stated by authors | |
-| Inclusion of sufficient data to assess validity of conclusions? | |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | |
 
 | DSLs for Functional Tests | Notes to reviewer |
 | ------------- | ------------- |
