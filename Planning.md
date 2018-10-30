@@ -5,11 +5,11 @@
 This Systematic Mapping is intended to map the DSLs to functional tests and their features.
 
 #### PICOC
-* **Population:** The population of this SMS is Industry and Academic
-* **Intervention:** The creation and features of DSLs for functional testing
-* **Comparison:** Number of Features in every DSLs*
-* **Outcome:** The set of DSL features and performance of use
-* **Context:** State of art, analyzing industry and academic studies 
+* **Population:** All published articles related to DSL for functional tests
+* **Intervention:** All DSLs for functional tests and their features
+* **Comparison:** Not included
+* **Outcome:** Set of DSLs for functional tests
+* **Context:** State of art, analyzing industry and academic studies* 
 
 #### Research Questions
 * What are the characteristics found in models proposed for modeling the tests in domain-specific languages (DSLs)?
