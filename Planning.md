@@ -12,12 +12,13 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Context:** State of art, analyzing academic studies 
 
 #### Research Questions
-* How are System Under Testing (SUT) related test data being entered into the models?
-* What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
+* What are the main functionalities of DSL for functional testing presented?
 * What technologies were used for the development of DSL?
 * What is the percentage coverage of the generated test cases?
 * Which method for sequence generation is used?
+* How are System Under Testing (SUT) related test data being entered into the models?
 * What is the storage format and model import used by DSL for functional testing?
+* What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
 
 #### Search Strategy
 1. For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
