@@ -12,14 +12,12 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Context:** State of art, analyzing industry and academic studies* 
 
 #### Research Questions
-* What are the characteristics found in models proposed for modeling the tests in domain-specific languages (DSLs)?
-* How are test data related to System Under Testing (SUT) being inserted into models?
-* What are the benefits and problems reported in DSL studies investigated in the functional testing process?
+* How are System Under Testing (SUT) related test data being entered into the models?
+* What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
 * What technologies were used for the development of DSL?
-* In case of case generation / functional test scripts, what are the methods or techniques used? The objective is to establish a quantitative mapping by method or test technique employed.	
-* In case of sequence generation of functional tests, what are the methods or techniques implemented by these DSLs? 
-* Can DSL store and import models in which formats? The objective is to verify and classify the mechanisms of interchange of models used (XMI, JSON or other).
-* Which studies present some evaluation using empirical methods? The objective is to verify if there is and the way in which these studies are evaluated.
+* What is the percentage coverage of the generated test cases?
+* Which method for sequence generation is used?
+* Can DSL store and import models in what formats?
 
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
