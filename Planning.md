@@ -13,12 +13,12 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 #### Research Questions
 1. What are the main features of DSL for functional testing presented?
-2. What technologies were used for the development of DSL?
-3. What is the percentage coverage of the generated test cases?
+2. What technologies were used for the development of DSL functional testing?
+3. What is the percentage coverage of the generated test cases?*
 4. Which method for sequence generation is used?
 5. How are System Under Testing (SUT) related test data being entered into the models?
 6. What is the storage format and model import used by DSL for functional testing?
-7. What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
+7. What are the benefits and problems reported in the DSL for functional testing studies investigated in the functional testing process?
 
 #### Search Strategy
 * For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
