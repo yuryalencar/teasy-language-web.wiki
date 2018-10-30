@@ -22,7 +22,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 #### Search Strategy
 * For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
-* For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study has an exclusion criterion, it will be removed from the selection.
+* For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study meet an exclusion criterion, it will be removed from the selection.
 * Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
 * Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
 
