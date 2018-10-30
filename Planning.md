@@ -73,7 +73,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Study objective as stated by authors | |
 | Inclusion of sufficient data to assess validity of conclusions? | |
 
-| DSLs for Functional Tests | |
+| DSLs for Functional Tests | Notes to reviewer |
 | ------------- | ------------- |
 | DSL Domain |  |
 | Technologies used |  |
