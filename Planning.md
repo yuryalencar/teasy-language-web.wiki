@@ -20,7 +20,10 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * What is the storage format and model import used by DSL for functional testing?
 
 #### Search Strategy
-@TODO
+1. For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
+2. For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study has an exclusion criterion, it will be removed from the selection.
+3. Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
+4. Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
 
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
