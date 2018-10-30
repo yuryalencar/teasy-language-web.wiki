@@ -19,6 +19,9 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * Which method for sequence generation is used?
 * What is the storage format and model import used by DSL for functional testing?
 
+#### Search Strategy
+@TODO
+
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
