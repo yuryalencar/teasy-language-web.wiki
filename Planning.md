@@ -75,8 +75,17 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 | DSLs for Functional Tests | |
 | ------------- | ------------- |
+| DSL Domain |  |
 | Technologies used |  |
-| Coverage of test cases |  |
+| Coverage of test cases | What is the coverage rate of DSL testing. |
 | Benefits in use |  |
 | Problems in use |  |
+| Storage format |  |
+| Export format |  |
+| Features |  |
+| Supports drag in drop tests? |  |
+| How to Create Test Cases |  |
+| Is a textual or graphical DSL |  |
+| Number of errors found |  |
+| Used in large projects |  |
 
