@@ -16,7 +16,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 2. What technologies were used for the development of DSL functional testing?
 3. What technique / approach / method does DSL use to ensure coverage of the generated tests?
 4. How are System Under Testing (SUT) related test data being entered into the models?
-5. What is the storage format and model import used by DSL for functional testing?
+5. What is the import format and model import used by DSL for functional testing?
 6. What are the benefits and problems reported in the DSL for functional testing studies investigated in the functional testing process?
 
 #### Search Strategy
@@ -102,7 +102,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Coverage of test cases | What is the coverage rate of DSL testing. |
 | Benefits in use |  |
 | Problems in use |  |
-| Storage format |  |
+| Import format |  |
 | Export format |  |
 | Features |  |
 | Supports drag in drop tests? |  |
