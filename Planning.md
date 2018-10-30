@@ -12,19 +12,19 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Context:** State of art, analyzing academic studies 
 
 #### Research Questions
-* What are the main features of DSL for functional testing presented?
-* What technologies were used for the development of DSL?
-* What is the percentage coverage of the generated test cases?
-* Which method for sequence generation is used?
-* How are System Under Testing (SUT) related test data being entered into the models?
-* What is the storage format and model import used by DSL for functional testing?
-* What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
+1. What are the main features of DSL for functional testing presented?
+2. What technologies were used for the development of DSL?
+3. What is the percentage coverage of the generated test cases?
+4. Which method for sequence generation is used?
+5. How are System Under Testing (SUT) related test data being entered into the models?
+6. What is the storage format and model import used by DSL for functional testing?
+7. What are the benefits and problems reported in the DSL studies investigated in the functional testing process?
 
 #### Search Strategy
-1. For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
-2. For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study has an exclusion criterion, it will be removed from the selection.
-3. Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
-4. Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
+* For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
+* For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study has an exclusion criterion, it will be removed from the selection.
+* Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
+* Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
 
 #### Keywords and Synonyms
 | Keyword | Synonyms | Related to |
