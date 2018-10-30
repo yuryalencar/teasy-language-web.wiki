@@ -12,7 +12,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Context:** State of art, analyzing academic studies 
 
 #### Research Questions
-* What are the main functionalities of DSL for functional testing presented?
+* What are the main features of DSL for functional testing presented?
 * What technologies were used for the development of DSL?
 * What is the percentage coverage of the generated test cases?
 * Which method for sequence generation is used?
