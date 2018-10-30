@@ -56,9 +56,27 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 ***
 | ID | Quality Assessment |
 | ------------- | ------------- |
-| QA01 | Primary studies that do not contain some type of evaluation and do not contain some type of analysis, showing the results achieved. |
+| QA01 | Primary studies that contain some type of evaluation and contain some type of analysis, showing the results achieved. |
 | QA02 | Works whose content presents a DSL for functional tests in the form of a metamodel or conceptual demonstration. |
 
 
 ### Data Extraction Form
 ***
+
+| Data to be extracted | Notes to reviewer |
+| ------------- | ------------- |
+| Title of study |  |
+| Author | |
+| Year of publication | |
+| Time | Time when study took place (rather than date of publication) |
+| Study objective clearly stated? | |
+| Study objective as stated by authors | |
+| Inclusion of sufficient data to assess validity of conclusions? | |
+
+| DSLs for Functional Tests | |
+| ------------- | ------------- |
+| Technologies used |  |
+| Coverage of test cases |  |
+| Benefits in use |  |
+| Problems in use |  |
+
