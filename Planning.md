@@ -88,26 +88,25 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 | Data to be extracted | Notes to reviewer |
 | ------------- | ------------- |
-| Title of study |  |
-| Author | |
-| Year of publication | |
-| Time | Time when study took place (rather than date of publication) |
-| Study objective clearly stated? | |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | |
+| Title of study | String Field |
+| Authors | String Field |
+| Year of publication | Date Field |
+| Time | String Field - Time when study took place (rather than date of publication) |
+| Study objective clearly stated? | Boolean Field |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | String Field |
 
 | DSLs for Functional Tests | Notes to reviewer |
 | ------------- | ------------- |
-| DSL Domain |  |
-| Technologies used |  |
-| Coverage of test cases | What is the coverage rate of DSL testing. |
-| Benefits in use |  |
-| Problems in use |  |
-| Import format |  |
-| Export format |  |
-| Features |  |
-| Supports drag in drop tests? |  |
-| How to Create Test Cases |  |
-| Is a textual or graphical DSL |  |
-| Number of errors found |  |
-| Used in large projects |  |
+| DSL Domain | String Field |
+| Technologies used in development | String Field |
+| Technique / approach / method to ensure coverage of test cases | String Field |
+| Benefits in using DSL	 | String Field |
+| Problems in using DSL	 | String Field |
+| Models format to import | String Field |
+| Models format to export | String Field |
+| DSL Features | String Field |
+| How to enter SUT data in models ? | String Field |
+| Is a textual or graphical DSL | String Field |
+| Number of errors found related to an example system | Integer Field |
+| Used in large projects | Boolean Field |
 
