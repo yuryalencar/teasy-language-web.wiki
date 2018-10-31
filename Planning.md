@@ -64,18 +64,9 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 #### Questions
 | ID | Quality Assessment |
 | ------------- | ------------- |
-| QA01 | Does the study present the main functionalities of DSL functional testing? |
-| QA02 | Does the study outline which technologies were used to create DSLs for functional tests? |
-| QA03 | Does the study present any metrics or data related to the coverage of the DSL-generated test cases of functional tests? |
-| QA04 | The study shows which method used to generate the sequence of test cases used? |
-| QA05 | Does the study show how to enter SUT data into DSL for functional testing? |
-| QA06 | Does the study present the importformat of the models created for the creation of the tests? |
-| QA07 | Does the study present the export format of the models created for the creation of the tests? |
-| QA08 | Does the study present problems encountered in using DSL for functional testing purposes? |
-| QA09 | Does the study present benefits encountered in using DSL for functional testing purposes? |
-| QA10 | Does the study present DSL for functional tests in the form of a metamodel or conceptual demonstration? |
-| QA11 | Does the study contain any type of assessment and contain some sort of analysis, showing the results achieved? |
-| QA12 | The studies only present a portion of the DSL for functional testing, however the main objective is not to use DSL? |
+| QA01 | The study present the DSL features ? |
+| QA02 | The study present how the System Under Testing (SUT) data are represented in the models? |
+| QA03 | The study present in which domains the DSL generated scripts can be applied? |
 
 #### Answers
 | Description | Weight |
