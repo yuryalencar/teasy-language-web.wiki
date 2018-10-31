@@ -95,18 +95,18 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Study objective clearly stated? | Boolean Field |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | String Field |
 
-| DSLs for Functional Tests | Notes to reviewer |
-| ------------- | ------------- |
-| DSL Domain | String Field |
-| Technologies used in development | String Field |
-| Technique / approach / method to ensure coverage of test cases | String Field |
-| Benefits in using DSL	 | String Field |
-| Problems in using DSL	 | String Field |
-| Models format to import | String Field |
-| Models format to export | String Field |
-| DSL Features | String Field |
-| How to enter SUT data in models ? | String Field |
-| Is a textual or graphical DSL | String Field |
-| Number of errors found related to an example system | Integer Field |
-| Used in large projects | Boolean Field |
+| Question | DSLs for Functional Tests | Notes to reviewer |
+|  | ------------- | ------------- |
+|  | DSL Domain | String Field |
+|  | Technologies used in development | String Field |
+|  | Technique / approach / method to ensure coverage of test cases | String Field |
+|  | Benefits in using DSL	 | String Field |
+|  | Problems in using DSL	 | String Field |
+|  | Models format to import | String Field |
+|  | Models format to export | String Field |
+|  | DSL Features | String Field |
+|  | How to enter SUT data in models ? | String Field |
+|  | Is a textual or graphical DSL | String Field |
+|  | Number of errors found related to an example system | Integer Field |
+|  | Used in large projects | Boolean Field |
 
