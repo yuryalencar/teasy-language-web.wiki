@@ -21,6 +21,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | RQ05 | How are System Under Testing (SUT) related test data being entered into the models? |
 | RQ06 | What is the import format and model import used by DSL for functional testing? |
 | RQ07 | What are the benefits, drawbacks and trends related to functional testing DSL? |
+| RQ08 | What type of DSL? (Graphical or Textual) |
 
 #### Search Strategy
 * For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
@@ -103,10 +104,10 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | RQ01 | DSL Domain | String Field |
 | RQ03 | Technologies used in development | String Field |
 | RQ04 | Technique / approach / method to ensure coverage of test cases | String Field |
-|  | Benefits in using DSL	 | String Field |
-|  | Problems in using DSL	 | String Field |
-|  | Models format to import | String Field |
-|  | Models format to export | String Field |
-|  | DSL Features | String Field |
-|  | How to enter SUT data in models ? | String Field |
-|  | Is a textual or graphical DSL | String Field |
+| RQ07 | Benefits in using DSL	 | String Field |
+| RQ07 | Drawbacks in using DSL	 | String Field |
+| RQ06 | Models format to import | String Field |
+| RQ06 | Models format to export | String Field |
+| RQ02 | DSL Features | String Field |
+| RQ05 | How to enter SUT data in models ? | String Field |
+| RQ08 | Is a textual or graphical DSL | String Field |
