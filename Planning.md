@@ -89,8 +89,8 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 | Question | DSLs for Functional Tests | Notes to reviewer |
 | -------- | ------------- | ------------- |
-| RQ01 | DSL Domain | String Field |
-| RQ03 | Technologies used in development | String Field |
+| RQ01 | Domain for which DSL generates test scripts | String Field |
+| RQ03 | What technologies and notations were used to develop DSL? | String Field |
 | RQ04 | Technique / approach / method to ensure coverage of test cases | String Field |
 | RQ07 | Benefits in using DSL	 | String Field |
 | RQ07 | Drawbacks in using DSL	 | String Field |
