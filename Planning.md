@@ -18,7 +18,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | RQ02 | What are the DSL features? |
 | RQ03 | What technologies and notation were used for the development of DSL functional testing? |
 | RQ04 | What technique / approach / method does DSL use to ensure coverage of the generated tests? |
-| RQ05 | How System Under Testing (SUT) data are represented into the models? |
+| RQ05 | How System Under Testing (SUT) input data are represented into the models? |
 | RQ06 | What are the benefits, drawbacks and trends related to the use of DSL for functional testing? |
 
 #### Search Strategy
@@ -64,9 +64,9 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 #### Questions
 | ID | Quality Assessment |
 | ------------- | ------------- |
-| QA01 | The study present the DSL features ? |
+| QA01 | The study present the DSL main features ? |
 | QA02 | The study present in which domains the DSL generated scripts can be applied? |
-| QA03 | The study present how the System Under Testing (SUT) data are represented in the models? |
+| QA03 | The study present how the System Under Testing (SUT) input data are represented in the models? |
 | QA04 | The study present a DSL in a metamodel or conceptual model format? |
 
 #### Answers
