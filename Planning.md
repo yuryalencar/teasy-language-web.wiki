@@ -65,8 +65,9 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | ID | Quality Assessment |
 | ------------- | ------------- |
 | QA01 | The study present the DSL features ? |
-| QA02 | The study present how the System Under Testing (SUT) data are represented in the models? |
-| QA03 | The study present in which domains the DSL generated scripts can be applied? |
+| QA02 | The study present in which domains the DSL generated scripts can be applied? |
+| QA03 | The study present how the System Under Testing (SUT) data are represented in the models? |
+| QA04 | The study present a DSL in a metamodel or conceptual model format? |
 
 #### Answers
 | Description | Weight |
