@@ -14,15 +14,15 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 #### Research Questions
 | ID | Research Question |
 | ------------- | ------------- |
-| RQ01 | In which domains the DSL generated scripts can be applied? |
-| RQ02 | What are the DSL features? |
+| RQ01 | The reported DSL products (e.g., generated scripts and models) are applied to which domains? |
+| RQ02 | What are the DSL features (structural and behavioural)? |
 | RQ03 | What technologies and notation were used for the development of DSL functional testing? |
 | RQ04 | What technique / approach / method does DSL use to ensure coverage of the generated tests? |
 | RQ05 | How System Under Testing (SUT) input data are represented into the models? |
 | RQ06 | What are the benefits, drawbacks and trends related to the use of DSL for functional testing? |
 
 #### Search Strategy
-* For the inclusion or exclusion of articles, the titles and abstracts are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
+* For the inclusion or exclusion of articles, the titles, abstracts and introduction are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
 * For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study meet an exclusion criterion, it will be removed from the selection.
 * Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
 * Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
@@ -42,7 +42,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Name Source | URL | Search String | Quantidade de Artigos Retornados
 | ------------- | ------------- | ------------- | ------------- |
 | ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) | 16 |
-| IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*" OR "acceptance test*")) | 440 |
+| IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*" OR "acceptance test*")) | 442 |
 | Science Direct | http://www.sciencedirect.com | (("domain specific language" OR "domain specific model language" OR "DSL " OR "DSML") AND ("black box test" OR "functional test" OR "regression test" OR "acceptance test")) | 225 |
 | Scopus | http://www.scopus.com | TITLE-ABS-KEY((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) AND (LIMIT-TO (SUBJAREA, "COMP")) AND (LIMIT-TO(LANGUAGE, "English")) | 33 |
 | Springer Link | http://link.springer.com | ((dsl OR dsml OR "domain specific language" OR "domain-specific language" OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) | 335 |
