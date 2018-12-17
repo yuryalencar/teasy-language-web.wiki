@@ -39,7 +39,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | ------------- |
 | ("domain-specific language" OR "domain specific language" OR "domain-specific-language" OR "domain specific modeling language" OR "domain-specific modeling language" OR "domain-specific-modeling language" OR "domain-specific-modeling-language" OR "DSL " OR "DSML") AND ("functional testing" OR "black box test" OR "black-box test" OR "black box testing" OR "black-box testing" OR "functional test" OR "regression test" OR "regression testing" OR "acceptance test" OR "acceptance testing") |
 
-| Name Source | URL | Search String | Quantidade de Artigos Retornados
+|Source Name | URL | Search String | Number of Studies Returned
 | ------------- | ------------- | ------------- | ------------- |
 | ACM Digital Library | http://portal.acm.org | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) | 16 |
 | IEEE Digital Library | http://ieeexplore.ieee.org | ((dsl OR dsml OR "domain specific language" OR "domain specific model* language") AND ("functional test*" OR "black box test*" OR "regression test*" OR "acceptance test*")) | 442 |
