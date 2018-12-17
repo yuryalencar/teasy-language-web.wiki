@@ -84,7 +84,6 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Title of study | String Field |
 | Authors | String Field |
 | Year of publication | Date Field |
-| Time | String Field - Time when study took place (rather than date of publication) |
 | Study objective clearly stated? | Boolean Field |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | String Field |
 
