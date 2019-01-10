@@ -1,6 +1,6 @@
 SUMMARY
 1. [Home](https://github.com/yuryalencar/YTL/wiki#todo)
-2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/SMS-Home)
+2. [Home SMS](https://github.com/yuryalencar/YTL/wiki/Home-SMS)
    - [Systematic Mapping Study](https://github.com/yuryalencar/YTL/wiki/Systematic-Mapping-Study)
    - [Planning](https://github.com/yuryalencar/YTL/wiki/Planning)
      - [Protocol](https://github.com/yuryalencar/YTL/wiki/Planning#protocol)
