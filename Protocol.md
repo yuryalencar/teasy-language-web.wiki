@@ -30,11 +30,13 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | Domain-Specific Language | domain specific language, domain-specific-language, domain specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Outcome|
 | Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing | Intervention |
 
-#### Search String and Sources
+#### Search String
 
 | Base Search String |
 | ------------- |
 | ("domain-specific language" OR "domain specific language" OR "domain-specific-language" OR "domain specific modeling language" OR "domain-specific modeling language" OR "domain-specific-modeling language" OR "domain-specific-modeling-language" OR "DSL " OR "DSML") AND ("functional testing" OR "black box test" OR "black-box test" OR "black box testing" OR "black-box testing" OR "functional test" OR "regression test" OR "regression testing" OR "acceptance test" OR "acceptance testing") |
+
+#### Sources
 
 |Source Name | URL | Search String | Number of Studies Returned
 | ------------- | ------------- | ------------- | ------------- |
