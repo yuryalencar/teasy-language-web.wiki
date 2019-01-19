@@ -55,24 +55,6 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | EC01 | Articles written in languages ​​other than English. |
 | EC02 | The study does not present a DSL for functional tests or the use of one. |
 
-### Quality Assessment Checklist
-***
-
-#### Questions
-| ID | Quality Assessment |
-| ------------- | ------------- |
-| QA01 | The study present the DSL main features ? |
-| QA02 | The study present in which domains the DSL generated scripts can be applied? |
-| QA03 | The study present how the System Under Testing (SUT) data are represented into the models? |
-| QA04 | The study present a DSL in a metamodel or conceptual model format? |
-
-#### Answers
-| Description | Weight |
-| ------------- | ------------- |
-| Yes | 1.0 |
-| Partially | 0.5 |
-| No | 0.0 |
-
 ### Data Extraction Form
 ***
 
