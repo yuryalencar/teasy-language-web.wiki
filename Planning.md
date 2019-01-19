@@ -9,7 +9,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Intervention:** All DSLs for functional tests and their features, drawbacks and benefits.
 * **Comparison:** Not included because the objective is detect drawbacks for mitigate and unite the most benefits found. 
 * **Outcome:** Set of DSLs for functional testing along with most drawbacks, benefits and trends.
-* **Context:** State of art, analyzing academic studies related
+* **Context:** All academic and industrial contexts.
 
 #### Research Questions
 | ID | Research Question |
