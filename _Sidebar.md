@@ -24,6 +24,7 @@ SUMMARY
         - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Data-Extraction)
         - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Data-Analysis)
    - [Snowballing](https://github.com/yuryalencar/YTL/wiki/Snowballing)
+
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
 * Juliana Mareco: _julianamareco18@gmail.com_
