@@ -18,11 +18,11 @@ SUMMARY
      - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Data-Extraction-Form)
    - [Conducting](https://github.com/yuryalencar/YTL/wiki/Conducting)
      - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Search-Strings)
-     - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Conducting#import-studies)
-     - [Study Selection](https://github.com/yuryalencar/YTL/wiki/Conducting#study-selection)
-     - [Quality Assessment](https://github.com/yuryalencar/YTL/wiki/Conducting#quality-assessment)
-     - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Conducting#data-extraction)
-     - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Conducting#data-analysis)
+     - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Import-Studies)
+     - [Study Selection](https://github.com/yuryalencar/YTL/wiki/Study-Selection)
+     - [Quality Assessment](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment)
+     - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Data-Extraction)
+     - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Data-Analysis)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
