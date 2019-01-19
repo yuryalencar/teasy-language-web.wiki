@@ -6,7 +6,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 
 #### PICOC
 * **Population:** All published articles related to DSL for functional tests
-* **Intervention:** All DSLs for functional tests and their features
+* **Intervention:** All DSLs for functional tests and their features, drawbacks and beneficits.
 * **Comparison:** Not included
 * **Outcome:** Set of DSLs for functional tests
 * **Context:** State of art, analyzing academic studies 
