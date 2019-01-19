@@ -4,9 +4,12 @@ SUMMARY
    - [Systematic Mapping Study](https://github.com/yuryalencar/YTL/wiki/Systematic-Mapping-Study)
    - Planning
      - [Protocol](https://github.com/yuryalencar/YTL/wiki/Protocol)
-        - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Protocol#search-string-and-sources)
+        - [Objectives](https://github.com/yuryalencar/YTL/wiki/Protocol#objectives)
+        - [PICOC](https://github.com/yuryalencar/YTL/wiki/Protocol#picoc)
         - [Research Questions](https://github.com/yuryalencar/YTL/wiki/Protocol#research-questions)
         - [Search Strategy](https://github.com/yuryalencar/YTL/wiki/Protocol#search-strategy)
+        - [Keywords and Synonyms](https://github.com/yuryalencar/YTL/wiki/Protocol#keywords-and-synonyms)
+        - [Search Strings and Sources](https://github.com/yuryalencar/YTL/wiki/Protocol#search-string-and-sources)
         - [Selection Criteria](https://github.com/yuryalencar/YTL/wiki/Protocol#selection-criteria)
      - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist)
         - [Questions](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist#questions)
