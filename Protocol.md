@@ -1,6 +1,3 @@
-### Protocol
-***
-
 #### Objectives
 This Systematic Mapping is intended to map the DSLs to functional tests and their features, drawbacks, benefits and trends. In order to verify the largest deficits and benefits within the current scenario, and propose a new domain specific language for functional tests for mitigate the drawbacks found and unite most of the benefits and trends.
 
