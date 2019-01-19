@@ -2,7 +2,7 @@
 ***
 
 #### Objectives
-This Systematic Mapping is intended to map the DSLs to functional tests and their features. In order to verify the largest deficits within the current scenario, and propose a new domain specific language for functional tests for mitigate the drawbacks found.
+This Systematic Mapping is intended to map the DSLs to functional tests and their features, drawbacks and beneficits. In order to verify the largest deficits and beneficits within the current scenario, and propose a new domain specific language for functional tests for mitigate the drawbacks found and unite most of the benefits.
 
 #### PICOC
 * **Population:** All published articles related to DSL for functional tests
