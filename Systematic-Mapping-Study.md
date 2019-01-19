@@ -4,7 +4,7 @@
 
 ### Description:
 
-This project aims to create a Systematic Mapping about Domain-Specific Languages for functional tests and verify all Drawbacks, Benefits and Trends of the current area.
+This project aims to create a Systematic Mapping about Domain-Specific Languages for functional tests and verify all Drawbacks, Benefits and Trends of the current scenario.
 
 ### Authors:
 
