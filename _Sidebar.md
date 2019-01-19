@@ -15,7 +15,7 @@ SUMMARY
      - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist)
         - [Questions](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist#questions)
         - [Answers](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist#answers)
-     - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Protocol#data-extraction-form)
+     - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Data-Extraction-Form)
    - [Conducting](https://github.com/yuryalencar/YTL/wiki/Conducting)
      - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Search-Strings)
      - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Conducting#import-studies)
