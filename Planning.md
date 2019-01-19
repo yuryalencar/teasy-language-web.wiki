@@ -9,13 +9,13 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 * **Intervention:** All DSLs for functional tests and their features, drawbacks and beneficits.
 * **Comparison:** Not included because the objective is detect drawbacks for mitigate and unite the most beneficits found. 
 * **Outcome:** Set of DSLs for functional testing along with most drawbacks, benefits and trends.
-* **Context:** State of art, analyzing academic studies 
+* **Context:** State of art, analyzing academic studies related
 
 #### Research Questions
 | ID | Research Question |
 | ------------- | ------------- |
 | RQ01 | The reported DSL products (e.g., generated scripts and models) are applied to which domains? |
-| RQ02 | What are the DSL features (structural and behavioural)? |
+| RQ02 | What are the DSL features ? |
 | RQ03 | What technologies and notation were used for the development of DSL functional testing? |
 | RQ04 | What technique / approach / method does DSL use to ensure coverage of the generated tests? |
 | RQ05 | How System Under Testing (SUT) input data are represented into the models? |
