@@ -8,7 +8,7 @@ SUMMARY
         - [Research Questions](https://github.com/yuryalencar/YTL/wiki/Protocol#research-questions)
         - [Search Strategy](https://github.com/yuryalencar/YTL/wiki/Protocol#search-strategy)
         - [Selection Criteria](https://github.com/yuryalencar/YTL/wiki/Protocol#selection-criteria)
-     - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Protocol#quality-assessment-checklist)
+     - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist)
      - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Protocol#data-extraction-form)
    - [Conducting](https://github.com/yuryalencar/YTL/wiki/Conducting)
      - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Conducting#import-studies)
