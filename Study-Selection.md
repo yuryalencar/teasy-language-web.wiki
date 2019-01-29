@@ -23,14 +23,14 @@
 | A21 |Model Based Testing of End-to-End Chains Using Domain Specific Languages|T. Hartmann|2009|
 | A22 |Model-Based Testing for the Second Generation of Integrated Modular Avionics|C. Efkemann and J. Peleska|2011|
 | A23 |Model-Based Test Case Generation for Web Applications|Nabuco, Miguel and Paiva, Ana C. R.|2014|
-| A24 |       |        |      |
-| A25 |       |        |      |
-| A26 |       |        |      |
-| A27 |       |        |      |
-| A28 |       |        |      |
-| A29 |       |        |      |
-| A30 |       |        |      |
-| A31 |       |        |      |
-| A32 |       |        |      |
-| A33 |       |        |      |
-| A34 |       |        |      |
+| A24 |On the Industrial Applicability of TextTest: An Empirical Case Study|E. Alegroth and G. Bache and E. Bache|2015|
+| A25 |Photon: A Domain-Specific Language for Testing Converged Applications|A. Miller and B. Kumar and A. Singhal|2009|
+| A26 |Test automation of a measurement system using a domain-specific modelling language|Tomaž Kos and Marjan Mernik and Tomaž Kosar|2016|
+| A27 |Test descriptions with ETSI TDL|Makedonski, Philip and Adamis, Gusztáv and Käärik, Martti and Kristoffersen, Finn and Carignani, Michele and Ulrich, Andreas and Grabowski, Jens|2018|
+| A28 |Test process improvement with documentation driven integration testing|Häser, F. and Felderer, M. and Breu, R.|2014|
+| A29 |The MIDAS Cloud Platform for Testing SOA Applications|S. Herbold and A. De Francesco and J. Grabowski and P. Harms and L. M. Hillah and F. Kordon and A. Maesano and L. Maesano and C. Di Napoli and F. De Rosa and M. A. Schneider and N. Tonellotto and M. Wendland and P. Wuillemin|2015|
+| A30 |The perceived value of authoring and automating acceptance tests using a model driven development toolset|Talby, D.|2009|
+| A31 |Towards a Generic DSL for Automated Marking Systems|Solms, Fritz and Pieterse, Vreda|2016|
+| A32 |Ubtl UML testing profile based testing language|J. Iber and N. Kajtazovic and A. Hller and T. Rauter and C. Kreiner|2015|
+| A33 |Using Haskell to script combinatoric testing of web services|Prasetya, I.S.W.B. and Amorim, J. and Vos, T.E.J. and Baars, A.|2011|
+| A34 |TSTL: the template scripting testing language|Holmes, Josie and Groce, Alex and Pinto, Jervis and Mittal, Pranjal and Azimi, Pooria and Kellar, Kevin and O’Brien, James|2018|
