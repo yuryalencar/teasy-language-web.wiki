@@ -1,4 +1,5 @@
-In this section, are presented all selected articles in the Study Selection Phase.
+### In this table, are presented all selected articles in the Study Selection Phase.
+-------------------------------------
 
 | ID | Title | Author | Year |
 | -- | ----- | ------ | ---- |
