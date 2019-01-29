@@ -1,3 +1,5 @@
+In this section, are presented all selected articles in the Study Selection Phase.
+
 | ID | Title | Author | Year |
 | -- | ----- | ------ | ---- |
 | A01 |A Modeling Language Based on UML for Modeling Simulation Testing System of Avionic Software|Lize WANG, Bin LIU and Minyan LU|2011|
