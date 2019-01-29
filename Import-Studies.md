@@ -1,29 +1,8 @@
-|ACM Digital Library | 
-| ---------- | 
-|@TODO|
-|@TODO|
-
-|IEEE Digital Library | 
-| ---------- | 
-|@TODO|
-|@TODO|
-
-|Science Direct| 
-| ---------- | 
-|@TODO|
-|@TODO|
-
-|Scopus| 
-| ---------- | 
-|@TODO|
-|@TODO|
-
-|Springer Link| 
-| ---------- | 
-|@TODO|
-|@TODO|
-
-| EI Compendex| 
-| ---------- | 
-|@TODO|
-|@TODO|
+| Source | Imported Studies |
+| ------ | ---------------- |
+| ACM Digital Library | 16 |
+| IEEE Digital Library | 442 |
+| Science Direct | 225 |
+| Scopus | 33 |
+| Springer Link | 335 |
+| EI Compendex | 26 |
