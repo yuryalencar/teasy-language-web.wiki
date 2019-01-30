@@ -1,3 +1,6 @@
+### In this table, the Source and its respective string are presented.
+-------------------------------------
+
 |Source Name | Search String 
 | ------------- | ------------- |
 | ACM Digital Library | ((dsl OR dsml OR "domain specific language" OR "domain-specific language"  OR "domain-specific-language" OR "domain specific model* language" OR "domain-specific model* language" OR "domain specific model*-language" OR "domain-specific-model*-language") AND ("black box test*" OR "black-box test*" OR "functional test*" OR "regression test*" OR "acceptance test*")) |
