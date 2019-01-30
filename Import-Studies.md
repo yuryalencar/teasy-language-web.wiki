@@ -1,3 +1,6 @@
+### In this table, the number of imported studies is presented.
+-------------------------------------
+
 | Source | Imported Studies |
 | ------ | ---------------- |
 | ACM Digital Library | 16 |
