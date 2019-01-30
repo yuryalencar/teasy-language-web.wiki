@@ -37,3 +37,11 @@
 | A32 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO |
 | A33 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO |
 | A34 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO |
+---------------------------------------
+
+#### Captions
+| Label | Description |
+| ----- | ----------- |
+| Y | Yes |
+| P | Partially |
+| N | No |
