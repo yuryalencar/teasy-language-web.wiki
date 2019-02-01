@@ -17,13 +17,14 @@ SUMMARY
            - [Questions](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist#questions)
            - [Answers](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist#answers)
        - [Data Extraction Form](https://github.com/yuryalencar/YTL/wiki/Data-Extraction-Form)
-     - Conducting
+     - Conduction
         - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Search-Strings)
         - [Import Studies](https://github.com/yuryalencar/YTL/wiki/Import-Studies)
         - [Study Selection](https://github.com/yuryalencar/YTL/wiki/Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Data-Extraction)
-      - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Data-Analysis)
+     - Data Analysis
+        - [Reporting](https://github.com/yuryalencar/YTL/wiki/Reporting)
    - [Snowballing](https://github.com/yuryalencar/YTL/wiki/Snowballing)
 
 Contacts:
