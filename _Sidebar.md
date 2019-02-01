@@ -23,7 +23,7 @@ SUMMARY
         - [Study Selection](https://github.com/yuryalencar/YTL/wiki/Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Data-Extraction)
-        - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Data-Analysis)
+      - [Data Analysis](https://github.com/yuryalencar/YTL/wiki/Data-Analysis)
    - [Snowballing](https://github.com/yuryalencar/YTL/wiki/Snowballing)
 
 Contacts:
