@@ -1,10 +1,10 @@
 # Mapping Details
 ***
-## Title: Domain-Specific Languages for functional tests: Drawbacks, Benefits and Trends
+## Title: Domain-Specific Languages for software functional tests: Drawbacks, Benefits and Trends
 
 ### Description:
 
-This project aims to create a Systematic Mapping about Domain-Specific Languages for functional tests and verify all Drawbacks, Benefits and Trends of the current scenario.
+This project aims to create a Systematic Mapping about Domain-Specific Languages for software functional tests and verify all Drawbacks, Benefits and Trends of the current scenario.
 
 ### Authors:
 
