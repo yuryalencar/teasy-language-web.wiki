@@ -50,9 +50,9 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 #### Selection Criteria
 | ID | Inclusion Criteria |
 | ------------- | ------------- |
-| IC01 | The primary study must explicitly propose or present a DSL for functional testing. |
+| IC01 | The primary study must explicitly propose or present a DSL for software functional testing. |
 
 | ID | Exclusion Criteria |
 | ------------- | ------------- |
 | EC01 | Articles written in languages ​​other than English. |
-| EC02 | The study does not present a DSL for functional tests or the use of one. |
+| EC02 | The study does not present a DSL for software functional tests or the use of one. |
