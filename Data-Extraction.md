@@ -1,23 +1,23 @@
-#### A process for evidence-based engineering of domain-specific languages (2018)
+#### A01 - A process for evidence-based engineering of domain-specific languages (2018)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | A process for evidence-based engineering of domain-specific languages |
-| Author | Michael Felderer and Fabian Jeschko |
-| Year of publication | 2018 |
-| Study objective clearly stated? | True |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study |
-| DSL Name | Gherkin |
-| Use or propose a DSL? | Use |
+| Title of Study | A process for evidence-based engineering of domain-specific languages. |
+| Author | Michael Felderer and Fabian Jeschko. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | True. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | Gherkin. |
+| Use or propose a DSL? | Use. |
 | DSL Features | In this study they use a Gherkin wich is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
 | Domain for which DSL generates test scripts Domain for which DSL generates test scripts | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
-| Technologies and Notations used in DSL development | Xtext |
+| Technologies and Notations used in DSL development | Xtext. |
 | Is a graphical or textual DSL | Gherkin is a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
-| Benefits in using DSL | @TODO |
-| Drawbacks in using DSL | @TODO |
-| Trends in using DSL | @TODO |
-| Others comments about study | @TODO |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The Given-When-Then pattern describing the initial state of the system, the event or action taken, and the expected outcome, respectively. There are two more types of steps called And and But, used after Given and When-steps, respectively, to add additional pre or post-conditions. Scenario outlines may have one or more examples defined in additional data tables that contain concrete test values for several test runs. The table headers define variable names that can be used in the scenario text via between the brackets <> to refer to specific values. Finally, tags, that start with @, allow to organize features and scenarios. |
+| Benefits in using DSL | A DSL is optimized for a given class of domain specific. In the Gherkin case helps a apply BDD tecniques and helps to convert structured natural language statements into executable tests (Authors not present all benefits because the objective this paper is propose a new Process for create a DSL, not a new DSL). |
+| Drawbacks in using DSL | A DSL can be too hard to adopt by its domain users (Authors Generalizing the DSLs, because the objective this paper is propose a new Process for create a DSL, not a new DSL). The accord with authors a drawback is the basic Gherkin DSL does not contain suitable validation rules showing warnings if the number of specific elements is extraordinarily high (Refinement implemented in this study). |
+| Trends in using DSL | Because within the DSL community, researchers are much more interested in creating new techniques and languages, than performing empirical evaluations, e.g. on the comprehension of DLSs compared to general-purpose languages. A possible trend are empirical evaluations into new DSLs created. |
+| Others comments about study | In this paper the DSL Gherkin is implemented and refinement using Xtext and a proposed process. The study focus is a new process for create a DSL using evidence-based engineering, unlike most of the cases at where develop in ad hoc mode. |
 ---------------------------------------------
 
 #### Article Name (YEAR)
