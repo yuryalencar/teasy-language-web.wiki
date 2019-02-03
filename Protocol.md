@@ -1,11 +1,11 @@
 #### Objectives
-This Systematic Mapping is intended to map the DSLs to functional tests and their features, drawbacks, benefits and trends. In order to verify the largest deficits and benefits within the current scenario, and propose a new domain specific language for functional tests for mitigate the drawbacks found and unite most of the benefits and trends.
+This Systematic Mapping is intended to map the DSLs to software functional tests and their features, drawbacks, benefits and trends. In order to verify the largest deficits and benefits within the current scenario, and propose a new domain specific language for software functional tests for mitigate the drawbacks found and unite most of the benefits and trends.
 
 #### PICOC
-* **Population:** All published articles that propose or use a DSL for functional testing.
-* **Intervention:** All DSLs for functional tests and their features, drawbacks and benefits.
+* **Population:** All published articles that propose or use a DSL for software functional testing.
+* **Intervention:** All DSLs for software functional tests and their features, drawbacks and benefits.
 * **Comparison:** Not included because the objective is detect drawbacks for mitigate and unite the most benefits found. 
-* **Outcome:** Set of DSLs for functional testing along with most drawbacks, benefits and trends.
+* **Outcome:** Set of DSLs for software functional testing along with most drawbacks, benefits and trends.
 * **Context:** All academic and industrial contexts.
 
 #### Research Questions
@@ -19,7 +19,7 @@ This Systematic Mapping is intended to map the DSLs to functional tests and thei
 | RQ06 | What are the benefits, drawbacks and trends related to the use of DSL for functional testing? |
 
 #### Search Strategy
-* For the inclusion or exclusion of articles, the titles, abstracts and conclusion are read in order to verify and perform a pre-selection of studies that present a DSL for functional tests.
+* For the inclusion or exclusion of articles, the titles, abstracts and conclusion are read in order to verify and perform a pre-selection of studies that present a DSL for software functional tests.
 * For an article to be accepted, it must have at least one of the inclusion criteria. However, if the study meet an exclusion criterion, it will be removed from the selection.
 * Thereafter, a full reading of the selected studies will be conducted in order to respond to the specified research questions. For this purpose, the data extraction form described in this plan will be used. Quality questions will also be used to evaluate articles according to their contribution to the study.
 * Studies can also be excluded during full reading if they exhibit any of the exclusion criteria.
