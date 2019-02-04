@@ -27,19 +27,19 @@
 | Authors | Walter Hargassner, Thomas Hofer, Claus Klammer, Josef Pichler and Gernot Reisinger. |
 | Year of publication | 2008. |
 | Study objective clearly stated? | True. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | If DSL presented is not upgraded it will not be useful for most current mobile applications. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? |If DSL presented is not upgraded it will not be useful for most current mobile applications. Not exists a evaluation the Tbl in real scenario. |
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
 | DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
 | Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
-| Technologies and Notations used in DSL development | @TODO |
+| Technologies and Notations used in DSL development | The Tbl is developed a fullfeatured development environment based on the Eclipse platform with editor, problem view, console view, launch configuration dialogs and more as expected from a development environment. |
 | Is a graphical or textual DSL | The Tbl is a Textual DSL |
-| Technique/approach/method to ensure coverage of system with test cases | @TODO |
+| Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | All data are presented directly in Tbl Script you can simulate the protocol stack for both sending and receiving events from a test script, the language provides functions to create, send, and receive such events. Events like SDL signals optionally have a payload containing data sent between processes. Tbl provides functions for every event mechanism to create the payload of an event. In case of SDL, the function takes the signal name to create the corresponding signal payload on C++ side. |
 | Benefits in using DSL | About Tbl the authors state that this is a minimalist language, including concepts used for testing and are high level, facilitating the implementation of test cases. |
-| Drawbacks in using DSL | @TODO |
-| Trends in using DSL | @TODO |
-| Others comments about study | @TODO |
+| Drawbacks in using DSL | Does not presented this data. |
+| Trends in using DSL | The usage of a scripting language together with full-fledged tool support to create, maintain, and execute test scripts. |
+| Others comments about study | This study present a new testbed into APOXI Framework. APOXI is an object-oriented application framework for rapid development of man machine interfaces (MMIs) and integration of various applications for mobile communication products, i.e. mobile handsets. The Tbl is a Script language that simulates function calls from MMI to SUT. Sends the SDL signal to the protocol stack. Declaration events can be consumed and verified. Simulates the response back from the protocol stack to the SUT. You can create an SDL signal and initialize and send it to the SUT. For reasons of simplicity, Tbl knows only two kinds of literals: numbers and strings, whereas logical values are number values 0 and 1 Literal values may be assigned to variables. Tbl is dynamically typed so the variable type is inferred from the right side expression of an assignment. After the assignment, variables have a type that can be checked for other operations. Tbl knows arrays of a single element type or of variant element types. Tbl knows structure types commonly used to define the payload of signals. |
 ---------------------------------------------
 
 #### Article Name (YEAR)
