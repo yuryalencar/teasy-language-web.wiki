@@ -30,12 +30,12 @@
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | If DSL presented is not upgraded it will not be useful for most current mobile applications. |
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
-| DSL Features | @TODO |
-| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
+| DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
+| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
 | Technologies and Notations used in DSL development | @TODO |
-| Is a graphical or textual DSL | @TODO |
+| Is a graphical or textual DSL | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
-| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
+| System Under Testing (SUT) data are represented in the models and how they are represented | All data are presented directly in Tbl Script you can simulate the protocol stack for both sending and receiving events from a test script, the language provides functions to create, send, and receive such events. Events like SDL signals optionally have a payload containing data sent between processes. Tbl provides functions for every event mechanism to create the payload of an event. In case of SDL, the function takes the signal name to create the corresponding signal payload on C++ side. |
 | Benefits in using DSL | @TODO |
 | Drawbacks in using DSL | @TODO |
 | Trends in using DSL | @TODO |
