@@ -36,7 +36,7 @@
 | Is a graphical or textual DSL | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
 | System Under Testing (SUT) data are represented in the models and how they are represented | All data are presented directly in Tbl Script you can simulate the protocol stack for both sending and receiving events from a test script, the language provides functions to create, send, and receive such events. Events like SDL signals optionally have a payload containing data sent between processes. Tbl provides functions for every event mechanism to create the payload of an event. In case of SDL, the function takes the signal name to create the corresponding signal payload on C++ side. |
-| Benefits in using DSL | @TODO |
+| Benefits in using DSL | About Tbl the authors state that this is a minimalist language, including concepts used for testing and are high level, facilitating the implementation of test cases. |
 | Drawbacks in using DSL | @TODO |
 | Trends in using DSL | @TODO |
 | Others comments about study | @TODO |
