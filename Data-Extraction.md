@@ -27,8 +27,8 @@
 | Authors | Walter Hargassner, Thomas Hofer, Claus Klammer, Josef Pichler and Gernot Reisinger. |
 | Year of publication | 2008. |
 | Study objective clearly stated? | True. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | Tbl |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | If DSL presented is not upgraded it will not be useful for most current mobile applications. |
+| DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
 | Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
