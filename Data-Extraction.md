@@ -29,7 +29,7 @@
 | Study objective clearly stated? | True. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | If DSL presented is not upgraded it will not be useful for most current mobile applications. |
 | DSL Name | Tbl (Testbed Language). |
-| Use or propose a DSL? | @TODO |
+| Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
 | DSL Features | @TODO |
 | Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
