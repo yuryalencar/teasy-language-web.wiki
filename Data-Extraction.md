@@ -4,7 +4,7 @@
 | Title of Study | A process for evidence-based engineering of domain-specific languages. |
 | Authors | Michael Felderer and Fabian Jeschko. |
 | Year of publication | 2018. |
-| Study objective clearly stated? | True. |
+| Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
 | DSL Name | Gherkin. |
 | Use or propose a DSL? | Use. |
@@ -26,7 +26,7 @@
 | Title of Study | A Script-Based Testbed for Mobile Software Frameworks. |
 | Authors | Walter Hargassner, Thomas Hofer, Claus Klammer, Josef Pichler and Gernot Reisinger. |
 | Year of publication | 2008. |
-| Study objective clearly stated? | True. |
+| Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? |If DSL presented is not upgraded it will not be useful for most current mobile applications. Not exists a evaluation the Tbl in real scenario. |
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
@@ -40,6 +40,27 @@
 | Drawbacks in using DSL | Does not presented this data. |
 | Trends in using DSL | The usage of a scripting language together with full-fledged tool support to create, maintain, and execute test scripts. |
 | Others comments about study | This study present a new testbed into APOXI Framework. APOXI is an object-oriented application framework for rapid development of man machine interfaces (MMIs) and integration of various applications for mobile communication products, i.e. mobile handsets. The Tbl is a Script language that simulates function calls from MMI to SUT. Sends the SDL signal to the protocol stack. Declaration events can be consumed and verified. Simulates the response back from the protocol stack to the SUT. You can create an SDL signal and initialize and send it to the SUT. For reasons of simplicity, Tbl knows only two kinds of literals: numbers and strings, whereas logical values are number values 0 and 1 Literal values may be assigned to variables. Tbl is dynamically typed so the variable type is inferred from the right side expression of an assignment. After the assignment, variables have a type that can be checked for other operations. Tbl knows arrays of a single element type or of variant element types. Tbl knows structure types commonly used to define the payload of signals. |
+---------------------------------------------
+#### A03 - A Testing Tool for Web Applications Using a Domain-Specific Modelling Language and the NuSMV Model Checker (2013)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Testing Tool for Web Applications Using a Domain-Specific Modelling Language and the NuSMV Model Checker. |
+| Author | Arne-Michael Torsel. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
+| DSL Name | @TODO |
+| Use or propose a DSL? | @TODO |
+| DSL Features | @TODO |
+| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
+| Technologies and Notations used in DSL development | @TODO |
+| Is a graphical or textual DSL | @TODO |
+| Technique/approach/method to ensure coverage of system with test cases | @TODO |
+| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
+| Benefits in using DSL | @TODO |
+| Drawbacks in using DSL | @TODO |
+| Trends in using DSL | @TODO |
+| Others comments about study | @TODO |
 ---------------------------------------------
 
 #### Article Name (YEAR)
