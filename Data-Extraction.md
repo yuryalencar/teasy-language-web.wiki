@@ -2,7 +2,7 @@
 | Data | Response |
 | ---- | -------- |
 | Title of Study | A process for evidence-based engineering of domain-specific languages. |
-| Author | Michael Felderer and Fabian Jeschko. |
+| Authors | Michael Felderer and Fabian Jeschko. |
 | Year of publication | 2018. |
 | Study objective clearly stated? | True. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
@@ -23,12 +23,12 @@
 #### A02 - A Script-Based Testbed for Mobile Software Frameworks (2008)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Author | @TODO |
-| Year of publication | @TODO |
-| Study objective clearly stated? | @TODO |
+| Title of Study | A Script-Based Testbed for Mobile Software Frameworks. |
+| Authors | Walter Hargassner, Thomas Hofer, Claus Klammer, Josef Pichler and Gernot Reisinger. |
+| Year of publication | 2008. |
+| Study objective clearly stated? | True. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | @TODO |
+| DSL Name | Tbl |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
 | Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
