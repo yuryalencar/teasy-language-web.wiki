@@ -31,7 +31,7 @@
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
 | DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
-| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
 | Technologies and Notations used in DSL development | The Tbl is developed a fullfeatured development environment based on the Eclipse platform with editor, problem view, console view, launch configuration dialogs and more as expected from a development environment. |
 | Is a graphical or textual DSL | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
@@ -48,11 +48,33 @@
 | Author | Arne-Michael Torsel. |
 | Year of publication | 2013. |
 | Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Lack a DSL evaluation into large projects. |
+| DSL Name | This data is not presented. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | This DSL models the structure of a web application, express dependencies between workflows in the model, can include reference external test data (using XML) and abstracts from implementation specification data as for example HTML Ids. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | The focus of this dsl is in web applications. |
+| Technologies and Notations used in DSL development | For the development of this DSL Xtext and Xtend was used. |
+| Is a graphical or textual DSL | This is a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | User chooses a coverage goal. Example: Covering all transitions or trying to build a tour over all states. For that, DSL and coverage criterion are translated into a NuSMV model. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Using a UI Mapping. Introducing the views and transitions between them. |
+| Benefits in using DSL | Support to build the model at the same time as the application for this way crosschecks can be performed to ensure both the validity of the application and the model. Support the test-driven development approach because the model can be created prior to the software since the implementation details are isolated in the UI mapping file. Supports the two popular tools: Selenium 2 and Canoo WebTest. Used for create tests scripts and regression tests. |
+| Drawbacks in using DSL | Ability for hierarchical model composition, because a simple flattening of the models could lead to very large models that may not be processible by NuSMV within reasonable amounts of time and memory. |
+| Trends in using DSL | Inclusion of user specified sub-paths in generated test sequences. |
+| Others comments about study | This study present a model-based testing approach for web applications based on a domain-specific language model. NusMV is executed and the generated specifications are checked. The resulting counterexample traces are converted into test tool independent test cases. At this point application implementation specific information that were missing from the DSL for abstraction reasons are integrated into the test cases. This is done using an UI mapping file that serves to map abstract identifiers from the model to concrete information needed for test execution as for example HTML Id‘s or XPath expressions to locate web page elements or URLs of web pages that need to be accessed directly. New test tools can be supported simply by adding templates. At the moment, the research tool supports the two popular tools Selenium 2 and Canoo WebTest. |
+---------------------------------------------
+
+#### A04 - A Textual Domain-Specific Language Based on the UML Testing Profile (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Textual Domain-Specific Language Based on the UML Testing Profile. |
+| Author | @TODO |
+| Year of publication | 2015. |
+| Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
@@ -74,7 +96,7 @@
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scriptsDomain for which DSL generates test scripts | @TODO |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
