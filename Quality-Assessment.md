@@ -5,7 +5,7 @@
 | -- | ----- | ---- | ---- | ---- | ---- | ---- | ----- |
 | A01 |A process for evidence-based engineering of domain-specific languages| Y | Y | Y | N | P | 3.5 |
 | A02 |A Script-Based Testbed for Mobile Software Frameworks| Y | Y | Y | P | P | 4.0 |
-| A03 |A Testing Tool for Web Applications Using a Domain-Specific Modelling Language and the NuSMV Model Checker| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A03 |A Testing Tool for Web Applications Using a Domain-Specific Modelling Language and the NuSMV Model Checker| Y | Y | Y | N | Y | 4.0 |
 | A04 |A Textual Domain-Specific Language Based on the UML Testing Profile| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A05 |Accelerating Test Automation through a Domain Specific Language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A06 |Achieving Test Automation with Testers Without Coding Skills: An Industrial Report| @TODO | @TODO | @TODO | @TODO |  @TODO |@TODO |
