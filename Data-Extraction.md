@@ -67,8 +67,30 @@
 | Data | Response |
 | ---- | -------- |
 | Title of Study | A Textual Domain-Specific Language Based on the UML Testing Profile. |
-| Author | @TODO |
+| Author | Johannes Iber, Nermin Kajtazovic, Georg Macher, Andrea H¨oller, Tobias Rauter, and Christian Kreiner. |
 | Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
+| DSL Name | Ubtl (UTP-based Test Language). |
+| Use or propose a DSL? | Propose |
+| DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
+| Technologies and Notations used in DSL development | Ubtl is java based and implemented using Xtext and Xtend. |
+| Is a graphical or textual DSL | Ubtl is a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | Depends on Test Engineer, because he define a test cases, but this DSL generate a UML/UTP model. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This language is composed of declarations and definitions. In declarations has a SUT element, where the SUT data are inserts. |
+| Benefits in using DSL | This main benifits of this DSL is use only particular aspects of UTP,  thereby allowing the MDD proccess to be narrowed to specific need,  such as supporting code generation facilities for certain types of tests or even specific statements within tests. This textual language is automatically compiled to UML in conjunction with UTP. The benefit of using Ubtl for a code generator is that related UML and UTP models are always generated in the same way. Another advantage is that a test engineer engaged in developing tests is prevented from providing specifications that contain UML or UTP elements and features not supported by the underlying code generators. For create tests using this DSL can use Eclipse IDE for Ubtl, which automatically validates whether the code contains errors or missing properties and provides content assistance. |
+| Drawbacks in using DSL | This data is not presented in this study. |
+| Trends in using DSL | This study present a Model-driven Development (MDD) as a promising engineering discipline for development challanges. |
+| Others comments about study | Ubtl is a powerful DSL and has several integrations. In this study also contain study of case applied to automotive systems domain. |
+---------------------------------------------
+
+#### Accelerating Test Automation through a Domain Specific Language (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | @TODO |
+| Author | @TODO |
+| Year of publication | @TODO |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
