@@ -85,7 +85,29 @@
 | Others comments about study | Ubtl is a powerful DSL and has several integrations. In this study also contain study of case applied to automotive systems domain. |
 ---------------------------------------------
 
-#### Accelerating Test Automation through a Domain Specific Language (2017)
+#### A05 - Accelerating Test Automation through a Domain Specific Language (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Accelerating Test Automation through a Domain Specific Language. |
+| Authors | Anurag Dwarakanath, Dipin Era, Aditya Priyadarshi, Neville Dubash and Sanjay Podder. |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study case not create a block in users with experience in Gherkin, in this case influence a ATAP use and manual test engineers gain helps in using certain features of the tool, impacting in final result. Other problem is first scenario not included to calculate a median the manual test engineers, claiming of this not attempted. Including a first scenarios a true result is 62,5. The manual testers also requested for help on numerous occasions including ways to create a project (ATAP uses Maven to create projects), ways to rename a file, how to navigate between views and where the reports are generated and is has a impact in study of case. |
+| DSL Name | ATAP DSL (DSL is included in ATAP - Accelerating Test Automation Platform). |
+| Use or propose a DSL? | Propose |
+| DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit a code in running, through script pause. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL has a focus in Web Applications. |
+| Technologies and Notations used in DSL development | The ATAP DSL has been implemented using the Xtext and Xbase frameworks and follows the Gherkin syntax and the code generation is written using the Xtend programming language. |
+| Is a graphical or textual DSL | This study presents a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | A test automation script in ATAP consists of two files – one file where the objects are declared and the other where the test steps are declared.  |
+| Benefits in using DSL | This DSL allows making it easy to author and maintain the automation scripts. Converts the statements written in the DSL into Java code using Selenium WebDriver and has a Gherkin syntax. |
+| Drawbacks in using DSL | An ATAP DSL problem is the time to verify that the test script is functional, through the test and debug a test script. |
+| Trends in using DSL | Reduce test and debug time for a test script to ensure a functional script. |
+| Others comments about study | This ATAP DSL is functional and easy to learn, but of the DSL evaluation used contains problems and not contains a method for coverage using only DSL for this required a test engineer experience . |
+---------------------------------------------
+
+#### A06 - Achieving Test Automation with Testers Without Coding Skills: An Industrial Report (2018)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | @TODO |
