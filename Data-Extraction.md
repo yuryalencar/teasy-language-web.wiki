@@ -70,7 +70,7 @@
 | Author | Johannes Iber, Nermin Kajtazovic, Georg Macher, Andrea Holler, Tobias Rauter, and Christian Kreiner. |
 | Year of publication | 2015. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they All data are presented in this study. |
+| Are there enough data to assess the validity of the findings? If not, what are they All data are presented in this study. | All data are presented in this study. |
 | DSL Name | Ubtl (UTP-based Test Language). |
 | Use or propose a DSL? | Propose |
 | DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
