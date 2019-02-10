@@ -110,23 +110,23 @@
 #### A06 - Achieving Test Automation with Testers Without Coding Skills: An Industrial Report (2018)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Author | @TODO |
-| Year of publication | @TODO |
-| Study objective clearly stated? | @TODO |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | @TODO |
-| Use or propose a DSL? | @TODO |
-| DSL Features | @TODO |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
-| Technologies and Notations used in DSL development | @TODO |
-| Is a graphical or textual DSL | @TODO |
-| Technique/approach/method to ensure coverage of system with test cases | @TODO |
-| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
-| Benefits in using DSL | @TODO |
-| Drawbacks in using DSL | @TODO |
-| Trends in using DSL | @TODO |
-| Others comments about study | @TODO |
+| Title of Study | Achieving Test Automation with Testers Without Coding Skills: An Industrial Report. |
+| Authors | Davrondzhon Gafurov, Arne Erik Hurum and Martin Markman. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | These data are not presented in this study. |
+| Use or propose a DSL? | This study propose a DSL. |
+| DSL Features | Create automated test cases with or without parametrized data. (English-like) |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | In this study is presented only the application of DSL with Web applications. |
+| Technologies and Notations used in DSL development | Each automated test step is implemented as a C# class and bound via regular expression. |
+| Is a graphical or textual DSL | This is a Textual DSL with a editor customized. |
+| Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Data are insert in script or add in table with identifier, and this identifier can insert in script for use parametrized data. |
+| Benefits in using DSL | These studies present how benefits: Create automated test steps specified by a natural language which is understandable by a non-technical person, Saved time and better coverage, Better multifunctional teams and Negative tests. |
+| Drawbacks in using DSL | Drawbacks presents are: Tool limitation ( Being able to control execution order of the Automated Test Cases), Automated test data generation and Automated test case generation (If modify system, should modify a test cases). |
+| Trends in using DSL | Trends presents are: The tool could provide is an automatic suggestion of test steps while TA (Test Analyst) typing the first letters or words of the test case. Others trends are create an automation of test data generation, automation a test case generation and Tool unification it is desirable to have the same management tool for both manual and automated test cases as well as for requirements. This simplifies automatic generation of various test execution and test coverage reports. |
+| Others comments about study | This is a important study because presents a industrial interest into DSLs for functional tests automation. |
 ---------------------------------------------
 
 #### Article Name (YEAR)
