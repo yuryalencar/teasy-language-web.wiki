@@ -8,7 +8,7 @@
 | A03 |A Testing Tool for Web Applications Using a Domain-Specific Modelling Language and the NuSMV Model Checker| Y | Y | Y | N | Y | 4.0 |
 | A04 |A Textual Domain-Specific Language Based on the UML Testing Profile| Y | Y | Y | Y | P | 4.5 |
 | A05 |Accelerating Test Automation through a Domain Specific Language| Y | Y | Y | N | Y | 4.0 |
-| A06 |Achieving Test Automation with Testers Without Coding Skills: An Industrial Report| @TODO | @TODO | @TODO | @TODO |  @TODO |@TODO |
+| A06 |Achieving Test Automation with Testers Without Coding Skills: An Industrial Report| Y | Y | Y | N | Y | 4.0 |
 | A07 |ACRE: An Automated Aspect Creator for Testing C++ Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A08 |An integrated tool environment for experimentation in domain specific language engineering| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A09 |Automated model-based testing based on an agnostic-platform modeling language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
