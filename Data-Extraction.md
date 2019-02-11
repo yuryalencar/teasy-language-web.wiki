@@ -132,15 +132,15 @@
 #### A07 - ACRE: An Automated Aspect Creator for Testing C++ Applications (2013)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Author | @TODO |
-| Year of publication | @TODO |
-| Study objective clearly stated? | @TODO |
+| Title of Study | ACRE: An Automated Aspect Creator for Testing C++ Applications. |
+| Authors | Etienne Duclos, Sébastien Le Digabel , Yann-Gael Gueheneuc , and Bram Adams. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
-| Use or propose a DSL? | @TODO |
+| Use or propose a DSL? | This study propose a DSL. |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is for C++ applications. |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
