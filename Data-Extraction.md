@@ -136,11 +136,33 @@
 | Authors | Etienne Duclos, Sébastien Le Digabel , Yann-Gael Gueheneuc , and Bram Adams. |
 | Year of publication | 2013. |
 | Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Does not presented this data. |
+| Use or propose a DSL? | This study propose a DSL. |
+| DSL Features | This functionalities of this DSL are: Find a difficult memory leak in a C++ program, NOMAD, Verify a crucial mathematical point inside NOMAD, Find possible interference bugs in NOMAD and DSL specifications directly in source code, and not affect your compilation. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is for C++ applications. |
+| Technologies and Notations used in DSL development | This DSL use AspectC++. |
+| Is a graphical or textual DSL | The DSL presented in this study is a Textual type. |
+| Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | For DSL use require the DSL lines describing a test aspect to start with the “////” symbol. All lines define one test aspect must be consecutive and at least one non-DSL line must separate two aspect definitions. The first line for a definition contains the name of the aspect and is defined via: //// name: AspectName. The second line contains the type of the aspect in the form: //// type: AspectType. ACRE currently supports four types of aspects: counter, logging, timing, and checking. |
+| Benefits in using DSL | Developers/Testers who use this DSL do not need expertise in AOP(Aspect Oriented Programming) development. |
+| Drawbacks in using DSL | ACRE has only be applied on NOMAD and Aspect definitions in the source code. |
+| Trends in using DSL | Includes applying ACRE on other programs, such as ffmpeg of firefox. Create a wider range of aspect types, for example to test pre- and postconditions. Extend to generate aspects in AspectJ, to use on Java programs.  Use DSL into external files. |
+| Others comments about study | This article presents ACRE: an Automated aspeCt cREator, that automatically generates testing aspects from the source code of programs under test. This study goal is to generate aspects that can be used for memory, invariant, and interference testing directly from the source code of a C++ program. |
+---------------------------------------------
+
+#### A08 - An integrated tool environment for experimentation in domain specific language engineering (2016)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | @TODO |
+| Author | @TODO |
+| Year of publication | @TODO |
+| Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
-| Use or propose a DSL? | This study propose a DSL. |
+| Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is for C++ applications. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
