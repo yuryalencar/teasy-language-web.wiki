@@ -159,7 +159,7 @@
 | Year of publication | 2016. |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | @TODO |
+| DSL Name | ExpDSL. |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
 | Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
