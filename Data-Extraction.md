@@ -154,9 +154,9 @@
 #### A08 - An integrated tool environment for experimentation in domain specific language engineering (2016)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Author | @TODO |
-| Year of publication | @TODO |
+| Title of Study | An integrated tool environment for experimentation in domain specific language engineering. |
+| Authors | Florian Häser, Michael Felderer and Ruth Breu. |
+| Year of publication | 2016. |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
