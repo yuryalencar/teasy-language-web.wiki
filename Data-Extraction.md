@@ -177,7 +177,7 @@
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Automated model-based testing based on an agnostic-platform modeling language. |
-| Author | @TODO |
+| Authors | Concepcion Sanz, Alejandro Salas, Miguel de Miguel, Alejandro Alonso, Juan Antonio de la Puente and Clara Benac. |
 | Year of publication | 2015. |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
