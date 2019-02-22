@@ -173,7 +173,7 @@
 | Others comments about study | This study provides an integrated end-to-end tool environment to perform controlled experiments in DSL engineering. The tool environment is presented by means of a running example experiment comparing the time taken to create system acceptance tests for web applications in two different DSLs. This study presents a comparison between two DSLs implemented in their environment. This comparison is related to the time to write test cases using DSL1 and DSL2. |
 ---------------------------------------------
 
-#### Automated model-based testing based on an agnostic-platform modeling language (2015)
+#### A09 - Automated model-based testing based on an agnostic-platform modeling language (2015)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Automated model-based testing based on an agnostic-platform modeling language. |
