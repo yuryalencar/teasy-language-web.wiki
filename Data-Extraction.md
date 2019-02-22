@@ -157,9 +157,31 @@
 | Title of Study | An integrated tool environment for experimentation in domain specific language engineering. |
 | Authors | Florian Häser, Michael Felderer and Ruth Breu. |
 | Year of publication | 2016. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | The hypotheses of the experiment only say that there is a significant difference, not which DSL is better. |
+| DSL Name | This study presents two DSLs called: DSL1 and DSL2. The objective this study is a tool environment for controled experiments. |
+| Use or propose a DSL? | Use. |
+| DSL Features | DSL1: Create a test cases for future testers. / DSL2: Create a test cases for future testers with extensions for facilitates a creation. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
+| Technologies and Notations used in DSL development | The two DSLs were implemented in the environment proposed in the study. |
+| Is a graphical or textual DSL | DSL1 and DSL2: Textual. |
+| Technique/approach/method to ensure coverage of system with test cases | The two DSLs not presented this data. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | DSL1: It consists of only two predefined keywords, the keyword step, denoted by "-" and the keyword "check". The resulting documents can be used to preserve knowledge, in the form of natural language instructions, for a future human testator. / DSL2: Basically is the DSL1 with extensions for facilitates a creation and compreension the test cases. |
+| Benefits in using DSL | DSL1: Allows the tester complete freedom in writing the test case and may represent a test language introduced first in a company for providing initial tool support in writing acceptance tests. / DSL2: The language DSL2, has been enriched with language extensions from the actual application domain, to allows a faster definition of tests in that language, compared to DSL1. |
+| Drawbacks in using DSL | This article not present this data. |
+| Trends in using DSL | This article not present this data. |
+| Others comments about study | This study provides an integrated end-to-end tool environment to perform controlled experiments in DSL engineering. The tool environment is presented by means of a running example experiment comparing the time taken to create system acceptance tests for web applications in two different DSLs. This study presents a comparison between two DSLs implemented in their environment. This comparison is related to the time to write test cases using DSL1 and DSL2. |
+---------------------------------------------
+
+#### Automated model-based testing based on an agnostic-platform modeling language (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Automated model-based testing based on an agnostic-platform modeling language. |
+| Author | @TODO |
+| Year of publication | 2015. |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | ExpDSL. |
+| DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
 | Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
