@@ -11,7 +11,7 @@
 | A06 |Achieving Test Automation with Testers Without Coding Skills: An Industrial Report| Y | Y | Y | Y | 4.0 |
 | A07 |ACRE: An Automated Aspect Creator for Testing C++ Applications| Y| Y | Y | P | 3.5 |
 | A08 |An integrated tool environment for experimentation in domain specific language engineering| Y | Y | P | P | 3.0 |
-| A09 |Automated model-based testing based on an agnostic-platform modeling language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A09 |Automated model-based testing based on an agnostic-platform modeling language| Y | Y | Y | P | 3.5 |
 | A10 |Automated testing framework development based on social interaction and communication principles| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A12 |Echo: A middleware architecture for domain-specific UI test automation| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
