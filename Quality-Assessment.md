@@ -13,7 +13,7 @@
 | A08 |An integrated tool environment for experimentation in domain specific language engineering| Y | Y | P | P | 3.0 |
 | A09 |Automated model-based testing based on an agnostic-platform modeling language| Y | Y | Y | P | 3.5 |
 | A10 |Automated testing framework development based on social interaction and communication principles| Y | Y | Y | P | 3.5 |
-| A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| Y | Y | Y | Y | 4.0 |
 | A12 |Echo: A middleware architecture for domain-specific UI test automation| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A13 |Environment Modeling with UML/MARTE to Support Black-Box System Testing for Real-Time Embedded Systems: Methodology and Industrial Case Studies| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A14 |Evolving the ETSI Test Description Language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
