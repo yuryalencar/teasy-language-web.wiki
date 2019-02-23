@@ -9,7 +9,7 @@
 | DSL Name | Gherkin. |
 | Use or propose a DSL? | Use. |
 | DSL Features | In this study they use a Gherkin wich is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
+| Domain for which DSL generates test scripts | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
 | Technologies and Notations used in DSL development | Xtext. |
 | Is a graphical or textual DSL | Gherkin is a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
@@ -31,7 +31,7 @@
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
 | DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
+| Domain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
 | Technologies and Notations used in DSL development | The Tbl is developed a fullfeatured development environment based on the Eclipse platform with editor, problem view, console view, launch configuration dialogs and more as expected from a development environment. |
 | Is a graphical or textual DSL | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
@@ -52,7 +52,7 @@
 | DSL Name | This data is not presented. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | This DSL models the structure of a web application, express dependencies between workflows in the model, can include reference external test data (using XML) and abstracts from implementation specification data as for example HTML Ids. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | The focus of this dsl is in web applications. |
+| Domain for which DSL generates test scripts | The focus of this dsl is in web applications. |
 | Technologies and Notations used in DSL development | For the development of this DSL Xtext and Xtend was used. |
 | Is a graphical or textual DSL | This is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | User chooses a coverage goal. Example: Covering all transitions or trying to build a tour over all states. For that, DSL and coverage criterion are translated into a NuSMV model. |
@@ -74,7 +74,7 @@
 | DSL Name | Ubtl (UTP-based Test Language). |
 | Use or propose a DSL? | Propose |
 | DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
+| Domain for which DSL generates test scripts | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
 | Technologies and Notations used in DSL development | Ubtl is java based and implemented using Xtext and Xtend. |
 | Is a graphical or textual DSL | Ubtl is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | Using DSL depends on the Test Engineer because it defines test cases, but DSL generates a UML / UTP model (just like another verification mode can be used). |
@@ -96,7 +96,7 @@
 | DSL Name | ATAP DSL (DSL is included in ATAP - Accelerating Test Automation Platform). |
 | Use or propose a DSL? | Propose |
 | DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit a code in running, through script pause. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL has a focus in Web Applications. |
+| Domain for which DSL generates test scripts | This DSL has a focus in Web Applications. |
 | Technologies and Notations used in DSL development | The ATAP DSL has been implemented using the Xtext and Xbase frameworks and follows the Gherkin syntax and the code generation is written using the Xtend programming language. |
 | Is a graphical or textual DSL | This study presents a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
@@ -118,7 +118,7 @@
 | DSL Name | These data are not presented in this study. |
 | Use or propose a DSL? | This study propose a DSL. |
 | DSL Features | Create automated test cases with or without parametrized data. (English-like) |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | In this study is presented only the application of DSL with Web applications. |
+| Domain for which DSL generates test scripts | In this study is presented only the application of DSL with Web applications. |
 | Technologies and Notations used in DSL development | Each automated test step is implemented as a C# class and bound via regular expression. |
 | Is a graphical or textual DSL | This is a Textual DSL with a editor customized. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
@@ -140,7 +140,7 @@
 | DSL Name | Does not presented this data. |
 | Use or propose a DSL? | This study propose a DSL. |
 | DSL Features | This functionalities of this DSL are: Find a difficult memory leak in a C++ program, NOMAD, Verify a crucial mathematical point inside NOMAD, Find possible interference bugs in NOMAD and DSL specifications directly in source code, and not affect your compilation. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is for C++ applications. |
+| Domain for which DSL generates test scripts | This DSL is for C++ applications. |
 | Technologies and Notations used in DSL development | This DSL use AspectC++. |
 | Is a graphical or textual DSL | The DSL presented in this study is a Textual type. |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
@@ -162,7 +162,7 @@
 | DSL Name | This study presents two DSLs called: DSL1 and DSL2. The objective this study is a tool environment for controled experiments. |
 | Use or propose a DSL? | Use. |
 | DSL Features | DSL1: Create a test cases for future testers. / DSL2: Create a test cases for future testers with extensions for facilitates a creation. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
+| Domain for which DSL generates test scripts | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
 | Technologies and Notations used in DSL development | The two DSLs were implemented in the environment proposed in the study. |
 | Is a graphical or textual DSL | DSL1 and DSL2: Textual. |
 | Technique/approach/method to ensure coverage of system with test cases | The two DSLs not presented this data. |
@@ -184,7 +184,7 @@
 | DSL Name | This study not present a name for DSL presented. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | Create a test project, describes SUT behaviour, describes a context for test, create tests scenarios, use data for tests present database and generate test scripts. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | In this article presents the DSL use in web applications, but this data not is fixed. |
+| Domain for which DSL generates test scripts | In this article presents the DSL use in web applications, but this data not is fixed. |
 | Technologies and Notations used in DSL development | The abstract syntax has been implemented using Eclipse Modeling Framework (EMF), A graphical editor has been developed using Graphical Modeling Framework (GMF) and the transformation from agnostic test models to collections of specific tests for particular testing platforms is performed by using the operational QVT language (This is OMG’s standard to perform model-to-model transformations between EMF models). |
 | Is a graphical or textual DSL | This is a graphical DSL, similar to traditional UML. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study but depend directly on the test scenarios described in DSL, running only the scenarios described. |
@@ -220,6 +220,28 @@
 #### A11 - Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach (2014)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach. |
+| Authors | Jingang Zhou and Kun Yin. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study does not show the detailed use of DSL in the industry, whether it was with the help of a specialist, what standards existed and how they influenced the generation of possible wrong tests, and how they came up with some results. |
+| DSL Name | This data not is presented. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | The DSL presented allows users to write test scripts declaratively and generate test script. |
+| Domain for which DSL generates test scripts | To web applications. |
+| Technologies and Notations used in DSL development | The DSL is an XML-based domain-specific language. |
+| Is a graphical or textual DSL | This study propose a textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented into study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | A user needs to enter a query string , then clicks the Query button to see available templates that can be deployed in a virtualization environment. Finally, the user selects one template by clicking the Rec. button in that row, after which the recommended template will be removed from the template list. Though this scenario presented into study is specific, the structure of the Web page and related interactions are common. Each test step is encoded with <event>, which has four attributes, id denotes the target (Web widget or control) involved in the interaction, name and value denote the operation performed on and the value property of the widget, respectively. Another attribute wait denotes the time needed for Web page rendering after the interaction. A tester can write a piece of script simply as a pattern of <web widget, [operation], [value], [wait]>, and UTF (Framework proposed) allows some parts of the pattern to be omitted since they have default values according to the context. |
+| Benefits in using DSL | The authors experiences show UTF can greatly reduce the cost of adopting automated testing and facilitate its institutionalization. The central idea is writing scripts in a high-level abstraction to improve productivity and lower maintenance cost, and separate widget localization from scripts with design contracts between test scripts and code implementations. Decoupling test scripts from code implementation to reduce the change effects caused by the latter as much as possible. User-oriented. Making test scripts easy to read, write and maintain for all stakeholders of a system, including nontechnicians and even end users. Adopting the approach, which includes infrastructure construction and usage learning, is easy and can be afforded by most (if not all) companies and organizations. Fitting into most test scenarios and providing extension and adaptation mechanisms for those not directly supported scenarios with little effort. |
+| Drawbacks in using DSL | This DSL not support to: Environment initialization, e.g., data initialization. Many test scenarios require loading a plenty of business data first, e.g., by executing SQL script files or calling some service APIs. Ah-hoc or complicated UI interactions, e.g., widget drag and drop in which we only care about the result, very specific widgets like SVG or Flash, and getting results from hardware devices, e.g., an ID-card reader. Backend assertions. Assertions on the business logic and even database states. Because the framework define patterns, anti-patterns can be easily found, generate problems into test script. Such problems are: Duplicated id values among different controls on the same page; id is blank or violates established norms or conventions. Useless DOM objects are not properly destroyed, which may lead to memory leaks. Using white spaces for layout purposes, which leads to crossbrowser problems. Wrong groups of controls with the same visible text. UTF does not provide script expression for images, thus it is not easy to judge a state change of an image, e.g., to judge whether an image of a button displays in gray when the button is disabled. Though the image comparison approach can be used, it is still inefficient. Chang et al. [12] provides image-based scripts for GUI testing, which can handle this issue well. Though UTF is browser-independent, image comparison approach is browser-dependent because different browsers have different themes or styles for presentation, which may cause much inaccuracy for images generated in a different browser environment when compared to the images in the benchmark. Not permit a reuse mechanism in the language for avoid script cloning. |
+| Trends in using DSL | Experiment the DSL with a reuse mechanism in the scripting language for modules and design an advanced imagecomparison technique for cross-browser compatibility testing. In addition, tool improvement and integration are also in planning to give better experience for testers and end users. |
+| Others comments about study | The article focus is propose a framework for test into web applications. Because DSL with join a UTF there are three main cost factors for UTF adoption: Cost of UTF construction. The code for core UTF functionality is nearly 10KLOC and took 3 man-months for developers familiar with Selenium WebDriver, XPath, and TestNG. Cost of specific UI framework-oriented adaptation and extension. Our experience in UTF promotions shows it only takes 5 man-days for developers familiar with HTML, XPath, and Java to adapt UTF to a UI framework like JQuery and Ext. Cost of learning the script language. According to our experience, this only needs one or two hours for testers familiar with XML. |
+---------------------------------------------
+
+#### A12 - Echo: A middleware architecture for domain-specific UI test automation (2014)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
@@ -228,7 +250,7 @@
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
+| Domain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
@@ -250,7 +272,7 @@
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | @TODO |
+| Domain for which DSL generates test scripts | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
