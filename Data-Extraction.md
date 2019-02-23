@@ -9,7 +9,7 @@
 | DSL Name | Gherkin. |
 | Use or propose a DSL? | Use. |
 | DSL Features | In this study they use a Gherkin wich is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
-| Domain for which DSL generates test scripts | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
+| Which DSL focus domain ? | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
 | Technologies and Notations used in DSL development | Xtext. |
 | Is a graphical or textual DSL | Gherkin is a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
@@ -31,7 +31,7 @@
 | DSL Name | Tbl (Testbed Language). |
 | Use or propose a DSL? | This study proposes to Tbl along with Testbed in the APOXI Framework. |
 | DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
-| Domain for which DSL generates test scripts | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
+| Which DSL focus domain ? | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
 | Technologies and Notations used in DSL development | The Tbl is developed a fullfeatured development environment based on the Eclipse platform with editor, problem view, console view, launch configuration dialogs and more as expected from a development environment. |
 | Is a graphical or textual DSL | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
@@ -52,7 +52,7 @@
 | DSL Name | This data is not presented. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | This DSL models the structure of a web application, express dependencies between workflows in the model, can include reference external test data (using XML) and abstracts from implementation specification data as for example HTML Ids. |
-| Domain for which DSL generates test scripts | The focus of this dsl is in web applications. |
+| Which DSL focus domain ? | The focus of this dsl is in web applications. |
 | Technologies and Notations used in DSL development | For the development of this DSL Xtext and Xtend was used. |
 | Is a graphical or textual DSL | This is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | User chooses a coverage goal. Example: Covering all transitions or trying to build a tour over all states. For that, DSL and coverage criterion are translated into a NuSMV model. |
@@ -74,7 +74,7 @@
 | DSL Name | Ubtl (UTP-based Test Language). |
 | Use or propose a DSL? | Propose |
 | DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
-| Domain for which DSL generates test scripts | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
+| Which DSL focus domain ? | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
 | Technologies and Notations used in DSL development | Ubtl is java based and implemented using Xtext and Xtend. |
 | Is a graphical or textual DSL | Ubtl is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | Using DSL depends on the Test Engineer because it defines test cases, but DSL generates a UML / UTP model (just like another verification mode can be used). |
@@ -96,7 +96,7 @@
 | DSL Name | ATAP DSL (DSL is included in ATAP - Accelerating Test Automation Platform). |
 | Use or propose a DSL? | Propose |
 | DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit a code in running, through script pause. |
-| Domain for which DSL generates test scripts | This DSL has a focus in Web Applications. |
+| Which DSL focus domain ? | This DSL has a focus in Web Applications. |
 | Technologies and Notations used in DSL development | The ATAP DSL has been implemented using the Xtext and Xbase frameworks and follows the Gherkin syntax and the code generation is written using the Xtend programming language. |
 | Is a graphical or textual DSL | This study presents a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
@@ -118,7 +118,7 @@
 | DSL Name | These data are not presented in this study. |
 | Use or propose a DSL? | This study propose a DSL. |
 | DSL Features | Create automated test cases with or without parametrized data. (English-like) |
-| Domain for which DSL generates test scripts | In this study is presented only the application of DSL with Web applications. |
+| Which DSL focus domain ? | In this study is presented only the application of DSL with Web applications. |
 | Technologies and Notations used in DSL development | Each automated test step is implemented as a C# class and bound via regular expression. |
 | Is a graphical or textual DSL | This is a Textual DSL with a editor customized. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
@@ -140,7 +140,7 @@
 | DSL Name | Does not presented this data. |
 | Use or propose a DSL? | This study propose a DSL. |
 | DSL Features | This functionalities of this DSL are: Find a difficult memory leak in a C++ program, NOMAD, Verify a crucial mathematical point inside NOMAD, Find possible interference bugs in NOMAD and DSL specifications directly in source code, and not affect your compilation. |
-| Domain for which DSL generates test scripts | This DSL is for C++ applications. |
+| Which DSL focus domain ? | This DSL is for C++ applications. |
 | Technologies and Notations used in DSL development | This DSL use AspectC++. |
 | Is a graphical or textual DSL | The DSL presented in this study is a Textual type. |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
@@ -162,7 +162,7 @@
 | DSL Name | This study presents two DSLs called: DSL1 and DSL2. The objective this study is a tool environment for controled experiments. |
 | Use or propose a DSL? | Use. |
 | DSL Features | DSL1: Create a test cases for future testers. / DSL2: Create a test cases for future testers with extensions for facilitates a creation. |
-| Domain for which DSL generates test scripts | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
+| Which DSL focus domain ? | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
 | Technologies and Notations used in DSL development | The two DSLs were implemented in the environment proposed in the study. |
 | Is a graphical or textual DSL | DSL1 and DSL2: Textual. |
 | Technique/approach/method to ensure coverage of system with test cases | The two DSLs not presented this data. |
@@ -184,7 +184,7 @@
 | DSL Name | This study not present a name for DSL presented. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | Create a test project, describes SUT behaviour, describes a context for test, create tests scenarios, use data for tests present database and generate test scripts. |
-| Domain for which DSL generates test scripts | In this article presents the DSL use in web applications, but this data not is fixed. |
+| Which DSL focus domain ? | In this article presents the DSL use in web applications, but this data not is fixed. |
 | Technologies and Notations used in DSL development | The abstract syntax has been implemented using Eclipse Modeling Framework (EMF), A graphical editor has been developed using Graphical Modeling Framework (GMF) and the transformation from agnostic test models to collections of specific tests for particular testing platforms is performed by using the operational QVT language (This is OMG’s standard to perform model-to-model transformations between EMF models). |
 | Is a graphical or textual DSL | This is a graphical DSL, similar to traditional UML. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study but depend directly on the test scenarios described in DSL, running only the scenarios described. |
@@ -206,7 +206,7 @@
 | DSL Name | Gherkin Language. |
 | Use or propose a DSL? | Use |
 | DSL Features | Describe features, implement test scenarios for each functionality, generate code structure. |
-| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is applied into web applications. |
+| Which DSL focus domain ? | This DSL is applied into web applications. |
 | Technologies and Notations used in DSL development | This data not is presented in study. |
 | Is a graphical or textual DSL | Gherkin language is textual type. |
 | Technique/approach/method to ensure coverage of system with test cases | This data not is presented in study. |
@@ -228,7 +228,7 @@
 | DSL Name | This data not is presented. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | The DSL presented allows users to write test scripts declaratively and generate test script. |
-| Domain for which DSL generates test scripts | To web applications. |
+| Which DSL focus domain ? | To web applications. |
 | Technologies and Notations used in DSL development | The DSL is an XML-based domain-specific language. |
 | Is a graphical or textual DSL | This study propose a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | This data not is presented into study. |
@@ -250,7 +250,7 @@
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts | @TODO |
+| Which DSL focus domain ? | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
@@ -272,7 +272,7 @@
 | DSL Name | @TODO |
 | Use or propose a DSL? | @TODO |
 | DSL Features | @TODO |
-| Domain for which DSL generates test scripts | @TODO |
+| Which DSL focus domain ? | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
 | Is a graphical or textual DSL | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
