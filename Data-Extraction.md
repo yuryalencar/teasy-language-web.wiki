@@ -198,6 +198,28 @@
 #### A10 - Automated testing framework development based on social interaction and communication principles (2017)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Automated testing framework development based on social interaction and communication principles. |
+| Authors | Andrei Contan, Liviu Miclea and Catalin Dehelean. |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study not detail validation mode and DSL applicability into real scenario. |
+| DSL Name | Gherkin Language. |
+| Use or propose a DSL? | Use |
+| DSL Features | Describe features, implement test scenarios for each functionality, generate code structure. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | This DSL is applied into web applications. |
+| Technologies and Notations used in DSL development | This data not is presented in study. |
+| Is a graphical or textual DSL | Gherkin language is textual type. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented in study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The requirements of the software applications or the behavior of the application are defined using the former structure, where the keywords, Given, When, Then are defined as Steps. Each set of steps is parsed and executed by a specific BDD framework which transforms the business requirements into technical details, code classes and test methods. This Gherkin structure is: Scenario 1: [Title of scenario] / Given: [Context] / And: [Extra and optional details] / When: [Action taken] / Then: [Expected result] / And: [More details on the result]. |
+| Benefits in using DSL | This scenario format used is proving very useful in aligning knowledge and understanding the common principles among programmers, testers and the final client. Moreover, these steps will serve as documentation for the developed application. Carvalho et al [4,5] view BDD as a documentation technique which “automatically validates that the business specifications are properly addressed by the code implemented via the connection mechanisms between the textual description and the technical implementation”. According to the same authors, BDD starts from the idea of the textual description of the requirements using keywords which mark a certain type of sentence and indicate how the that sentence will be translated during the phase of development. Similarly, Tavares et al. [3] address the implications of the BDD as an integration technique of the process of checking and validating during the design phase of the development process. Keogh [6] approaches the BDD principles from a larger perspective and questions the value of BDD throughout the entire development process, especially during the interaction between the client and the technical implementation teams. The author then carries on and claims that BDD is a way which encourages learning, interaction and conversations which may generate new ideas of implementation or testing and even offer improvement feedback. Even if the study the study in [6] does not provide a detailed list of characteristics of the BDD principle, it does manage to prove that BDD offers far more varied and extensive benefits than the simple TDD differentiation. Reuse the implementation steps, Uncoupling the sequences in sub-modules,  Ease of reading and use. |
+| Drawbacks in using DSL | This data not is presented in study. |
+| Trends in using DSL | Initiate several quantitative and qualitative analysis which are meant to identify the social and communication benefits which the BDD principle promotes and how this principle ultimately reflects on the quality of the delivered software. |
+| Others comments about study | This work presents the implementation of an automated testing framework which also addresses the social problems. |
+---------------------------------------------
+
+#### A11 - Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach (2014)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
