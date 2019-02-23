@@ -179,6 +179,28 @@
 | Title of Study | Automated model-based testing based on an agnostic-platform modeling language. |
 | Authors | Concepcion Sanz, Alejandro Salas, Miguel de Miguel, Alejandro Alonso, Juan Antonio de la Puente and Clara Benac. |
 | Year of publication | 2015. |
+| Study objective clearly stated? | Yes.|
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | The study of case is not detailed and not present results of the DSL use. |
+| DSL Name | This study not present a name for DSL presented. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Create a test project, describes SUT behaviour, describes a context for test, create tests scenarios, use data for tests present database and generate test scripts. |
+| Domain for which DSL generates test scripts Domain for which DSL generates test scripts | In this article presents the DSL use in web applications, but this data not is fixed. |
+| Technologies and Notations used in DSL development | The abstract syntax has been implemented using Eclipse Modeling Framework (EMF), A graphical editor has been developed using Graphical Modeling Framework (GMF) and the transformation from agnostic test models to collections of specific tests for particular testing platforms is performed by using the operational QVT language (This is OMG’s standard to perform model-to-model transformations between EMF models). |
+| Is a graphical or textual DSL | This is a graphical DSL, similar to traditional UML. |
+| Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study but depend directly on the test scenarios described in DSL, running only the scenarios described. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The main concepts managed in this package are TestProject, TestSuite and TestCaseBase. TestProject is the root for any test plan, identifying the SystemUnder-Test (SUT) to consider and grouping all the functionalities to test in the application. This element contains an undefined number of TestSuites, each of them can be described as a set of test cases which are functionally related. This TestSuite concept provides complexity to the test plan since it can contain more TestSuites and point to other structural elements, allowing the reuse of testing structures. Finally, a TestSuite - which represents a particular functionality contains the TestCaseBase concept, this is each individual test that need to be considered in the test plan. These three elements have a common superclass (StructuralTestElement) which, among other attributes, owns: information about the result of the execution of that element, annotations to customize attributes when an element is being reused, and a Context attribute to provide behavioural information as well as other kind of parameters necessary at runtime. Another attribute contains the set of requirements covered by a structural element, easing the gathering of elements affected by changes in a requirement. TestCaseBase elements are slightly different from the other structural elements since they are the ones that will provide a unique behaviour to each test. A novelty in this package is the concept of TestScenario, which is only contained by TestCaseBase elements. This concept allows to set the data that will be executed at runtime for a particular TestCaseBase, and represents a possible extension to the set of validations already defined in the TestCaseBase element. Data own a specific structure that allows to use them as a collection (valid/invalid customers), or as a kind of registers, being able to reference specific fields (e.g. name, surname, etc). |
+| Benefits in using DSL | This DSL is similar to an activity diagram in a traditional UML approach. This DSL use data for tests present database. The language includes the reuse of concepts, reducing design time. This approach allows a quick starting of the testing phase, right when the development process begins with the requirements specification. The test plan can be enhanced in an iterative way as more information is obtained from the development process until it captures all the needs established. |
+| Drawbacks in using DSL | Not present support to deal with changes in the SUT. |
+| Trends in using DSL | Some support to deal with changes in the SUT, Increasing the available transformation engines. |
+| Others comments about study | This study presents a powerful DSL for describes test scenarios, but not is validate corretly. Therefore, it is not possible to verify the applicability in intermediate users or beginners in the software testing area. |
+---------------------------------------------
+
+#### A10 - Automated testing framework development based on social interaction and communication principles (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | @TODO |
+| Author | @TODO |
+| Year of publication | @TODO |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
 | DSL Name | @TODO |
