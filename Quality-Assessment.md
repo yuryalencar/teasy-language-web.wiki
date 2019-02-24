@@ -14,28 +14,28 @@
 | A09 |Automated model-based testing based on an agnostic-platform modeling language| Y | Y | Y | P | 3.5 |
 | A10 |Automated testing framework development based on social interaction and communication principles| Y | Y | Y | P | 3.5 |
 | A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| Y | Y | Y | Y | 4.0 |
-| A12 |Echo: A middleware architecture for domain-specific UI test automation| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A13 |Environment Modeling with UML/MARTE to Support Black-Box System Testing for Real-Time Embedded Systems: Methodology and Industrial Case Studies| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A14 |Evolving the ETSI Test Description Language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A15 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A16 |Integrating Requirements Specification and Model-Based Testing in Agile Development| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A17 |Legend: An agile DSL toolset for web acceptance testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A18 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A19 |Modbat: A Model-Based API Tester for Event-Driven Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A20 |Model Based Testing of End-to-End Chains Using Domain Specific Languages| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A21 |Model-Based Testing for the Second Generation of Integrated Modular Avionics| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A22 |Model-Based Test Case Generation for Web Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A23 |On the Industrial Applicability of TextTest: An Empirical Case Study| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A24 |Photon: A Domain-Specific Language for Testing Converged Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A25 |Test automation of a measurement system using a domain-specific modelling language|| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A26 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A27 |Test process improvement with documentation driven integration testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A28 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A29 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A30 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A31 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A32 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A33 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+@TODO |
+| A12 |Environment Modeling with UML/MARTE to Support Black-Box System Testing for Real-Time Embedded Systems: Methodology and Industrial Case Studies| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A13 |Evolving the ETSI Test Description Language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A14 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A15 |Integrating Requirements Specification and Model-Based Testing in Agile Development| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A16 |Legend: An agile DSL toolset for web acceptance testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A17 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A18 |Modbat: A Model-Based API Tester for Event-Driven Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A19 |Model Based Testing of End-to-End Chains Using Domain Specific Languages| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A20 |Model-Based Testing for the Second Generation of Integrated Modular Avionics| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A21 |Model-Based Test Case Generation for Web Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A22 |On the Industrial Applicability of TextTest: An Empirical Case Study| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A23 |Photon: A Domain-Specific Language for Testing Converged Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A24 |Test automation of a measurement system using a domain-specific modelling language|| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A25 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A26 |Test process improvement with documentation driven integration testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A27 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A28 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A29 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A30 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A31 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A32 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 ---------------------------------------
 
 #### Captions
