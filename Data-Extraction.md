@@ -239,7 +239,29 @@
 | Others comments about study | The article focus is propose a framework for test into web applications. Because DSL with join a UTF there are three main cost factors for UTF adoption: Cost of UTF construction. The code for core UTF functionality is nearly 10KLOC and took 3 man-months for developers familiar with Selenium WebDriver, XPath, and TestNG. Cost of specific UI framework-oriented adaptation and extension. Our experience in UTF promotions shows it only takes 5 man-days for developers familiar with HTML, XPath, and Java to adapt UTF to a UI framework like JQuery and Ext. Cost of learning the script language. According to our experience, this only needs one or two hours for testers familiar with XML. |
 ---------------------------------------------
 
-#### A12 - Echo: A middleware architecture for domain-specific UI test automation (2014)
+#### A12 - Evolving the ETSI Test Description Language (2016)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Evolving the ETSI Test Description Language. |
+| Authors | Philip Makedonski, Gusztav Adamis, Martti Kaarik, Finn Kristoffersen, and Xavier Zeitoun. |
+| Year of publication | 2016. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data is presented in this study. |
+| DSL Name | Test Description Language (TDL). |
+| Use or propose a DSL? | Use. |
+| DSL Features | The TDL is intended for the design, documentation, and representation of formal test descriptions for black-box testing following a scenario-based approach describing interactions with the System Under Test (SUT). Test objectives derived from requirements may be attached to different scenarios or even to parts of a scenario. The scenarios are then used as basis for deriving and automating tests. TDL can also be used for the representation of test sequences derived from MBT tools, system simulators, or traces from test execution runs. Domain specification concepts such as abstract events and entities, as well as reusable event occurrence templates, structured test objectives containing event occurrence sequences for initial conditions, expected behaviour, and final conditions, event occurrence specifications containing entity references, event references, event occurrence arguments, and time constraints, extended data specification for literal data used as event occurrence arguments that do not require the definition of data types and data instances. |
+| Which DSL focus domain ? | Systems Telecommunications, automotive, aerospace and healthcare. |
+| Technologies and Notations used in DSL development | Docx4j, Papyrus, Robot framework, Sirius, Xtext, the Exchange Format (XF) serves as basis for the interoperability of tools, OCL to define constraints. |
+| DSL type | Concrete syntax notations may be mapped to the abstract syntax making the elements of the metamodel accessible to users by means of different representations, such as graphical, textual, tabular, tree-based, possibly targeting different levels of abstraction. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not presented into study. Probably not contains in native mode, because this DSL describe systems behaviour, therefore depends the sequences describes. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Test configurations in TDL are composed of at least two component instances, one in the role of Tester and one in the role of SUT, with at least one connection between their gate instances. A component instance inherits the gate instances, timers and variables of the component type it conforms to. A gate instance conforms to a gate type which specifies the data that can be used in interactions over gate instances of that gate type. The Test Behaviour package defines the concepts necessary for the specification of behaviour. These include atomic behaviours, such as interactions for exchanging data between gates of component instances, local or global actions, references to other test descriptions, as well as explicit verdict assignments. Compound behaviours, including conditional, alternative, repeated, interrupt, and default behaviour, are used to group atomic behaviours. The Time package in TDL contains concepts for the specification time operations, time constraints, and timers. Time in TDL is global and progresses monotonically in discrete quantities. TDL offers time operations including Wait and Quiescence, which are used to delay the execution or ensure that no interactions occur in the gates of a component instance in the role of Tester. Timer operations (Start, Stop, Timeout) operate on component instance timers. |
+| Benefits in using DSL | The decomposition of TDL into a multipart standard has the advantage that tool vendors and users can decide which parts they want to conform to. The data concepts in TDL are abstract symbols that can be related by means of data element mappings to concrete data representations stored in external resources, such as TTCN-3 or Extensible Markup Language (XML) documents. Existing UML profile for the language (UT4TDL). |
+| Drawbacks in using DSL | In this DSL not possible test tools reuse and generate executable test. |
+| Trends in using DSL | Map DSL to TTCN-3 and adapt of DSL to specific testing needs, such as security and performance testing. |
+| Others comments about study | This study tells the story of the evolution of TDL from its conception. Test Description Language (TDL) has been developed by European Telecommunications Standarts Institute (ETSI) for bridges the gap between declarative test purposes and imperative test cases by offering a standardised language for the specification of test descriptions. DSL site and related studies: Tdl. http://tdl.etsi.org. Accessed 25 February 2019. |
+---------------------------------------------
+
+#### A13 - From Simulation Data to Test Cases for Fully Automated Driving and ADAS (2016)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | @TODO |
