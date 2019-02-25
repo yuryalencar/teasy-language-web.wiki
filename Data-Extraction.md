@@ -11,7 +11,7 @@
 | DSL Features | In this study they use a Gherkin wich is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
 | Which DSL focus domain ? | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
 | Technologies and Notations used in DSL development | Xtext. |
-| Is a graphical or textual DSL | Gherkin is a textual DSL. |
+| DSL type | Gherkin is a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | The Given-When-Then pattern describing the initial state of the system, the event or action taken, and the expected outcome, respectively. There are two more types of steps called And and But, used after Given and When-steps, respectively, to add additional pre or post-conditions. Scenario outlines may have one or more examples defined in additional data tables that contain concrete test values for several test runs. The table headers define variable names that can be used in the scenario text via between the brackets <> to refer to specific values. Finally, tags, that start with @, allow to organize features and scenarios. |
 | Benefits in using DSL | A DSL is optimized for a given class of domain specific. In the Gherkin case helps a apply BDD tecniques and helps to convert structured natural language statements into executable tests (Authors not present all benefits because the objective this paper is propose a new Process for create a DSL, not a new DSL). |
@@ -33,7 +33,7 @@
 | DSL Features | The Tbl script code provides about 50 instructions that are executed by an interpreter. Instructions fall into two categories: general instructions and test instructions. The first category includes instructions for control flow, arithmetic and relational operations, assignments, and field access. The second category includes instructions for testing purpose like invocation of test drivers, sending and receiving events and so on. |
 | Which DSL focus domain ? | The Tbl intended for implementing test cases for mobile systems, but in 2008 mobille systems is not has Android, iOS or Windows Phone as OS. |
 | Technologies and Notations used in DSL development | The Tbl is developed a fullfeatured development environment based on the Eclipse platform with editor, problem view, console view, launch configuration dialogs and more as expected from a development environment. |
-| Is a graphical or textual DSL | The Tbl is a Textual DSL |
+| DSL type | The Tbl is a Textual DSL |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | All data are presented directly in Tbl Script you can simulate the protocol stack for both sending and receiving events from a test script, the language provides functions to create, send, and receive such events. Events like SDL signals optionally have a payload containing data sent between processes. Tbl provides functions for every event mechanism to create the payload of an event. In case of SDL, the function takes the signal name to create the corresponding signal payload on C++ side. |
 | Benefits in using DSL | About Tbl the authors state that this is a minimalist language, including concepts used for testing and are high level, facilitating the implementation of test cases. |
@@ -54,7 +54,7 @@
 | DSL Features | This DSL models the structure of a web application, express dependencies between workflows in the model, can include reference external test data (using XML) and abstracts from implementation specification data as for example HTML Ids. |
 | Which DSL focus domain ? | The focus of this dsl is in web applications. |
 | Technologies and Notations used in DSL development | For the development of this DSL Xtext and Xtend was used. |
-| Is a graphical or textual DSL | This is a Textual DSL. |
+| DSL type | This is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | User chooses a coverage goal. Example: Covering all transitions or trying to build a tour over all states. For that, DSL and coverage criterion are translated into a NuSMV model. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | Using a UI Mapping. Introducing the views and transitions between them. |
 | Benefits in using DSL | Support to build the model at the same time as the application for this way crosschecks can be performed to ensure both the validity of the application and the model. Support the test-driven development approach because the model can be created prior to the software since the implementation details are isolated in the UI mapping file. Supports the two popular tools: Selenium 2 and Canoo WebTest. Used for create tests scripts and regression tests. |
@@ -76,7 +76,7 @@
 | DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
 | Which DSL focus domain ? | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
 | Technologies and Notations used in DSL development | Ubtl is java based and implemented using Xtext and Xtend. |
-| Is a graphical or textual DSL | Ubtl is a Textual DSL. |
+| DSL type | Ubtl is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | Using DSL depends on the Test Engineer because it defines test cases, but DSL generates a UML / UTP model (just like another verification mode can be used). |
 | System Under Testing (SUT) data are represented in the models and how they are represented | This language is composed of declarations and definitions. In declarations has a SUT element, where the SUT data are inserts. |
 | Benefits in using DSL | This main benifits of this DSL is use only particular aspects of UTP,  thereby allowing the MDD proccess to be narrowed to specific need,  such as supporting code generation facilities for certain types of tests or even specific statements within tests. This textual language is automatically compiled to UML in conjunction with UTP. The benefit of using Ubtl for a code generator is that related UML and UTP models are always generated in the same way. Another advantage is that a test engineer engaged in developing tests is prevented from providing specifications that contain UML or UTP elements and features not supported by the underlying code generators. For create tests using this DSL can use Eclipse IDE for Ubtl, which automatically validates whether the code contains errors or missing properties and provides content assistance. |
@@ -98,7 +98,7 @@
 | DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit a code in running, through script pause. |
 | Which DSL focus domain ? | This DSL has a focus in Web Applications. |
 | Technologies and Notations used in DSL development | The ATAP DSL has been implemented using the Xtext and Xbase frameworks and follows the Gherkin syntax and the code generation is written using the Xtend programming language. |
-| Is a graphical or textual DSL | This study presents a Textual DSL. |
+| DSL type | This study presents a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | A test automation script in ATAP consists of two files – one file where the objects are declared and the other where the test steps are declared.  |
 | Benefits in using DSL | This DSL allows making it easy to author and maintain the automation scripts. Converts the statements written in the DSL into Java code using Selenium WebDriver and has a Gherkin syntax. |
@@ -120,7 +120,7 @@
 | DSL Features | Create automated test cases with or without parametrized data. (English-like) |
 | Which DSL focus domain ? | In this study is presented only the application of DSL with Web applications. |
 | Technologies and Notations used in DSL development | Each automated test step is implemented as a C# class and bound via regular expression. |
-| Is a graphical or textual DSL | This is a Textual DSL with a editor customized. |
+| DSL type | This is a Textual DSL with a editor customized. |
 | Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | Data are insert in script or add in table with identifier, and this identifier can insert in script for use parametrized data. |
 | Benefits in using DSL | These studies present how benefits: Create automated test steps specified by a natural language which is understandable by a non-technical person, Saved time and better coverage, Better multifunctional teams and Negative tests. |
@@ -142,7 +142,7 @@
 | DSL Features | This functionalities of this DSL are: Find a difficult memory leak in a C++ program, NOMAD, Verify a crucial mathematical point inside NOMAD, Find possible interference bugs in NOMAD and DSL specifications directly in source code, and not affect your compilation. |
 | Which DSL focus domain ? | This DSL is for C++ applications. |
 | Technologies and Notations used in DSL development | This DSL use AspectC++. |
-| Is a graphical or textual DSL | The DSL presented in this study is a Textual type. |
+| DSL type | The DSL presented in this study is a Textual type. |
 | Technique/approach/method to ensure coverage of system with test cases | Does not presented this data. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | For DSL use require the DSL lines describing a test aspect to start with the “////” symbol. All lines define one test aspect must be consecutive and at least one non-DSL line must separate two aspect definitions. The first line for a definition contains the name of the aspect and is defined via: //// name: AspectName. The second line contains the type of the aspect in the form: //// type: AspectType. ACRE currently supports four types of aspects: counter, logging, timing, and checking. |
 | Benefits in using DSL | Developers/Testers who use this DSL do not need expertise in AOP(Aspect Oriented Programming) development. |
@@ -164,7 +164,7 @@
 | DSL Features | DSL1: Create a test cases for future testers. / DSL2: Create a test cases for future testers with extensions for facilitates a creation. |
 | Which DSL focus domain ? | DSL1 and DSL2: Acceptance tests for web applications. But this DSL not generates test scripts. |
 | Technologies and Notations used in DSL development | The two DSLs were implemented in the environment proposed in the study. |
-| Is a graphical or textual DSL | DSL1 and DSL2: Textual. |
+| DSL type | DSL1 and DSL2: Textual. |
 | Technique/approach/method to ensure coverage of system with test cases | The two DSLs not presented this data. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | DSL1: It consists of only two predefined keywords, the keyword step, denoted by "-" and the keyword "check". The resulting documents can be used to preserve knowledge, in the form of natural language instructions, for a future human testator. / DSL2: Basically is the DSL1 with extensions for facilitates a creation and compreension the test cases. |
 | Benefits in using DSL | DSL1: Allows the tester complete freedom in writing the test case and may represent a test language introduced first in a company for providing initial tool support in writing acceptance tests. / DSL2: The language DSL2, has been enriched with language extensions from the actual application domain, to allows a faster definition of tests in that language, compared to DSL1. |
@@ -186,7 +186,7 @@
 | DSL Features | Create a test project, describes SUT behaviour, describes a context for test, create tests scenarios, use data for tests present database and generate test scripts. |
 | Which DSL focus domain ? | In this article presents the DSL use in web applications, but this data not is fixed. |
 | Technologies and Notations used in DSL development | The abstract syntax has been implemented using Eclipse Modeling Framework (EMF), A graphical editor has been developed using Graphical Modeling Framework (GMF) and the transformation from agnostic test models to collections of specific tests for particular testing platforms is performed by using the operational QVT language (This is OMG’s standard to perform model-to-model transformations between EMF models). |
-| Is a graphical or textual DSL | This is a graphical DSL, similar to traditional UML. |
+| DSL type | This is a graphical DSL, similar to traditional UML. |
 | Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study but depend directly on the test scenarios described in DSL, running only the scenarios described. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | The main concepts managed in this package are TestProject, TestSuite and TestCaseBase. TestProject is the root for any test plan, identifying the SystemUnder-Test (SUT) to consider and grouping all the functionalities to test in the application. This element contains an undefined number of TestSuites, each of them can be described as a set of test cases which are functionally related. This TestSuite concept provides complexity to the test plan since it can contain more TestSuites and point to other structural elements, allowing the reuse of testing structures. Finally, a TestSuite - which represents a particular functionality contains the TestCaseBase concept, this is each individual test that need to be considered in the test plan. These three elements have a common superclass (StructuralTestElement) which, among other attributes, owns: information about the result of the execution of that element, annotations to customize attributes when an element is being reused, and a Context attribute to provide behavioural information as well as other kind of parameters necessary at runtime. Another attribute contains the set of requirements covered by a structural element, easing the gathering of elements affected by changes in a requirement. TestCaseBase elements are slightly different from the other structural elements since they are the ones that will provide a unique behaviour to each test. A novelty in this package is the concept of TestScenario, which is only contained by TestCaseBase elements. This concept allows to set the data that will be executed at runtime for a particular TestCaseBase, and represents a possible extension to the set of validations already defined in the TestCaseBase element. Data own a specific structure that allows to use them as a collection (valid/invalid customers), or as a kind of registers, being able to reference specific fields (e.g. name, surname, etc). |
 | Benefits in using DSL | This DSL is similar to an activity diagram in a traditional UML approach. This DSL use data for tests present database. The language includes the reuse of concepts, reducing design time. This approach allows a quick starting of the testing phase, right when the development process begins with the requirements specification. The test plan can be enhanced in an iterative way as more information is obtained from the development process until it captures all the needs established. |
@@ -208,7 +208,7 @@
 | DSL Features | Describe features, implement test scenarios for each functionality, generate code structure. |
 | Which DSL focus domain ? | This DSL is applied into web applications. |
 | Technologies and Notations used in DSL development | This data not is presented in study. |
-| Is a graphical or textual DSL | Gherkin language is textual type. |
+| DSL type | Gherkin language is textual type. |
 | Technique/approach/method to ensure coverage of system with test cases | This data not is presented in study. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | The requirements of the software applications or the behavior of the application are defined using the former structure, where the keywords, Given, When, Then are defined as Steps. Each set of steps is parsed and executed by a specific BDD framework which transforms the business requirements into technical details, code classes and test methods. This Gherkin structure is: Scenario 1: [Title of scenario] / Given: [Context] / And: [Extra and optional details] / When: [Action taken] / Then: [Expected result] / And: [More details on the result]. |
 | Benefits in using DSL | This scenario format used is proving very useful in aligning knowledge and understanding the common principles among programmers, testers and the final client. Moreover, these steps will serve as documentation for the developed application. Carvalho et al [4,5] view BDD as a documentation technique which “automatically validates that the business specifications are properly addressed by the code implemented via the connection mechanisms between the textual description and the technical implementation”. According to the same authors, BDD starts from the idea of the textual description of the requirements using keywords which mark a certain type of sentence and indicate how the that sentence will be translated during the phase of development. Similarly, Tavares et al. [3] address the implications of the BDD as an integration technique of the process of checking and validating during the design phase of the development process. Keogh [6] approaches the BDD principles from a larger perspective and questions the value of BDD throughout the entire development process, especially during the interaction between the client and the technical implementation teams. The author then carries on and claims that BDD is a way which encourages learning, interaction and conversations which may generate new ideas of implementation or testing and even offer improvement feedback. Even if the study the study in [6] does not provide a detailed list of characteristics of the BDD principle, it does manage to prove that BDD offers far more varied and extensive benefits than the simple TDD differentiation. Reuse the implementation steps, Uncoupling the sequences in sub-modules,  Ease of reading and use. |
@@ -230,7 +230,7 @@
 | DSL Features | The DSL presented allows users to write test scripts declaratively and generate test script. |
 | Which DSL focus domain ? | To web applications. |
 | Technologies and Notations used in DSL development | The DSL is an XML-based domain-specific language. |
-| Is a graphical or textual DSL | This study propose a textual DSL. |
+| DSL type | This study propose a textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | This data not is presented into study. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | A user needs to enter a query string , then clicks the Query button to see available templates that can be deployed in a virtualization environment. Finally, the user selects one template by clicking the Rec. button in that row, after which the recommended template will be removed from the template list. Though this scenario presented into study is specific, the structure of the Web page and related interactions are common. Each test step is encoded with <event>, which has four attributes, id denotes the target (Web widget or control) involved in the interaction, name and value denote the operation performed on and the value property of the widget, respectively. Another attribute wait denotes the time needed for Web page rendering after the interaction. A tester can write a piece of script simply as a pattern of <web widget, [operation], [value], [wait]>, and UTF (Framework proposed) allows some parts of the pattern to be omitted since they have default values according to the context. |
 | Benefits in using DSL | The authors experiences show UTF can greatly reduce the cost of adopting automated testing and facilitate its institutionalization. The central idea is writing scripts in a high-level abstraction to improve productivity and lower maintenance cost, and separate widget localization from scripts with design contracts between test scripts and code implementations. Decoupling test scripts from code implementation to reduce the change effects caused by the latter as much as possible. User-oriented. Making test scripts easy to read, write and maintain for all stakeholders of a system, including nontechnicians and even end users. Adopting the approach, which includes infrastructure construction and usage learning, is easy and can be afforded by most (if not all) companies and organizations. Fitting into most test scenarios and providing extension and adaptation mechanisms for those not directly supported scenarios with little effort. |
@@ -252,7 +252,7 @@
 | DSL Features | @TODO |
 | Which DSL focus domain ? | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
-| Is a graphical or textual DSL | @TODO |
+| DSL type | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
 | System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
 | Benefits in using DSL | @TODO |
@@ -274,7 +274,7 @@
 | DSL Features | @TODO |
 | Which DSL focus domain ? | @TODO |
 | Technologies and Notations used in DSL development | @TODO |
-| Is a graphical or textual DSL | @TODO |
+| DSL type | @TODO |
 | Technique/approach/method to ensure coverage of system with test cases | @TODO |
 | System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
 | Benefits in using DSL | @TODO |
