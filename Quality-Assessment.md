@@ -14,7 +14,7 @@
 | A09 |Automated model-based testing based on an agnostic-platform modeling language| Y | Y | Y | P | 3.5 |
 | A10 |Automated testing framework development based on social interaction and communication principles| Y | Y | Y | P | 3.5 |
 | A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| Y | Y | Y | Y | 4.0 |
-| A12 |Evolving the ETSI Test Description Language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A12 |Evolving the ETSI Test Description Language| Y | Y | Y | Y | 4.0 |
 | A13 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A14 |Integrating Requirements Specification and Model-Based Testing in Agile Development| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A15 |Legend: An agile DSL toolset for web acceptance testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
