@@ -264,6 +264,28 @@
 #### A13 - From Simulation Data to Test Cases for Fully Automated Driving and ADAS (2016)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | From Simulation Data to Test Cases for Fully Automated Driving and ADAS. |
+| Authors | Christoph Sippl, Florian Bock, David Wittmann, Harald Altinger, and Reinhard German. |
+| Year of publication | 2016. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study not presents DSL use into real scenario. |
+| DSL Name | This data not is presented into study. |
+| Use or propose a DSL? | Use. |
+| DSL Features | This textual DSL can directly use syntax and semantics of the situation catalogue and the system requirements for describes test cases. |
+| Which DSL focus domain ? | Fully Automated Driving and ADAS (Advanced Driver Assistance Systems). |
+| Technologies and Notations used in DSL development | This data not is presented into study. |
+| DSL type | This is a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | To ensure coverage this DSL uses simulation data to create test cases. But all possible scenarios are not covered. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Using the extracted descriptions and the system requirement, the test cases for all relevant objects of the situation can be generated automatically. This data are inserts directly into test cases. |
+| Benefits in using DSL | The advantage of this approach (Using DSL for create test cases) is the maintenance of readability for humans and the use of standards already specified. Using DSLs, situations can be presented in a formal and textual way, understandable by humans and linked to system requirements. |
+| Drawbacks in using DSL | The concept presented derives test cases, but no actual test oracle. Comparison of system behavior with extracted test criteria may be potentially automated, but will not be considered. Another problem that needs to be addressed is how an automated valuation method can be configured. To this day, a human testing specialist needs to assess each situation. A first implementation of a test oracle can be to define a past test case, avoiding a collision with other objects and not generate test scripts. |
+| Trends in using DSL | Exact definition of  occupancy probability and its parameterization, other parameters, such as traffic rules violation and atypical behavior, will be included to cover more specific developer requirements and get a more detailed classification of the execution structure of the situation. An formal and abstract description capable of constructing the situation catalog and using a DSL to automatically link the requirements and derive the executable test cases. |
+| Others comments about study | In this paper are presented a new concept on deriving test cases from simulation data and outline challenging tasks when testing and validating fully automated driving functions and Advanced Driver Assistance Systems (ADAS). The main type of artifact in this study case are the test cases extracted from situations, which can be used in manual and automated system tests. |
+---------------------------------------------
+
+#### A13 - Integrating Requirements Specification and Model-Based Testing in Agile Development (2018)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
