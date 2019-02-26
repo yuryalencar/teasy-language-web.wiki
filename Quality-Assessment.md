@@ -15,7 +15,7 @@
 | A10 |Automated testing framework development based on social interaction and communication principles| Y | Y | Y | P | 3.5 |
 | A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| Y | Y | Y | Y | 4.0 |
 | A12 |Evolving the ETSI Test Description Language| Y | Y | Y | Y | 4.0 |
-| A13 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A13 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| P | Y | P | Y | 3.0 |
 | A14 |Integrating Requirements Specification and Model-Based Testing in Agile Development| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A15 |Legend: An agile DSL toolset for web acceptance testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
