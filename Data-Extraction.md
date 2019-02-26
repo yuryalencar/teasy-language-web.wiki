@@ -283,7 +283,7 @@
 | Others comments about study | In this paper are presented a new concept on deriving test cases from simulation data and outline challenging tasks when testing and validating fully automated driving functions and Advanced Driver Assistance Systems (ADAS). The main type of artifact in this study case are the test cases extracted from situations, which can be used in manual and automated system tests. |
 ---------------------------------------------
 
-#### A13 - Integrating Requirements Specification and Model-Based Testing in Agile Development (2018)
+#### A14 - Integrating Requirements Specification and Model-Based Testing in Agile Development (2018)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | @TODO |
