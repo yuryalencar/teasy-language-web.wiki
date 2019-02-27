@@ -286,6 +286,28 @@
 #### A14 - Integrating Requirements Specification and Model-Based Testing in Agile Development (2018)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Integrating Requirements Specification and Model-Based Testing in Agile Development. |
+| Authors | Dalton N. Jorge, Patrícia D. L. Machado, Everton L. G. Alves, Wilkerson L. Andrade. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | The participants number not represent all population. |
+| DSL Name | Claret |
+| Use or propose a DSL? | Propose |
+| DSL Features | Describe use cases, pre and post conditions, alternatives flows and exceptions flows, test generation with toolset. CLARET tool compiles the use case specifications for generating: i) TGF test models for MBT and ii) RE Docs for communication with stakeholders in the RE process. |
+| Which DSL focus domain ? | This study presents as industrial applications, the DSL generates tests for the LTS-BT tool that is used to test embedded systems. |
+| Technologies and Notations used in DSL development | Extended Backus-Naur Form (EBNF), It can be considered a metalanguage because it is a language to describe other languages. |
+| DSL type | Claret is a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | In the MBT flow, from (validated) TGF models, test cases can be generated using the LTS-BT tool. LTS-BT can generate test cases extracting paths from TGF models using a Depth-First Search (DFS) algorithm based on coverage criteria and also test suite reduction strategies. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | CLARET has structure and syntax containing the main fields required by a use case document (systemName, usecase, actor, preCondition, postCondition, basic, alternative, and exception). All fields are aligned with the UML use case definition, minimizing the learning curve of CLARET also has similarity with JSON syntax. |
+| Benefits in using DSL | Allows the creation of use case specifications using natural language to be used as central artifacts for both RE (Requirements Engineering) and MBT(Model-Based Testing) practices. Can document use cases in a cost-effective way. CLARET use cases are easy to read and write. Can generate RE documents in different formats. CLARET toolset exports formatted documents according to a template defined by industry partners. Generated test cases can be exported in an XML format accepted as input by Testlink. |
+| Drawbacks in using DSL | Keeping RE documents updated requires considerable effort, One of the challenges presented to introduce the CLARET notation for requirements specification is the lack of sufficient experience of the participants on writing requirements, especially use cases. As RE is not an established practice in the agile community, developers may invest most of their training time on improving their programming and testing skills. |
+| Trends in using DSL | In this case provide guidelines for building expressive CLARET artifacts. As the steps of CLARET use cases are described by using NL, their expressiveness might vary according to aspects such as the experience of who is writing them. |
+| Others comments about study | In this study,  presents cooperation with industry partners. This study presents EBNF Production Rules the Claret language. |
+---------------------------------------------
+
+#### A15 - Legend: An agile DSL toolset for web acceptance testing (2014)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
