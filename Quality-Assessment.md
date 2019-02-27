@@ -16,7 +16,7 @@
 | A11 |Automated Web Testing Based on Textual-visual UI Patterns: The UTF Approach| Y | Y | Y | Y | 4.0 |
 | A12 |Evolving the ETSI Test Description Language| Y | Y | Y | Y | 4.0 |
 | A13 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| P | Y | P | Y | 3.0 |
-| A14 |Integrating Requirements Specification and Model-Based Testing in Agile Development| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A14 |Integrating Requirements Specification and Model-Based Testing in Agile Development| Y | Y | Y | Y | 4.0 |
 | A15 |Legend: An agile DSL toolset for web acceptance testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A17 |Modbat: A Model-Based API Tester for Event-Driven Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
