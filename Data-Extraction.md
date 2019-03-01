@@ -308,6 +308,29 @@
 #### A15 - Legend: An agile DSL toolset for web acceptance testing (2014)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Legend: An agile DSL toolset for web acceptance testing. |
+| Authors | Tariq M. King, Gabriel Nunez, Dionny Santiago, Adam Cando, and Cody Mack. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | There is no empirical analysis or study related to the applicability of DSL, not just an example. |
+| DSL Name | 2014. |
+| Use or propose a DSL? | Use. |
+| DSL Features | The DSL Contains: (1) Abstract Test Commands – a set of action and assertion commands, which apply input to and validate the output of the system under test respectively; (2) Application and Configuration Models – object-oriented abstractions of the web UI, along with reusable test operations called macros, named using domain terminology; and (3) Test Automation Tools and Frameworks – programs and libraries for interacting with the UI and persistent storage of the system under test (Similar with Gherkin syntax). The DSL compiler that supports
+the execution and debugging of automated tests. |
+| Which DSL focus domain ? | This DSL presents focus into Web Acceptance Tests. |
+| Technologies and Notations used in DSL development | This data not is presented in this study. |
+| DSL type | The DSL presented is Textual. |
+| Technique/approach/method to ensure coverage of system with test cases | The User Story can relationship with DSL script for traceability, but not present other coverage mode. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Any data values specified in tests may be replaced with formal parameters defined by prefixing a parameter name with the @ symbol, e.g., @username. The actual values used in parameterized tests are maintained in the Data Manager window. |
+| Benefits in using DSL | The benefits are presented in general mode: DSLs provide stakeholders with a common vocabulary for describing application elements and behaviors. Using a common language helps to improve communication in software projects, and reduces the probability of errors that may arise due to misunderstandings between stakeholders.  |
+| Drawbacks in using DSL | This data not is presented in this study. |
+| Trends in using DSL | Database interaction. |
+| Others comments about study | This study describe Legend, a toolset that leverages domain-specific language to streamline functional testing in agile projects. Define Macros, Macros are reusable, user-defined test commands that may have data associated with them. |
+---------------------------------------------
+
+#### A16 - LiFT: Driving Development Using a Business-Readable DSL for Web Testing (2010)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
