@@ -18,7 +18,7 @@
 | A13 |From Simulation Data to Test Cases for Fully Automated Driving and ADAS| P | Y | P | Y | 3.0 |
 | A14 |Integrating Requirements Specification and Model-Based Testing in Agile Development| Y | Y | Y | Y | 4.0 |
 | A15 |Legend: An agile DSL toolset for web acceptance testing| P | Y | Y | P | 3.0 |
-| A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| Y | Y | Y | Y | 4.0 |
 | A17 |Modbat: A Model-Based API Tester for Event-Driven Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A18 |Model Based Testing of End-to-End Chains Using Domain Specific Languages| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A19 |Model-Based Testing for the Second Generation of Integrated Modular Avionics| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
