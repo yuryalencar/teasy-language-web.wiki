@@ -331,6 +331,28 @@ the execution and debugging of automated tests. |
 #### A16 - LiFT: Driving Development Using a Business-Readable DSL for Web Testing (2010)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | LiFT: Driving Development Using a Business-Readable DSL for Web Testing. |
+| Authors | Robert Chatley, John Ayres and Tom White. |
+| Year of publication | 2010. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data is presented in this study. |
+| DSL Name | This data not is presented in study. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Create test scripts. |
+| Which DSL focus domain ? | Web Applications. |
+| Technologies and Notations used in DSL development | The DSL presented is a domain-specific language embedded within JAVA and use JUnit, HtmlUnit for define and run created tests. |
+| DSL type | This is a Textual DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented, but probably not contains because depends of the test cases described. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The SUT data are inserted directly into test scripts using the DSL. The insertion is similar with JUnit Tests. |
+| Benefits in using DSL | Can write automated tests that read almost like natural language, allowing business requirements to be expressed very clearly. This allows development to be driven from tests that are created by developers and customers together, helping give all stakeholders confidence that the right things are being tested. This makes it easy to match tests again customer requirements as it is possible for the customer to validate the tests that have been written to check that they are testing the behaviour that they expect, before the implementation is started. |
+| Drawbacks in using DSL | The converting from a more procedural style to the more declarative literate style was difficult for some developers in the case study. |
+| Trends in using DSL | Investigate the possibility of translating the framework to another language and enable other domains to be tested. Up to now the DSL have focussed on the domain of web applications, but it may be possible to reengineer the tool set to allow different drivers to be plugged in, and the syntax extended to fit different domains. Then could maybe support testing desktop GUI applications, XML web services, and other data formats such as flat files or spreadsheets. |
+| Others comments about study | This scripts createds by DSL are very similar to JUnit. |
+---------------------------------------------
+
+#### A17 - Modbat: A Model-Based API Tester for Event-Driven Systems (2013)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
