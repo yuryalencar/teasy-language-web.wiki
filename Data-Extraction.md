@@ -353,6 +353,28 @@ the execution and debugging of automated tests. |
 #### A17 - Modbat: A Model-Based API Tester for Event-Driven Systems (2013)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Modbat: A Model-based API Tester for Event-driven Systems. |
+| Authors | Cyrille Artho, Armin Biere, Masami Hagiya, Eric Platon, Martina Seidl, Yoshinori Tanabe, and Mitsuharu Yamamoto. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Yes, all data is presented in this study. |
+| DSL Name | This data not is presented in this study. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Supports non-determinism both in the specification (to simulate faults or non-deterministic events) and in handling the resulting SUT behavior (to handle faults or exceptions). It is, to authors knowledge, the only tool both supporting non-determinism and exceptions as primary constructs. Insert pre-conditions. |
+| Which DSL focus domain ? | Event-driven or input/output-driven systems (Online and Offline). |
+| Technologies and Notations used in DSL development | This notation is designed as an embedded DSL on top of the Scala programming language and has compatibility with Java and Java PathFinder . |
+| DSL type | This DSL is Textual type. |
+| Technique/approach/method to ensure coverage of system with test cases | The study not present this data it only argues that the approach to test case derivation uses only one random seed as a persistent state. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This language describes the transitions of a system using the extended finite state machine model by inserting the values or variables that will be used for assertion directly in the DSL. |
+| Benefits in using DSL | Compared to other tools, Modbat’s notation is more concise. Modbat supports JUnit style test code generation or a stand-alone format that uses its own test harness. |
+| Drawbacks in using DSL | Requires knowledge of Finite State Machines. The choice of appropriate model states and variables at the right level of abstraction requires experience and precise reasoning about the system specification. |
+| Trends in using DSL | Investigate coverage-based approaches in a way that even splits large sets of tests into small pieces and integrate Modbat with other tools to generate test data and consider the exhaustive search for finite models. |
+| Others comments about study | Mobat use EFSM for describe SUT behaviour. Domain specific language that supports state machines and exceptions as first class constructs. This model notation also handles non-determinism in the system under test, and supports alternative continuations of test cases depending on the outcome of non-deterministic operations. Modbat loads the compiled model and tests it against the SUT. Normally, Modbat runs in the normal Java Virtual Machine (JVM), and executes test cases online against the test specification. Failed tests are reported and can optionally be written to a Java or Scala source file as unit tests.  |
+---------------------------------------------
+
+#### A18 - Model Based Testing of End-to-End Chains Using Domain Specific Languages (2009)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
