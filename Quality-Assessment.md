@@ -20,20 +20,19 @@
 | A15 |Legend: An agile DSL toolset for web acceptance testing| P | Y | Y | P | 3.0 |
 | A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| Y | Y | Y | Y | 4.0 |
 | A17 |Modbat: A Model-Based API Tester for Event-Driven Systems| Y | Y | Y | Y | 4.0 |
-| A18 |Model Based Testing of End-to-End Chains Using Domain Specific Languages| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A19 |Model-Based Testing for the Second Generation of Integrated Modular Avionics| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A20 |Model-Based Test Case Generation for Web Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A21 |On the Industrial Applicability of TextTest: An Empirical Case Study| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A22 |Photon: A Domain-Specific Language for Testing Converged Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A23 |Test automation of a measurement system using a domain-specific modelling language|| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A24 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A25 |Test process improvement with documentation driven integration testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A26 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A27 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A28 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A29 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A30 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A31 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A18 |Model-Based Testing for the Second Generation of Integrated Modular Avionics| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A19 |Model-Based Test Case Generation for Web Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A20 |On the Industrial Applicability of TextTest: An Empirical Case Study| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A21 |Photon: A Domain-Specific Language for Testing Converged Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A22 |Test automation of a measurement system using a domain-specific modelling language|| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A23 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A24 |Test process improvement with documentation driven integration testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A25 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A26 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A27 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A28 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A20 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A30 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 ---------------------------------------
 
 #### Captions
