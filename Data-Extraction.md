@@ -419,23 +419,23 @@ the execution and debugging of automated tests. |
 #### A20 - Photon: A Domain-Specific Language for Testing Converged Applications (2009)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Authors | @TODO |
-| Year of publication | @TODO |
-| Study objective clearly stated? | @TODO |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | @TODO |
-| Use or propose a DSL? | @TODO |
-| DSL Features | @TODO |
-| Which DSL focus domain ? | @TODO |
-| Technologies and Notations used in DSL development | @TODO |
-| DSL type | @TODO |
-| Technique/approach/method to ensure coverage of system with test cases | @TODO |
-| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
-| Benefits in using DSL | @TODO |
-| Drawbacks in using DSL | @TODO |
-| Trends in using DSL | @TODO |
-| Others comments about study | @TODO |
+| Title of Study | Photon: A Domain-Specific Language for Testing Converged Applications. |
+| Authors | Anne Miller, Balaji Kumar and Anukul Singhal. |
+| Year of publication | 2009. |
+| Study objective clearly stated? | True |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study is deprecated due to the evolution of the telephone service since 2009. |
+| DSL Name | Photonese. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Define test scripts. |
+| Which DSL focus domain ? | Converged Applications. |
+| Technologies and Notations used in DSL development | For the current implementation of Photon, the Ruby scripting language was chosen. |
+| DSL type | Textual type. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The Photon Testcase composer must create a separate class for each Testcase definition. Each Testcase class must inherit from Photon::Testcase, and must define the following methods: * initializeTestcase: Any initial setup, including assigning Resources in the resources Array argument to instance variables for ease of use within the runTestcase method;  * runTestcase: This method should consist of a series of statements which execute common actions on the Resource(s) which the Testcase was passed in its initialize method; *  reportTestcaseResults: This method should be used to parse the results of the common actions in the runTestcase method, and uniquely define the success or failure of the Testcase; * class method getRequiredResourceMaps: This method is called by the TestcaseManager in order to check out the Resources which are needed by the Testcase. Because each Testcase will require a unique combination of Resources, each class must define this method separately; * class method getRequiredParameters: This method is called by the TestcaseManager in order to check what parameters are required by the Testcase. Because each Testcase will require a unique combination of Parameters, each class must define this method separately. Testcases which do not require any parameters are not required to define this method. |
+| Benefits in using DSL | Because the DSLs is based into Ruby: Lightweight, interpreted, Easy to learn, Available on all major platforms, Object-oriented and Strong open source user community. |
+| Drawbacks in using DSL | No guarantee that test cases will be executed in order. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | This study does not fully describe the DSL Photonese used. |
 ---------------------------------------------
 
 #### Article Name (YEAR)
