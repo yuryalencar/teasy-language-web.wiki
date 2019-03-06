@@ -438,6 +438,28 @@ the execution and debugging of automated tests. |
 | Others comments about study | This study does not fully describe the DSL Photonese used. |
 ---------------------------------------------
 
+#### A21 - Test automation of a measurement system using a domain-specific modelling language (2016)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | @TODO |
+| Author | @TODO |
+| Year of publication | @TODO |
+| Study objective clearly stated? | @TODO |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
+| DSL Name | @TODO |
+| Use or propose a DSL? | @TODO |
+| DSL Features | @TODO |
+| Which DSL focus domain ? | @TODO |
+| Technologies and Notations used in DSL development | @TODO |
+| DSL type | @TODO |
+| Technique/approach/method to ensure coverage of system with test cases | @TODO |
+| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
+| Benefits in using DSL | @TODO |
+| Drawbacks in using DSL | @TODO |
+| Trends in using DSL | @TODO |
+| Others comments about study | @TODO |
+---------------------------------------------
+
 #### Article Name (YEAR)
 | Data | Response |
 | ---- | -------- |
