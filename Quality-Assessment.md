@@ -21,7 +21,7 @@
 | A16 |LiFT: Driving Development Using a Business-Readable DSL for Web Testing| Y | Y | Y | Y | 4.0 |
 | A17 |Modbat: A Model-Based API Tester for Event-Driven Systems| Y | Y | Y | Y | 4.0 |
 | A18 |Model-Based Test Case Generation for Web Applications| Y | Y | Y | P | 3.5 |
-| A19 |On the Industrial Applicability of TextTest: An Empirical Case Study| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A19 |On the Industrial Applicability of TextTest: An Empirical Case Study| Y | Y | P | P | 3.0 |
 | A20 |Photon: A Domain-Specific Language for Testing Converged Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A21 |Test automation of a measurement system using a domain-specific modelling language|| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A22 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
