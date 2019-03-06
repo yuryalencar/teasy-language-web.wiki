@@ -397,8 +397,30 @@ the execution and debugging of automated tests. |
 #### A19 - On the Industrial Applicability of TextTest: An Empirical Case Study (2015)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | On the Industrial Applicability of TextTest: An Empirical Case Study. |
+| Authors | Emil Alegroth, Geoffrey Bache and Emily Bache. |
+| Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | This data not is presented in this study. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Ensures high understanding, DSL defined actions can also be grouped to create more advanced events. |
+| Which DSL focus domain ? | Java and Python based applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Textual type. |
+| Technique/approach/method to ensure coverage of system with test cases | This DSL not ensure coverage. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The UI map serves as an intermediary layer that connects interactions with GUI components, identified through component properties such as ID or label, with user-defined actions written in natural language. As an example, the map of the user interface may include a translation of the formal action "click <button =" start ">" for the DSL notation "Start processing". |
+| Benefits in using DSL | High script readability. |
+| Drawbacks in using DSL | This DSL not ensure coverage. |
+| Trends in using DSL | This data not is presented in this study. |
+| Others comments about study | Every time a new script is recorded, the recorder will try to link the formal actions of the new script to already specified DSL notations, mitigating the need for manual “refactoring” of scripts. |
+---------------------------------------------
+
+#### A20 - Photon: A Domain-Specific Language for Testing Converged Applications (2009)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
-| Author | @TODO |
+| Authors | @TODO |
 | Year of publication | @TODO |
 | Study objective clearly stated? | @TODO |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
