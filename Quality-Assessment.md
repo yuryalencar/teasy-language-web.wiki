@@ -24,7 +24,7 @@
 | A19 |On the Industrial Applicability of TextTest: An Empirical Case Study| Y | Y | P | P | 3.0 |
 | A20 |Photon: A Domain-Specific Language for Testing Converged Applications| P | Y | P | N | 2.0 |
 | A21 |Test automation of a measurement system using a domain-specific modelling language| Y | Y | Y | Y | 4.0 |
-| A22 |Test descriptions with ETSI TDL| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A22 |Test descriptions with ETSI TDL| Y | Y | Y | Y | 4.0 |
 | A23 |Test process improvement with documentation driven integration testing| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A24 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A25 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
