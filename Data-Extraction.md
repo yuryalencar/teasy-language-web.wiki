@@ -441,6 +441,28 @@ the execution and debugging of automated tests. |
 #### A21 - Test automation of a measurement system using a domain-specific modelling language (2016)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Test automation of a measurement system using a domain-specific modelling language. |
+| Authors | Tomaž Kos, Marjan Mernik, Tomaž Kosar. |
+| Year of publication | 2016. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Sequencer. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Test assertions, Definitions of expected values, and Test-reports. Sequencer is a DSML similar with activity diagram.  |
+| Which DSL focus domain ? | JUnit for JAVA or the DUnit for Delphi users. |
+| Technologies and Notations used in DSL development | Sequencer, as other DSMLs, is developed using a metamodel based into studies: Model-driven development: a metamodeling foundation, A configurable visual programming environment: a tool for domainspecific programming, A domain-specific language for context modeling in context-aware systems. Unit testing is usually connected with the JUnit testing framework (JUnit) and DUnit or Delphi could also be used in Sequencer. |
+| DSL type | This is a Graphical DSL. |
+| Technique/approach/method to ensure coverage of system with test cases | The domain test engine transforms those test-cases into execution models and processes them in the same order as the test-cases were defined by the end-user. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | To concept definition, the notation needs to be defined within the Sequencer. Building blocks, visual representations, are assigned to constructs. They are divided into shapes and connections (relationships between concepts). In Sequencer, each shape consists of a different colour, size, and form (e.g., rectangle, diamond, and ellipse), whilst the connection is fixed and has a unique form (a line with an arrow). Each shape belongs to exactly one building block. Each building block represents an action to be executed. The execution begins in the starting building block (marked with a circle) and continues with the connected building block. |
+| Benefits in using DSL | The domain experts can create testcases within SeTT for each part of the measurement system, in order to check and evaluate its behaviour. The measurement concepts in Sequencer are problem independent which makes the Sequencer useful within different fields (e.g., automotive, aerospace, transportation, industrial, and civil engineering). |
+| Drawbacks in using DSL | Test-cases could be written after the generated code. However, these would be feasible only for programming engineers, not for domain engineers without programming skills. Not supports automatic test generation with data and control coverage guarantees. |
+| Trends in using DSL | To provide support automatic generation of tests. |
+| Others comments about study |  |
+---------------------------------------------
+
+#### A22 - Test descriptions with {ETSI TDL (2018)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
