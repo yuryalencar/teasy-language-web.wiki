@@ -460,7 +460,7 @@ the execution and debugging of automated tests. |
 | Others comments about study |  |
 ---------------------------------------------
 
-#### A22 - Test descriptions with {ETSI TDL (2018)
+#### A22 - Test descriptions with ETSI TDL (2018)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | @TODO |
