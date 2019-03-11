@@ -485,6 +485,28 @@ the execution and debugging of automated tests. |
 #### A23 - Test process improvement with documentation driven integration testing (2014)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Test process improvement with documentation driven integration testing. |
+| Authors | Florian Häser, Michael Felderer and Ruth Breu. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Not has validation the study. |
+| DSL Name | These data are not displayed, only in the example described as Test-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Reporting of test activities using a DSL, Describe precondition and postconditions. In addition describe test flows. |
+| Which DSL focus domain ? | This data not is presented. |
+| Technologies and Notations used in DSL development | The language is rooted in three bases. The core of the language is based on previous work of the authors [12], [13] a domain specific test language for service-oriented-systems. Furthermore the success and stability of TTCN-3 [4] and its ability to clearly define components and their interfaces textually was a decisive factor for including those language concepts. Because of the clearly defined and described artifacts of U2TP [6] and its great tool support, also in the open source world, made it an other basis for the test language. The language will have a one-to-one mapping to the U2TP allowing the use of existing tools and tool chains. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In the header of the DSL, test meta-data is defined. Ref can be used to link the test case to a certain task in the issue management system enabling traceability. To each test a certain test configuration has to be applied not only for documentation purposes, but also as an input for the evolutor and later automation. As in its initial evolution the test documentation & report serves as documentary test report the start of test activity has to be logged. Usually each test case involves one or more actors which can be enumerated. The precondition can be used to describe in which state the system under test should be in order for the test to be performed. In the postcondition the expected outcome or state of the system has to be indicated. After specifying all the boundary conditions the actual test is done on the system under test and logged in the documentation & report, which is done in the process flow. Each execution step is indicated with a leading dash followed by a small descript. |
+| Benefits in using DSL | Domain specific languages are already used successfully in the system and acceptance testing levels, making it a good candidate for using them also on the integration testing level. A textual modeling language has been chosen, because it enables to mix formal and in-formal elements in various degrees. Moreover, it allows to embed the language of the real domain. In addition, it is highly readable, easily storeable and versionable. It is notable, that in the end test documentation and test specification are expressed using the same language. Furthermore with such a language arbitrary test-case generation can enabled. Its big benefit is to have a storeable test report, that can be used to prove something at a later time or for communication with other stakeholders, such as developers, which are fixing a fault based on the report. In addition it can be of use, when the system changes after a while, when searching for suitable test scenarios. |
+| Drawbacks in using DSL | No support non-functional requirements, as this is a very crucial aspect in integration testing. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | The presented approach is based on a textual domain specific language that is able to evolve over time. This is done by analyzing the test descriptions and reports automatically with machine learning techniques as well as manually by integration testers. Often recurring test steps or used components are integrated into the test language, making it specially tailored for a specific organization. For each test step implementations can be attached, preparing it for the next iteration. With more test cycles an increasing number of test reports is being collected in the model repository, the evolution of the test language can be performed using machine learning techniques and the aid of the test specialist. The core of the language is based on previous work of the authors.  Its primary purpose is to be a digitally storeable test report which is human interpretable. With each iteration those parts become more and more formal, having a machine interpretable artifact in the end, allowing automatic execution of such test documentation and reports. |
+---------------------------------------------
+
+#### A24 - The MIDAS Cloud Platform for Testing SOA Applications (2015)
+| Data | Response |
+| ---- | -------- |
 | Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
