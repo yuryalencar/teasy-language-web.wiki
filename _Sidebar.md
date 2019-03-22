@@ -10,7 +10,7 @@ SUMMARY
            - [Research Questions](https://github.com/yuryalencar/YTL/wiki/Protocol#research-questions)
            - [Search Strategy](https://github.com/yuryalencar/YTL/wiki/Protocol#search-strategy)
            - [Keywords and Synonyms](https://github.com/yuryalencar/YTL/wiki/Protocol#keywords-and-synonyms)
-           - [Search Strings](https://github.com/yuryalencar/YTL/wiki/Protocol#search-string)
+           - [Base Search String](https://github.com/yuryalencar/YTL/wiki/Protocol#search-string)
            - [Sources](https://github.com/yuryalencar/YTL/wiki/Protocol#sources)
            - [Selection Criteria](https://github.com/yuryalencar/YTL/wiki/Protocol#selection-criteria)
        - [Quality Assessment Checklist](https://github.com/yuryalencar/YTL/wiki/Quality-Assessment-Checklist)
