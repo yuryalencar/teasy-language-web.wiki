@@ -26,7 +26,7 @@
 | A21 |Test automation of a measurement system using a domain-specific modelling language| Y | Y | Y | Y | 4.0 |
 | A22 |Test descriptions with ETSI TDL| Y | Y | Y | Y | 4.0 |
 | A23 |Test process improvement with documentation driven integration testing| Y | N | Y | P | 2.5 |
-| A24 |The MIDAS Cloud Platform for Testing SOA Applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A24 |The MIDAS Cloud Platform for Testing SOA Applications| Y | Y | Y | P | 3.5 |
 | A25 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A26 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A27 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
