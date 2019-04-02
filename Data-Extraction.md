@@ -8,16 +8,16 @@
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
 | DSL Name | Gherkin. |
 | Use or propose a DSL? | Use. |
-| DSL Features | In this study they use a Gherkin wich is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
-| Which DSL focus domain ? | All applications using test driven specification approach for acceptance tests. All applications because the DSL not generate a Test Script, for this require a Framework called Cucumber. |
+| DSL Features |In this study, they use Gherkin which is a DSL for BDD. The Gherkin helps to convert structured natural language statements into executable tests. Gherkin is a DSL based on the Given-When-Then canvas to describe preconditions, events as well as outcomes in the form of behavior centered tests that support the communication between business and technical stakeholders. Tests in Gherkin are interpreted by the framework Cucumber. Define Variables using tables for parametrization directly in Gherkin. |
+| Which DSL focus domain? | All applications using test-driven specification approach for acceptance tests. All applications because the DSL does not generate a Test Script, for this require a Framework called Cucumber. |
 | Technologies and Notations used in DSL development | Xtext. |
 | DSL type | Gherkin is a textual DSL. |
-| Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | The Given-When-Then pattern describing the initial state of the system, the event or action taken, and the expected outcome, respectively. There are two more types of steps called And and But, used after Given and When-steps, respectively, to add additional pre or post-conditions. Scenario outlines may have one or more examples defined in additional data tables that contain concrete test values for several test runs. The table headers define variable names that can be used in the scenario text via between the brackets <> to refer to specific values. Finally, tags, that start with @, allow to organize features and scenarios. |
-| Benefits in using DSL | A DSL is optimized for a given class of domain specific. In the Gherkin case helps a apply BDD tecniques and helps to convert structured natural language statements into executable tests (Authors not present all benefits because the objective this paper is propose a new Process for create a DSL, not a new DSL). |
-| Drawbacks in using DSL | A DSL can be too hard to adopt by its domain users (Authors Generalizing the DSLs, because the objective this paper is propose a new Process for create a DSL, not a new DSL). The accord with authors a drawback is the basic Gherkin DSL does not contain suitable validation rules showing warnings if the number of specific elements is extraordinarily high (Refinement implemented in this study). |
-| Trends in using DSL | Because within the DSL community, researchers are much more interested in creating new techniques and languages, than performing empirical evaluations, e.g. on the comprehension of DLSs compared to general-purpose languages. A possible trend are empirical evaluations into new DSLs created. |
-| Others comments about study | In this paper the DSL Gherkin is implemented and refinement using Xtext and a proposed process. The study focus is a new process for create a DSL using evidence-based engineering, unlike most of the cases at where develop in ad hoc mode. |
+| Technique/approach/method to ensure coverage of the system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the tests. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The Given-When-Then pattern describing the initial state of the system, the event or action is taken, and the expected outcome, respectively. There are two more types of steps called And and But, used after Given and When-steps, respectively, to add additional pre or post-conditions. Scenario outlines may have one or more examples defined in additional data tables that contain concrete test values for several test runs. The table headers define variable names that can be used in the scenario text via between the brackets <> to refer to specific values. Finally, tags, that start with @, allow to organize features and scenarios. |
+| Benefits in using DSL | A DSL is optimized for a given class of domain specific. In the Gherkin, case helps a apply BDD techniques and helps to convert structured natural language statements into executable tests (Authors not present all benefits because the objective this paper proposes a new Process for creating a DSL, not a new DSL). |
+| Drawbacks in using DSL | A DSL can be too hard to adapt by its domain users (Authors Generalizing the DSLs because the objective this paper proposes a new Process to create a DSL, not a new DSL). The accord with authors a drawback is the basic Gherkin DSL does not contain suitable validation rules showing warnings if the number of specific elements is extraordinarily high (Refinement implemented in this study). |
+| Trends in using DSL | Because within the DSL community, researchers are much more interested in creating new techniques and languages, than performing empirical evaluations, e.g. on the comprehension of DSLs compared to general-purpose languages. A possible trend is empirical evaluations into new DSLs created. |
+| Others comments about study | In this paper, the DSL Gherkin is implemented and refinement using Xtext and a proposed process. The study focus is a new process to create a DSL using evidence-based engineering, unlike most of the cases where develop in ad hoc mode. |
 ---------------------------------------------
 
 #### A02 - A Script-Based Testbed for Mobile Software Frameworks (2008)
@@ -70,61 +70,61 @@
 | Author | Johannes Iber, Nermin Kajtazovic, Georg Macher, Andrea Holler, Tobias Rauter, and Christian Kreiner. |
 | Year of publication | 2015. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they All data are presented in this study. | All data are presented in this study. |
+| Are there enough data to assess the validity of the findings? If not, what are they All data are presented in this study? | All data are presented in this study. |
 | DSL Name | Ubtl (UTP-based Test Language). |
 | Use or propose a DSL? | Propose |
-| DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with simulink and matlab. (The author says that Utbl is not limited to these integrations). |
-| Which DSL focus domain ? | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
+| DSL Features | Use only particular aspects of UTP (Declarations and Definitions) and has integration with Simulink and Matlab. (The author says that Utbl is not limited to these integrations). |
+| Which DSL focus domain? | Does not belong to a specific domain, all kinds of software can use, depends on the test generator. |
 | Technologies and Notations used in DSL development | Ubtl is java based and implemented using Xtext and Xtend. |
 | DSL type | Ubtl is a Textual DSL. |
 | Technique/approach/method to ensure coverage of system with test cases | Using DSL depends on the Test Engineer because it defines test cases, but DSL generates a UML / UTP model (just like another verification mode can be used). |
 | System Under Testing (SUT) data are represented in the models and how they are represented | This language is composed of declarations and definitions. In declarations has a SUT element, where the SUT data are inserts. |
-| Benefits in using DSL | This main benifits of this DSL is use only particular aspects of UTP,  thereby allowing the MDD proccess to be narrowed to specific need,  such as supporting code generation facilities for certain types of tests or even specific statements within tests. This textual language is automatically compiled to UML in conjunction with UTP. The benefit of using Ubtl for a code generator is that related UML and UTP models are always generated in the same way. Another advantage is that a test engineer engaged in developing tests is prevented from providing specifications that contain UML or UTP elements and features not supported by the underlying code generators. For create tests using this DSL can use Eclipse IDE for Ubtl, which automatically validates whether the code contains errors or missing properties and provides content assistance. |
+| Benefits in using DSL | This main benefits of this DSL is use only particular aspects of UTP,  thereby allowing the MDD process to be narrowed to a specific need,  such as supporting code generation facilities for certain types of tests or even specific statements within tests. This textual language is automatically compiled to UML in conjunction with UTP. The benefit of using Ubtl for a code generator is that related UML and UTP models are always generated in the same way. Another advantage is that a test engineer engaged in developing tests is prevented from providing specifications that contain UML or UTP elements and features not supported by the underlying code generators. For creating tests using this DSL can use Eclipse IDE for Ubtl, which automatically validates whether the code contains errors or missing properties and provides content assistance. |
 | Drawbacks in using DSL | This data is not presented in this study. |
-| Trends in using DSL | This study present a Model-driven Development (MDD) as a promising engineering discipline for development challanges. |
-| Others comments about study | Ubtl is a powerful DSL and has several integrations. In this study also contain study of case applied to automotive systems domain. |
+| Trends in using DSL | This study present a Model-driven Development (MDD) as a promising engineering discipline for development challenges. |
+| Others comments about study | Ubtl is a powerful DSL and has several integrations. In this study also contain a study of case applied to automotive systems domain. |
 ---------------------------------------------
 
 #### A05 - Accelerating Test Automation through a Domain Specific Language (2017)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Accelerating Test Automation through a Domain Specific Language. |
-| Authors | Anurag Dwarakanath, Dipin Era, Aditya Priyadarshi, Neville Dubash and Sanjay Podder. |
+| Authors | Anurag Dwarakanath, Dipin Era, Aditya Priyadarshi, Neville Dubash, and Sanjay Podder. |
 | Year of publication | 2017. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study case not create a block in users with experience in Gherkin, in this case influence a ATAP use and manual test engineers gain helps in using certain features of the tool, impacting in final result. Other problem is first scenario not included to calculate a median the manual test engineers, claiming of this not attempted. Including a first scenarios a true result is 62,5. The manual testers also requested for help on numerous occasions including ways to create a project (ATAP uses Maven to create projects), ways to rename a file, how to navigate between views and where the reports are generated and is has a impact in study of case. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study case does not create a block in users with experience in Gherkin, in this case, influence an ATAP use and manual test engineers gain helps in using certain features of the tool, impacting in the final result. Another problem is the first scenario not included to calculate a median the manual test engineers, claiming of this not attempted. Including the first scenarios, a true result is 62,5. The manual testers also requested for help on numerous occasions including ways to create a project (ATAP uses Maven to create projects), ways to rename a file, how to navigate between views and where the reports are generated and are has an impact in the study of the case. |
 | DSL Name | ATAP DSL (DSL is included in ATAP - Accelerating Test Automation Platform). |
 | Use or propose a DSL? | Propose |
-| DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit a code in running, through script pause. |
-| Which DSL focus domain ? | This DSL has a focus in Web Applications. |
+| DSL Features | This DSL allows a tester to author automation test scripts in an English-like language.  This DSL is Gherkin-like and allows generate a Java code using Selenium WebDriver. Edit code in running, through script pause. |
+| Which DSL focus domain? | This DSL has a focus in Web Applications. |
 | Technologies and Notations used in DSL development | The ATAP DSL has been implemented using the Xtext and Xbase frameworks and follows the Gherkin syntax and the code generation is written using the Xtend programming language. |
 | DSL type | This study presents a Textual DSL. |
-| Technique/approach/method to ensure coverage of system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
+| Technique/approach/method to ensure coverage of the system with test cases | These data are not presented in this study. It only states the coverage of the tests, based on the scenarios described. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | A test automation script in ATAP consists of two files – one file where the objects are declared and the other where the test steps are declared.  |
 | Benefits in using DSL | This DSL allows making it easy to author and maintain the automation scripts. Converts the statements written in the DSL into Java code using Selenium WebDriver and has a Gherkin syntax. |
 | Drawbacks in using DSL | An ATAP DSL problem is the time to verify that the test script is functional, through the test and debug a test script. |
 | Trends in using DSL | Reduce test and debug time for a test script to ensure a functional script. |
-| Others comments about study | This ATAP DSL is functional and easy to learn, but of the DSL evaluation used contains problems and not contains a method for coverage using only DSL for this required a test engineer experience . |
+| Others comments about study | This ATAP DSL is functional and easy to learn, but of the DSL evaluation used contains problems and not contains a method for coverage using the only DSL for this required a test engineer experience. |
 ---------------------------------------------
 
 #### A06 - Achieving Test Automation with Testers Without Coding Skills: An Industrial Report (2018)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Achieving Test Automation with Testers Without Coding Skills: An Industrial Report. |
-| Authors | Davrondzhon Gafurov, Arne Erik Hurum and Martin Markman. |
+| Authors | Davrondzhon Gafurov, Arne Erik Hurum, and Martin Markman. |
 | Year of publication | 2018. |
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
 | DSL Name | These data are not presented in this study. |
-| Use or propose a DSL? | This study propose a DSL. |
+| Use or propose a DSL? | This study proposes a DSL. |
 | DSL Features | Create automated test cases with or without parametrized data. (English-like) |
-| Which DSL focus domain ? | In this study is presented only the application of DSL with Web applications. |
+| Which DSL focus domain? | In this study is presented only the application of DSL with Web applications. |
 | Technologies and Notations used in DSL development | Each automated test step is implemented as a C# class and bound via regular expression. |
-| DSL type | This is a Textual DSL with a editor customized. |
-| Technique/approach/method to ensure coverage of system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | Data are insert in script or add in table with identifier, and this identifier can insert in script for use parametrized data. |
+| DSL type | This is a Textual DSL with an editor customized. |
+| Technique/approach/method to ensure coverage of the system with test cases | If it exists it is not presented in this study. Probably does not exist because it depends on the scenarios described to create the automated test cases. |
+| System Under Testing (SUT) data are represented in the models and how they have represented | Data are inserted in a script or add in the table with an identifier, and this identifier can insert in the script for use parametrized data. |
 | Benefits in using DSL | These studies present how benefits: Create automated test steps specified by a natural language which is understandable by a non-technical person, Saved time and better coverage, Better multifunctional teams and Negative tests. |
-| Drawbacks in using DSL | Drawbacks presents are: Tool limitation ( Being able to control execution order of the Automated Test Cases), Automated test data generation and Automated test case generation (If modify system, should modify a test cases). |
+| Drawbacks in using DSL | Drawbacks presents are Tool limitation ( Being able to control the execution order of the Automated Test Cases), Automated test data generation and Automated test case generation (If modify the system, should modify a test case). |
 | Trends in using DSL | Trends presents are: The tool could provide is an automatic suggestion of test steps while TA (Test Analyst) typing the first letters or words of the test case. Others trends are create an automation of test data generation, automation a test case generation and Tool unification it is desirable to have the same management tool for both manual and automated test cases as well as for requirements. This simplifies automatic generation of various test execution and test coverage reports. |
 | Others comments about study | This is a important study because presents a industrial interest into DSLs for functional tests automation. |
 ---------------------------------------------
