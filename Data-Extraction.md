@@ -526,6 +526,28 @@ the execution and debugging of automated tests. |
 | Others comments about study | At first, a pure conceptual model was designed. Afterwards, this conceptual model was realized by appropriate modeling languages. The MIDAS DSL is designed as a conglomerate of complementary UML profiles, both standardized and proprietary ones. The standardized parts of the MIDAS DSL are UML [9] and UTP [10]. All inputs and outputs are XML documents, which allows to cross reference elements from one document to another, and enables consistency checking. A user of this method will have to provide, apart from the service description (WSDL), the service component architecture (SCA) and each participant’s protocol state machine (SCXML). At least a payload (i.e. SOAP message as input data) is requested for each stimulus, to help the test generation method in inferring further input payloads for that stimulus. A test definition specifies the execution path that a test case yields, while a test sample is the associated data flow (exchanged SOAP messages along the execution path), given the stimulus payload. Different strategies are combined to generate relevant data to build the oracles for the test cases. Explored strategies are random, boundary values, and domain partitioning by analysing transfer functions (business rules in the SCXML) manipulating values across the exchanged SOAP messages. In addition, hints may be provided for test case generation, such as specific ranges of values and specific types of message. Test Scheduling: Test scheduling gives a specific order  of running to the test cases of a test suite. There is a  distinction between (i) static and (ii) dynamic scheduling.  Static scheduling is batch scheduling, which is also known  as prioritisation. Dynamic scheduling is the choice at run time  of the next test case to run. Dynamic scheduling requires the  action of an artificial agent that is able to decide at each Test  run cycle the test case to run on the basis of a decision that  takes into account the context in which the cycle is situated  and the history of the past cycles. Probabilistic Modelling: The probability theory has  proven to be one of the most promising frameworks for  representing uncertainty within a decision framework thanks  to its ability of modelling a complex reality with maximum  accuracy and minimum number of parameters. Our claim is that probabilistic inference can drive dynamic test scheduling  that improves failure seeking and troubleshooting. The Scheduler decision module follows a (model-based) probabilistic test  scheduling approach. In order to initialise and configure its  embedded inference engine, the Scheduler builds a probabilistic model (Bayesian Network, BN) of the SAUT by using the  functional hierarchical model of the SAUT, the model of the  test scenarios and the Test Suite data set. The usage-based testing part of the project aims at bringing  existing techniques for usage-based testing (e.g., [25], [26]) to  a level, where they are ready to be applied in the industry.  Usage-based testing is based on the idea to optimize the userexperienced quality [27] and, therefore, it generates and/or  selects tests that cover highly used parts of the software. In  general, usage-based testing consists of three steps: 1) obtain a usage journal;  2) create a usage profile; and  3) select/generate tests. The gathered usage data can then be handled by MIDAS  services to create a usage profile. The usage profiles are  Markov models that describe the probability of the next  SOAP message. MIDAS offers multiple ways to exploit the usage profiles.  The most important one is the automated generation of tests  through random walks. This way, MIDAS users are able to  create a test suite, where the test cases mimic the behavior of  the service’s users. The generated tests are in form of UML  interactions and compliant to the MIDAS DSL. In combination with the services for TTCN-3 generation, compilation and execution, an automated testing approach  from usage observation via over usage profile inference, test  suite generation, and test execution is possible. The scheduling  service then creates a schedule for the test cases where the  test case with the highest likelihood is executed first, then the  second highest likelihood, etc. |
 ---------------------------------------------
 
+#### A25 - The perceived value of authoring and automating acceptance tests using a model driven development toolset (2009)
+| Data | Response |
+| ---- | -------- |
+| Title of Study |  |
+| Author | @TODO |
+| Year of publication | @TODO |
+| Study objective clearly stated? | @TODO |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
+| DSL Name | @TODO |
+| Use or propose a DSL? | @TODO |
+| DSL Features | @TODO |
+| Which DSL focus domain ? | @TODO |
+| Technologies and Notations used in DSL development | @TODO |
+| DSL type | @TODO |
+| Technique/approach/method to ensure coverage of system with test cases | @TODO |
+| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
+| Benefits in using DSL | @TODO |
+| Drawbacks in using DSL | @TODO |
+| Trends in using DSL | @TODO |
+| Others comments about study | @TODO |
+---------------------------------------------
+
 #### Article Name (YEAR)
 | Data | Response |
 | ---- | -------- |
