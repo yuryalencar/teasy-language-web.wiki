@@ -573,7 +573,29 @@ the execution and debugging of automated tests. |
 #### A27 - TSTL: the template scripting testing language (2018)
 | Data | Response |
 | ---- | -------- |
-| Title of Study |  |
+| Title of Study | TSTL: the template scripting testing language. |
+| Authors | Josie Holmes, Alex Groce, Jervis Pinto, Pranjal Mittal, Pooria Azimi, Kevin Kellar, and James O’Brien. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | TSTL (the template scripting testing language). |
+| Use or propose a DSL? | Propose |
+| DSL Features | Supports constructing SQL where clauses of arbitrary length and selecting field names based on data files. Has a random test generator that can test any SUT with a TSTL-defined harness. Provides not only automated test generation, but also continuous reporting of incremental branch coverage, delta debugging [34] for reduction of failing tests, and additional  TSTL-specific post-processing that further reduces the size and complexity of test cases for debugging. The brevity of the test generator, no matter how complex the SUT, is made possible by the common functionality of all TSTL-generated testing interfaces. The TSTL compiler produces a Python (or another target language) class that allows a test generation or manipulation tool to view a testing problem as an exploration of a (possibly infinite) graph of states. TSTL also checks arbitrary assertions/invariants defined in the language of the SUT, supporting traditional property-based testing [36,37]. TSTL  includes sophisticated support for differential testing [5,38],  where a system is tested with respect to the behavior of a reference library. TSTL makes it easy to wrap a reference system to account for expected differences and supports partial reference testing.  |
+| Which DSL focus domain ? | Initial implementation [16] is, therefore, for Python and Java. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of system with test cases | This DSL uses SPIN for verify model described using TSTL. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Directly into test scripts. |
+| Benefits in using DSL | The scripting aspect indicates that TSTL is designed to be very lightweight and as easy for users to pick up as a popular scripting language. TSTL works best when the SUT language is very concise. This paper presents the latest version of the TSTL [16–18]  domain-specific language for testing, which enables a declarative style of test harness development, where the focus is on defining the actions in valid tests, not determining exactly how tests are generated. Because TSTL, inspired by the SPIN  model checker, produces a software-under-test-independent interface for testing, TSTL makes it possible for users to easily apply different test generation methods to the same system without undue effort. The same approach makes it possible for researchers to rapidly prototype novel test generation methods, and evaluate them in a context where differences in test infrastructure not relevant to the algorithms at hand can be minimized. |
+| Drawbacks in using DSL | This data not is presented in this study. |
+| Trends in using DSL | To port DSL to additional programming languages beyond Python and Java, and add automatic support for new properties, including information flow-based security checks. |
+| Others comments about study | TSTL compiles harness definitions into an interface for testing, making generic test generation and manipulation tools for all SUTs possible. TSTL includes tools for generating, manipulating, and analyzing test cases,  including simple model checkers.  |
+---------------------------------------------
+
+#### A28 - Ubtl UML testing profile based testing language (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | @TODO  |
 | Author | @TODO |
 | Year of publication | @TODO |
 | Study objective clearly stated? | @TODO |
