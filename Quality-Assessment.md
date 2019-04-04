@@ -32,7 +32,7 @@
 | A27 |TSTL: the template scripting testing language| Y | Y | Y | P | 3.5 |
 | A28 |Ubtl UML testing profile based testing language| Y | Y | Y | Y | 4.0 |
 | A29 |Using Haskell to script combinatoric testing of web services| Y | Y | Y | P | 3.5 |
-| A30 |Lightweight Model-Based Testing for Enterprise IT| # | # | # | # | #.# |
+| A30 |Lightweight Model-Based Testing for Enterprise IT| Y | Y | Y | P | 3.5 |
 ---------------------------------------
 
 #### Captions
