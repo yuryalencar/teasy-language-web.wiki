@@ -617,6 +617,28 @@ the execution and debugging of automated tests. |
 #### A29 - Using Haskell to script combinatoric testing of web services (2011)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Using Haskell to script combinatoric testing of web services. |
+| Authors | I.S.W.B. Prasetya, J. Amorim, T.E.J. Vos, A. Baars. |
+| Year of publication | 2011. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | CTy. |
+| Use or propose a DSL? | Propose |
+| DSL Features | Combinatorially test web service, create Oracle tests, and define equivalence partitions. Also, can use native Haskell methods. |
+| Which DSL focus domain ? | Web Services. |
+| Technologies and Notations used in DSL development | This small domain specific language (DSL) embedded in the functional language Haskell. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of system with test cases | Given a classification tree <p, the DSL can generate its full suite,  consisting of all possible test-cases it induces. We can also generate its minimalistic suite, which is the smallest suite such that every class in <p is covered at least once. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Rather than providing arbitrary test-cases, in the CTM  approach, a tester first specifies how the domain of each parameter of the function above will be partitioned. The partitioning is specified with a tree structure called a classification tree. E.g. it says that the parameter age is divided into three partitions: kidl, kid2,  and adult. The last one is partitioned further into young and old. Partitions of the lowest level (which are not further partitioned) are special and are called classes. Each class logically specifies a subdomain. However, for the testing purpose, all values in this subdomain are considered equivalent. Under this assumption, we can represent a class with just one test value. This is the value we will use when the class is later used to form a test-case. We construct a class using the following notations:  "kidl" %= Int32 4. |
+| Benefits in using DSL | The embedding approach gives us much expressiveness and flexibility, while the syntax is still quite clean and coverage. |
+| Drawbacks in using DSL | Unfortunately,  for a function with complex input domains, its full suite is often too large (e.g. thousands in size). On the other hand, the minimalistic suite is often too small. It DSL is not graphical; it is less suitable for testers who are less proficient in programming. The testers do have to be familiar with some degree of Haskell concepts and syntax. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | The Classification Tree Method (CTM) is a popular approach in functional testing as it allows the testers to systematically partition the input domain of a SUT, and specifies the combinations they want. Haskell is a very good host language for embedding DSLs. Successful examples include DSLs for writing financial contracts [3], parsers [8], and animation [5]. DSLs in Haskell get native access to its features, e.g. clean syntax, lazy evaluation, polymorphism, and higher-order functions. For us, it means that we can write powerful expressions to declaratively specify the combinations of the classes that we want to include in our test-suite, to combine test-suites, and to sort the suites. |
+---------------------------------------------
+
+#### A30 - Lightweight Model-Based Testing for Enterprise IT (2018)
+| Data | Response |
+| ---- | -------- |
 | Title of Study |  |
 | Author | @TODO |
 | Year of publication | @TODO |
@@ -639,7 +661,7 @@ the execution and debugging of automated tests. |
 #### Article Name (YEAR)
 | Data | Response |
 | ---- | -------- |
-| Title of Study |  |
+| Title of Study | @TODO |
 | Author | @TODO |
 | Year of publication | @TODO |
 | Study objective clearly stated? | @TODO |
