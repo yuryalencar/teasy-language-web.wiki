@@ -551,6 +551,28 @@ the execution and debugging of automated tests. |
 #### A26 - Capture and Evolution of Web Requirements Using WebSpec (2010)
 | Data | Response |
 | ---- | -------- |
+| Title of Study | Capture and Evolution of Web Requirements Using WebSpec. |
+| Authors | Esteban Robles Luna, Irene Garrigós, Julián Grigera, and Marco Winckler. |
+| Year of publication | 2010. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | WebSpec. |
+| Use or propose a DSL? | Use. |
+| DSL Features | The plugin allows the creation of diagrams and the association of interactions with HTML mockups inside the environment. Simulations are implemented using a  small extension to the Selenium framework, and JUnit selenium tests are automatically generated from diagrams. Finally, changes are recorded and stored into XML files that could be read by different effect handlers. We have implemented effect handlers for  Seaside and GWT.  Simulate the application using WebSpec and mockups to improve communication between the different stakeholders and reduce elicitation times. Derive tests from WebSpec diagrams to reduce requirement validation times. Capture requirement changes and use them to semi/automatically upgrade the application and maintain quality standards. |
+| Which DSL focus domain ? | Web Applications. |
+| Technologies and Notations used in DSL development | WebSpec has been implemented as an Eclipse plugin using EMF and GMF technologies. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented in this study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | An interaction (the counterpart of a Web page in the requirements stage) represents a point where the user can interact with the application by using its interface objects  (widgets). Interactions have a name (unique per diagram) and may have widgets such as labels, list boxes, buttons, radio buttons, check boxes and panels. Labels define the content (information) shown by an interaction. Interactions are graphically represented with a rounded rectangle which contains the interaction’s name and widgets. A  WebSpec diagram must have a starting interaction represented with dashed lines. |
+| Benefits in using DSL | This requirement artifact is used to capture navigation, interaction and UI features in Web applications independently of the development process. Requirements expressed in WebSpec diagrams are easily validated due to the automatic derivation of interaction tests. Diagrams updated contributes to semi/automatically upgrade the application thus improving development times. |
+| Drawbacks in using DSL | This data not is presented in this study. |
+| Trends in using DSL | How WebSpec can be used in conjunction with other techniques for expressing non-interactive requirements such as accessibility and usability of Web applications. Adding RIA expressiveness to WebSpec, so that RIA features (e.g. autocomplete, hover detail, etc) can be easily specified in the diagrams. Also, the authors aim to associate WebSpec diagrams to tasks, so can monitor the progress of the development process. Insert new different alternatives to support the specification of requirements at the domain level which can be seamlessly integrated into WebSpec. |
+| Others comments about study | WebSpec is a DSL (Domain Specific Language) that allows specifying navigation,  interaction and UI aspects in a more formal way than, for example, use cases. A  WebSpec diagram has two key elements: interactions and navigations. A mockup is a sketch of the “possible” application which generally represents UI  elements. Can associate interactions with mockups and WebSpec widgets with their concrete UI elements in the mockup to improve the stakeholder’s communication during the elicitation phase. There are several tools that could be used to create mockups, such as Balsamiq [1] or plain HTML. WebSpec allows using any of them as long as they provide a unique way to locate the interface elements. |
+---------------------------------------------
+
+#### A27 - TSTL: the template scripting testing language (2018)
+| Data | Response |
+| ---- | -------- |
 | Title of Study |  |
 | Author | @TODO |
 | Year of publication | @TODO |
