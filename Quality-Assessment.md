@@ -29,9 +29,9 @@
 | A24 |The MIDAS Cloud Platform for Testing SOA Applications| Y | Y | Y | P | 3.5 |
 | A25 |WebSpec: a visual language for specifying interaction and navigation requirements in web applications| Y | Y | Y | Y | 4.0 |
 | A26 |Capture and Evolution of Web Requirements Using WebSpec| Y | Y | Y | P | 3.5 |
-| A27 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A27 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A28 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
-| A29 |TSTL: the template scripting testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A29 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 ---------------------------------------
 
 #### Captions
