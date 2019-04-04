@@ -1,4 +1,4 @@
-### In this table, Quality Assessment Phase results are presented.
+### In this table, the Quality Assessment Phase results are presented.
 -------------------------------------
 
 | ID | Title | QA01 | QA02 | QA03 | QA04 | TOTAL |
@@ -27,7 +27,7 @@
 | A22 |Test descriptions with ETSI TDL| Y | Y | Y | Y | 4.0 |
 | A23 |Test process improvement with documentation driven integration testing| Y | N | Y | P | 2.5 |
 | A24 |The MIDAS Cloud Platform for Testing SOA Applications| Y | Y | Y | P | 3.5 |
-| A25 |WebSpec: a visual language for specifying interaction and navigation requirements in web applications| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A25 |WebSpec: a visual language for specifying interaction and navigation requirements in web applications| Y | Y | Y | Y | 4.0 |
 | A26 |Towards a Generic DSL for Automated Marking Systems| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A27 |Ubtl UML testing profile based testing language| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
 | A28 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
