@@ -31,7 +31,8 @@
 | A26 |Capture and Evolution of Web Requirements Using WebSpec| Y | Y | Y | P | 3.5 |
 | A27 |TSTL: the template scripting testing language| Y | Y | Y | P | 3.5 |
 | A28 |Ubtl UML testing profile based testing language| Y | Y | Y | Y | 4.0 |
-| A29 |Using Haskell to script combinatoric testing of web services| @TODO | @TODO | @TODO | @TODO | @TODO | @TODO |
+| A29 |Using Haskell to script combinatoric testing of web services| Y | Y | Y | P | 3.5 |
+| A30 |Lightweight Model-Based Testing for Enterprise IT| # | # | # | # | #.# |
 ---------------------------------------
 
 #### Captions
