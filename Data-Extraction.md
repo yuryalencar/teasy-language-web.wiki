@@ -661,21 +661,21 @@ the execution and debugging of automated tests. |
 #### A31 - The perceived value of authoring and automating acceptance tests using a model driven development toolset (2009)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | @TODO |
-| Author | @TODO |
-| Year of publication | @TODO |
-| Study objective clearly stated? | @TODO |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | @TODO |
-| DSL Name | @TODO |
-| Use or propose a DSL? | @TODO |
-| DSL Features | @TODO |
-| Which DSL focus domain ? | @TODO |
-| Technologies and Notations used in DSL development | @TODO |
-| DSL type | @TODO |
-| Technique/approach/method to ensure coverage of system with test cases | @TODO |
-| System Under Testing (SUT) data are represented in the models and how they are represented | @TODO |
-| Benefits in using DSL | @TODO |
-| Drawbacks in using DSL | @TODO |
-| Trends in using DSL | @TODO |
-| Others comments about study | @TODO |
+| Title of Study | The Perceived Value of Authoring and Automating Acceptance Tests Using a Model Driven Development Toolset. |
+| Authors | David Talby. |
+| Year of publication | 2009. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study compares only the DSL with manual tests. |
+| DSL Name | This data not is presented. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Provides a generic and integrated meta-modeling environment and the auto-completion while editing tests. The second feature is validation. Before they are checked in, test cases can be validated against the current baseline of the other (non-test) models, to make sure they don’t reference models that do not exist.  The third feature is the impact analysis. In the case study organization, a new baseline of detailed specifications would be delivered every other month,  which caused testers – before this solution was implemented – to spend up to a quarter of their time figuring out which test cases must be created or updated. The integrated metadata repository enabled quick, automated answers to questions such as “show all test cases which refer to field X of entity Y” or  “show all changes in entity Z between the current and the previous baseline”. The fourth feature is detailed coverage reports.  Once test cases have formal, validated hyperlinks to every other model they use, it becomes easy to ask detailed coverage questions: Show all actions which are never executed in any test, or show all UI fields which have an ‘Is Enabled’ logic specified but no test which checks whether this field is enabled. Beyond metrics for management, such reports also provide direct guidance to testers on what needs to be improved. |
+| Which DSL focus domain ? | This data not is presented. But this case study covers two teams of experienced testers working for two years on several real-world,  enterprise-critical applications. |
+| Technologies and Notations used in DSL development | This data not is presented in this study. |
+| DSL type | This data not is presented but into examples, the DSL is Tabular type. |
+| Technique/approach/method to ensure coverage of system with test cases | This data not is presented, but the DSL contains a check for how much of the system was covered. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In the DSL are inserted any data since all the data entities and their fields, actions, and forms are modeled using the same toolset and metadata repository, then the first parameter in each of the rows can be filled from a combo box, with auto-completion, based on the context. In addition, each reference to another model is a hyperlink, making it easier for a tester to navigate and learn models. |
+| Benefits in using DSL | This DSL speeds up test authoring and prevents the common case of test failures due to spelling mistakes. In addition, each reference to another model is a hyperlink, making it easier for a tester to navigate and learn models. Cutting time to market by two, thirds compared to a manual testing environment is the primary perceived benefit. This is verified by another closed question whose result stated that test writing time with auto-completion is 40% shorter (averaged) than test writing time without it. |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | This study only evaluates the DSL use. |
 ---------------------------------------------
