@@ -33,7 +33,7 @@
 | A28 |Ubtl UML testing profile based testing language| Y | Y | Y | Y | 4.0 |
 | A29 |Using Haskell to script combinatoric testing of web services| Y | Y | Y | P | 3.5 |
 | A30 |Lightweight Model-Based Testing for Enterprise IT| Y | Y | Y | P | 3.5 |
-| A31 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| # | # | # | # | #.# |
+| A31 |The perceived value of authoring and automating acceptance tests using a model driven development toolset| Y | N | Y | P | 2.5 |
 ---------------------------------------
 
 #### Captions
