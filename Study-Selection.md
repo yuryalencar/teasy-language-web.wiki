@@ -1,7 +1,7 @@
 ### In this table, are presented all selected articles in the Study Selection Phase.
 -------------------------------------
 
-| ID | Title | Author | Year |
+| ID | Title | Authors | Year |
 | -- | ----- | ------ | ---- |
 | A01 |A process for evidence-based engineering of domain-specific languages| @TODO | @TODO |
 | A02 |A Script-Based Testbed for Mobile Software Frameworks| @TODO | @TODO |
