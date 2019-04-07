@@ -658,7 +658,7 @@ the execution and debugging of automated tests. |
 | Others comments about study | For automated test execution, the test cases must be generated in a form that is executable. The approach is based on the well known Keyword-driven automation best practices [9]:  • The MBT generated test cases are converted into automated test scripts, where the test actions described in the model are converted in test automation keywords with parameters (the test data). The format of the scripts depends on the test automation framework in use. For example, for a web application, this may target Java  Selenium and then the scripts are published in Java.  • A test adaptation layer code is written by test automation engineers to bridge the abstraction gap between the test actions from the model and the execution interface (i.e. the keywords) on the SUT. The automated execution may be GUI-based or API-based (or based on web services).  This code is essentially a wrapper around the system under test in order to manage test execution.  • In order to variabilize the test scenario at execution time, a data-driven approach is supported - i.e. “A scripting technique that stores test input and expected results in a table or spreadsheet, so that a single control script can execute all of the tests in the table” cf. [10]|
 ---------------------------------------------
 
-#### Article Name (YEAR)
+#### A31 - The perceived value of authoring and automating acceptance tests using a model driven development toolset (2009)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | @TODO |
