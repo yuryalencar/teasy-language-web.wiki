@@ -28,7 +28,7 @@ This Systematic Mapping is intended to map the DSLs to software functional tests
 | Keyword | Synonyms | Related to |
 | ------------- | ------------- | ------------- |
 | Domain-Specific Language | domain specific language, domain-specific-language, domain-specific modeling language, domain-specific modeling language, domain-specific-modeling language, domain-specific-modeling-language, DSL, DSML | Outcome|
-| Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing | Intervention |
+| Functional testing | black box test, black-box test, black box testing, black-box testing, functional test, regression test, regression testing, acceptance test, acceptance testing | Intervention |
 
 #### Search String
 
