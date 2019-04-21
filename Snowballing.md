@@ -2,7 +2,12 @@
 
 #### The inclusion and exclusion criteria can be seen in the [Protocol](https://github.com/yuryalencar/Teasy/wiki/Protocol#selection-criteria).
 
-#### Included Articles By Snowballing
+#### Included Articles By Snowballing (Backwards)
+| ID | Title | Authors | Year | Referenced By |
+| -- | ----- | ------- | ---- | -------------- |
+| A32 | @TODO | @TODO | @TODO | @TODO |
+
+#### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
 | A32 | @TODO | @TODO | @TODO | @TODO |
