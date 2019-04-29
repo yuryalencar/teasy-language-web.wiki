@@ -7,11 +7,18 @@
 | -- | ----- | ------- | ---- | -------------- |
 | A32 | Is business domain language support beneficial for creating test case specifications. | Florian Häser, Michael Felderer, Ruth Breu. | 2016 | A01 |
 | A33 | The Cucumber Book: Behaviour-Driven Development for Testers and Developers. | Matt Wynne, Aslak Hellesoy. | 2012 | A01 |
-| A34 | Automated Test Case Generation for Web Applications from a Domain Specific Model | Arne-Michael Torsel. | 2011 |  A03 |
+| A34 | Automated Test Case Generation for Web Applications from a Domain Specific Model. | Arne-Michael Torsel. | 2011 |  A03 |
+| A35 | Lessons learnt from using DSLs for automated software testing. | Mark Micallef, Christian Colombo. | 2015 |  A05 |
+| A36 | Pattern Based GUI Testing for Mobile Applications. | Pedro Costa, Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A35 |
+| A37 | A Pattern-Based Approach for GUI Modeling and Testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva, Atif Memon. | 2013 |  A36 |
+| A38 |PARADIGM-COV: A multimensional test coverage analysis tool. | Liliana Vilela, Ana C. R. Paiva. | 2014 |  A36 |
+| A39 |Pattern Based GUI Testing Modeling Environment. | Tiago Monteiro, Ana C.R. Paiva. | 2013 |  A38 |
+| A40 |A GUI modeling DSL for pattern-based GUI testing PARADIGM. | Rodrigo M. L. M. Moreira ; Ana C. R. Paiva. | 2014 |  A38 |
+| A41 |Model-Based Test Case Generation for Web Applications. | Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A36 |
 
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
 | A32 | @TODO | @TODO | @TODO | @TODO |
 
-_Ps.:This snowballing has used the gray literature by google scholar to find referenced articles._
+_Ps.: This snowballing has used the gray literature by google scholar to find referenced articles._
