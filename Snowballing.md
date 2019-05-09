@@ -6,7 +6,7 @@
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
 | A32 | Is business domain language support beneficial for creating test case specifications. | Florian Häser, Michael Felderer, Ruth Breu. | 2016 | A01 |
-| A33 | The Cucumber Book: Behaviour-Driven Development for Testers and Developers. | Matt Wynne, Aslak Hellesoy. | 2012 | A01 |
+| A33 | A Study of the Characteristics of Behaviour Driven Development. | Carlos Solis, Xiaofeng Wang. | 2011 | A10 |
 | A34 | Automated Test Case Generation for Web Applications from a Domain Specific Model. | Arne-Michael Torsel. | 2011 |  A03 |
 | A35 | Lessons learnt from using DSLs for automated software testing. | Mark Micallef, Christian Colombo. | 2015 |  A05 |
 | A36 | Pattern Based GUI Testing for Mobile Applications. | Pedro Costa, Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A35 |
