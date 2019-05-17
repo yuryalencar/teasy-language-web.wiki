@@ -16,6 +16,7 @@
 | A40 |A GUI modeling DSL for pattern-based GUI testing PARADIGM. | Rodrigo M. L. M. Moreira ; Ana C. R. Paiva. | 2014 |  A38 |
 | A41 |Model-Based Test Case Generation for Web Applications. | Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A36 |
 | A42 |Mapping Business Process Modeling constructs to Behavior Driven Development Ubiquitous Language. | Rogerio Atem de Carvalho, Fernando Luiz de Carvalho e Silva, Rodrigo Soares Manhaes. | 2010 |  A33 |
+| A43 |Natural-language scenario descriptions for testing core language models of domain-specific languages. | Bernhard Hois, Stefan Sobernig, Mark Strembeck. | 2014 |  A14 |
 
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
