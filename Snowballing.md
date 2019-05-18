@@ -18,6 +18,7 @@
 | A42 |Mapping Business Process Modeling constructs to Behavior Driven Development Ubiquitous Language. | Rogerio Atem de Carvalho, Fernando Luiz de Carvalho e Silva, Rodrigo Soares Manhaes. | 2010 |  A33 |
 | A43 |Natural-language scenario descriptions for testing core language models of domain-specific languages. | Bernhard Hois, Stefan Sobernig, Mark Strembeck. | 2014 |  A14 |
 | A44 |Requirements-Driven Testing of Domain-Specific Core Language Models Using Scenarios. |Stefan Sobernig, Bernhard Hoisl, Mark Strembeck. | 2013 |  A14 |
+| A45 |Towards Domain-Specific Testing Languages for Software-as-a-Service. |Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King.| 2013 | A15 |
 
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
