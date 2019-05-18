@@ -19,6 +19,7 @@
 | A43 |Natural-language scenario descriptions for testing core language models of domain-specific languages. | Bernhard Hois, Stefan Sobernig, Mark Strembeck. | 2014 |  A14 |
 | A44 |Requirements-Driven Testing of Domain-Specific Core Language Models Using Scenarios. |Stefan Sobernig, Bernhard Hoisl, Mark Strembeck. | 2013 |  A14 |
 | A45 |Towards Domain-Specific Testing Languages for Software-as-a-Service. |Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King.| 2013 | A15 |
+| A46 |Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation. |Teemu Kanstrén, Olli-Pekka Puolitaival.| 2012 | A45 |
 
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
