@@ -22,6 +22,7 @@
 | A46 |Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation. |Teemu Kanstrén, Olli-Pekka Puolitaival.| 2012 | A45 |
 | A47 |SeTT: Testing-tool for Measurement System DEWESoft. |TOMAŽ KOS, TOMAŽ KOSAR, MARJAN MERNIK, JURE KNEZ.| 2011 | A21 |
 | A48 |From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer. |Tomaž Kos, Tomaž Kosar, Jure Knez, and Marjan Mernik| 2011 | A47 |
+| A49 |The ETSI Test Description Language TDL and its application. |Andreas Ulrich, Sylvia Jell, Anjelika Votintseva, Andres Kull. | 2014 | A22 |
 
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
