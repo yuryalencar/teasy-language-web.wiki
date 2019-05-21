@@ -26,8 +26,9 @@ SUMMARY
      - Data Analysis
         - [Reporting](https://github.com/yuryalencar/YTL/wiki/Reporting)
    - [Snowballing](https://github.com/yuryalencar/YTL/wiki/Snowballing)
-        - [Articles Included](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
+        - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
+        - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Snowballing:-Data-Extraction)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
