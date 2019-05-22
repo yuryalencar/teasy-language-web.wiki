@@ -19,6 +19,27 @@
 | Trends in using DSL | The integration of business domain concepts to implement ubiquitous language features is a promising issue. |
 | Others comments about study | This article is an experiment using several DSLs for acceptance tests. This paper presents an empirical study based on a controlled student experiment that analyzes the perceived quality, the creation time and length of test case specifications, as well as support by the language as perceived by testers. |
 ---------------------------------------------
+#### A33 - Automated Test Case Generation for Web Applications from a Domain Specific Model (2011)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Automated Test Case Generation for Web Applications from a Domain Specific Model. |
+| Author | Arne-Michael Torsel. |
+| Year of publication | 2011. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | . |
+| Use or propose a DSL? | . |
+| DSL Features | Test case generation. |
+| Which DSL focus domain? | Web Applications. |
+| Technologies and Notations used in DSL development | Using the Eclipse Xtext framework, an editor was generated from the meta-model that enables comfortable model editing in the common Eclipse environment. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | Xtext is based on the Eclipse Modeling Framework (EMF), a graphical editor could be implemented relatively easy as well using the Eclipse Graphical Modelling Project (GMP). |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | Model-based testing is a promising technique for test case design that is used in an increasing number of application domains. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
