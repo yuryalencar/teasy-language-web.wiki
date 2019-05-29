@@ -26,19 +26,19 @@
 | Author | Arne-Michael Torsel. |
 | Year of publication | 2011. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | Test case generation. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Not contains a evaluate of the DSL. |
+| DSL Name | This study not presents this data. |
+| Use or propose a DSL? | This article PROPOSE a prototype. |
+| DSL Features | The generation of test oracles from model information and the transformation of abstract test cases to executable test scripts. |
 | Which DSL focus domain? | Web Applications. |
 | Technologies and Notations used in DSL development | Using the Eclipse Xtext framework, an editor was generated from the meta-model that enables comfortable model editing in the common Eclipse environment. |
 | DSL type | Textual. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | Xtext is based on the Eclipse Modeling Framework (EMF), a graphical editor could be implemented relatively easy as well using the Eclipse Graphical Modelling Project (GMP). |
-| Drawbacks in using DSL | . |
+| Technique/approach/method to ensure coverage of the system with test cases | Generator algorithm to systematically traverse to create test sequences and measure and reach structural coverage. Initially, the model parser constructs a directed graph structure of the model views (vertices)  and transitions (edges), the application graph. An extended breadth-first search (BFS) is used to explore that graph from the designated start view. The start view is typically the ’ home page’ of the web application. In every vertex, all paths leading to it from the start view using either only the BFS spanning tree edges or paths ending with one ’cross edge’ are stored.  This avoids having to repeatedly search the graph for path alternatives in the following steps. This study presents only an overview of a subsequent publication will contain a more detailed description of the algorithm. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The model must reflect the application structure, that is web pages and navigational connections between them. |
+| Benefits in using DSL | Xpand, and Xtext is based on the Eclipse Modeling Framework (EMF), a graphical editor could be implemented relatively easy as well using the Eclipse Graphical Modelling Project (GMP). |
+| Drawbacks in using DSL | Modern web applications increasingly employ the AJAX technology, which, currently, is not fully supported by the proposed approach. |
 | Trends in using DSL | Model-based testing is a promising technique for test case design that is used in an increasing number of application domains. |
-| Others comments about study | . |
+| Others comments about study | For test case generation, the algorithm selects paths in the graph to be executed, which means that the assignments of the transitions on the path are evaluated to update the involved model variable values. For path selection, the generator algorithm employs a greedy algorithm to select paths with a maximum amount of views and transitions not covered yet. The algorithm must not pick a path for execution that would block the usage of other still unvisited transitions. Using the dependency graph, paths with transitions that would be blocked by an assignment executed on a transition of the picked path can be determined. This step mostly determines the runtime complexity of the whole algorithm, as it requires partial simulation and permutation of path alternatives.Deriving meaningful test oracles is one of the major challenges in model-based testing caused by the need for abstraction [8], [9]. In the proposed approach, test oracles are generated using text expressions at the model views that may contain model variables or test data. In this way, the test oracles can check for functional properties of the application that are observable in the HTML source text of the web application pages. Whenever a view is reached by a transition during test case generation, verification steps for all the text expressions of this view are created. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
