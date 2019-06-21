@@ -40,6 +40,27 @@
 | Trends in using DSL | Model-based testing is a promising technique for test case design that is used in an increasing number of application domains. |
 | Others comments about study | For test case generation, the algorithm selects paths in the graph to be executed, which means that the assignments of the transitions on the path are evaluated to update the involved model variable values. For path selection, the generator algorithm employs a greedy algorithm to select paths with a maximum amount of views and transitions not covered yet. The algorithm must not pick a path for execution that would block the usage of other still unvisited transitions. Using the dependency graph, paths with transitions that would be blocked by an assignment executed on a transition of the picked path can be determined. This step mostly determines the runtime complexity of the whole algorithm, as it requires partial simulation and permutation of path alternatives.Deriving meaningful test oracles is one of the major challenges in model-based testing caused by the need for abstraction [8], [9]. In the proposed approach, test oracles are generated using text expressions at the model views that may contain model variables or test data. In this way, the test oracles can check for functional properties of the application that are observable in the HTML source text of the web application pages. Whenever a view is reached by a transition during test case generation, verification steps for all the text expressions of this view are created. |
 ---------------------------------------------
+#### A34 - Lessons learnt from using DSLs for automated software testing (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Lessons learnt from using DSLs for automated software testing. |
+| Authors | Mark Micallef, Christian Colombo. |
+| Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This article presents all the data. |
+| DSL Name | Gherkin, Not Present because the others DSLs are most specifics. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Gherkin - provides constructs for defining a number of scenarios which in turn consist of a number of steps, each being either a precondition to the scenario (Given) followed by a stimulus to the system (When) and finally the postcondition (Then). The study also presents other DSLs, one for the domain: eCommerce, Android, and Games Applications |
+| Which DSL focus domain? | Web Applications (Gherkin), Others DSLs: eCommerce, Android and games applications. |
+| Technologies and Notations used in DSL development | Others DSLs - Xtext, in DSL e-commerce and Android, are used: JUnit, SelenDroid and WebDriver. Game DSL: Sikuli API for interactions |
+| DSL type | Textual (Gherkin). |
+| Technique/approach/method to ensure coverage of the system with test cases | The Developers then write code which translates each step into interaction with the system (Gherkin). |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Use Given-When-Then notation (Gherkin). |
+| Benefits in using DSL | The Gherkin language is very flexible in that it only requires steps to start with one of the given-when-then keywords. Reusability: All developed languages provided reusability support in the form of allowing users of the language to group sequences of language phrases into procedures. |
+| Drawbacks in using DSL | The Gherkin presented problems when the number of test scenarios began to grow. Due to the fact that Cucumber provides a very loose grammar, the language grew organically with people adding their own versions of notions as they went along. This resulted in substantial duplication as people would express the same notions in different ways. DSL for gaming, because every game is different. DSL for e-commerce, some e-commerce has very specific features that have been seen as difficulties. |
+| Trends in using DSL | More structured languages or improve one's own Gherkin Language, to make it more structured.. |
+| Others comments about study | These partners in the study were interested in setting up automated testing frameworks, and the authors were mainly interested in observing the challenges encountered when using Gherkin to develop a domain specific language. For subsequently investigate the possibility of using more rigorously defined languages for specifying automated tests through three case studies: (1) Android applications, (2) eCommerce websites and  (3) graphics-based games. |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
