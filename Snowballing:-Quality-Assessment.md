@@ -5,7 +5,7 @@
 | -- | ----- | ---- | ---- | ---- | ---- | ----- |
 | A32 |Is business domain language support beneficial for creating test case specifications.| Y | P | Y | P | 3.0 |
 | A33 |Automated Test Case Generation for Web Applications from a Domain Specific Model.| Y | Y | Y | Y | 4.0 |
-| A34 |Lessons learnt from using DSLs for automated software testing.| # | # | # | # | 0.0 |
+| A34 |Lessons learnt from using DSLs for automated software testing.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
