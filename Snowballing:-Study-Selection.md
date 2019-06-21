@@ -4,12 +4,12 @@
 | A32 | Is business domain language support beneficial for creating test case specifications. | Florian Häser, Michael Felderer, Ruth Breu. | 2016 | A01 |
 | A33 | Automated Test Case Generation for Web Applications from a Domain Specific Model. | Arne-Michael Torsel. | 2011 |  A03 |
 | A34 | Lessons learnt from using DSLs for automated software testing. | Mark Micallef, Christian Colombo. | 2015 |  A05 |
-| A35 | Pattern Based GUI Testing for Mobile Applications. | Pedro Costa, Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A35 |
-| A36 | A Pattern-Based Approach for GUI Modeling and Testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva, Atif Memon. | 2013 |  A36 |
-| A37 |PARADIGM-COV: A multimensional test coverage analysis tool. | Liliana Vilela, Ana C. R. Paiva. | 2014 |  A36 |
-| A38 |Pattern Based GUI Testing Modeling Environment. | Tiago Monteiro, Ana C.R. Paiva. | 2013 |  A38 |
-| A39 |A GUI modeling DSL for pattern-based GUI testing PARADIGM. | Rodrigo M. L. M. Moreira ; Ana C. R. Paiva. | 2014 |  A38 |
-| A40 |Model-Based Test Case Generation for Web Applications. | Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A36 |
+| A35 | Pattern Based GUI Testing for Mobile Applications. | Pedro Costa, Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A34 |
+| A36 | A Pattern-Based Approach for GUI Modeling and Testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva, Atif Memon. | 2013 |  A35 |
+| A37 |PARADIGM-COV: A multimensional test coverage analysis tool. | Liliana Vilela, Ana C. R. Paiva. | 2014 |  A35 |
+| A38 |Pattern Based GUI Testing Modeling Environment. | Tiago Monteiro, Ana C.R. Paiva. | 2013 |  A37 |
+| A39 |A GUI modeling DSL for pattern-based GUI testing PARADIGM. | Rodrigo M. L. M. Moreira ; Ana C. R. Paiva. | 2014 |  A37 |
+| A40 |Model-Based Test Case Generation for Web Applications. | Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A35 |
 | A41 |Natural-language scenario descriptions for testing core language models of domain-specific languages. | Bernhard Hois, Stefan Sobernig, Mark Strembeck. | 2014 |  A14 |
 | A42 |Requirements-Driven Testing of Domain-Specific Core Language Models Using Scenarios. |Stefan Sobernig, Bernhard Hoisl, Mark Strembeck. | 2013 |  A14 |
 | A43 |Towards Domain-Specific Testing Languages for Software-as-a-Service. |Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King.| 2013 | A15 |
