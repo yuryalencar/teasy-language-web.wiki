@@ -48,7 +48,7 @@
 | Year of publication | 2015. |
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | This article presents all the data. |
-| DSL Name | Gherkin, Not Present because the others DSLs are most specifics. |
+| DSL Name | Gherkin, Not Present because the other DSLs are most specifics. |
 | Use or propose a DSL? | Use. |
 | DSL Features | Gherkin - provides constructs for defining a number of scenarios which in turn consist of a number of steps, each being either a precondition to the scenario (Given) followed by a stimulus to the system (When) and finally the postcondition (Then). The study also presents other DSLs, one for the domain: eCommerce, Android, and Games Applications |
 | Which DSL focus domain? | Web Applications (Gherkin), Others DSLs: eCommerce, Android and games applications. |
@@ -60,6 +60,27 @@
 | Drawbacks in using DSL | The Gherkin presented problems when the number of test scenarios began to grow. Due to the fact that Cucumber provides a very loose grammar, the language grew organically with people adding their own versions of notions as they went along. This resulted in substantial duplication as people would express the same notions in different ways. DSL for gaming, because every game is different. DSL for e-commerce, some e-commerce has very specific features that have been seen as difficulties. |
 | Trends in using DSL | More structured languages or improve one's own Gherkin Language, to make it more structured.. |
 | Others comments about study | These partners in the study were interested in setting up automated testing frameworks, and the authors were mainly interested in observing the challenges encountered when using Gherkin to develop a domain specific language. For subsequently investigate the possibility of using more rigorously defined languages for specifying automated tests through three case studies: (1) Android applications, (2) eCommerce websites and  (3) graphics-based games. |
+---------------------------------------------
+#### A35 - Pattern Based GUI Testing for Mobile Applications (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Pattern Based GUI Testing for Mobile Applications. |
+| Authors | Pedro Costa, Miguel Nabuco, Ana C. R. Paiva. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study uses the DSL only one mobile application for test. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | A domain specific language (DSL) for building GUI test models based on UI test patterns (UITP). |
+| Which DSL focus domain? | PGBT is architecture used for Web applications, this study presents a purpose of the DSL for test Mobile Applications. |
+| Technologies and Notations used in DSL development | This study does not present this data. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This study presents the test scripts generate but not how. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The list of UITPs supported by PARADIGM-DSL: Login, Find, Sort, Master Detail, input, Call (contains types). |
+| Benefits in using DSL | Code generate, generate a report and use into web applications (The focus this study is to verify your use into mobile applications). |
+| Drawbacks in using DSL | DSL does not support some interactions in applications that are different. In addition to adapting to different layouts and different screen sizes. |
+| Trends in using DSL | More support into mobile interactions with "longpress" action and other actions. |
+| Others comments about study | This study presents the PGBT an architecture used to create web and mobile tests. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
