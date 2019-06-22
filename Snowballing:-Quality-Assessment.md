@@ -7,6 +7,7 @@
 | A33 |Automated Test Case Generation for Web Applications from a Domain Specific Model.| Y | Y | Y | Y | 4.0 |
 | A34 |Lessons learnt from using DSLs for automated software testing.| Y | Y | Y | Y | 4.0 |
 | A35 |Pattern Based GUI Testing for Mobile Applications.| Y | Y | Y | Y | 4.0 |
+| A36 |A Pattern-Based Approach for GUI Modeling and Testing.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
