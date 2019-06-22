@@ -70,7 +70,7 @@
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | This study uses the DSL only one mobile application for test. |
 | DSL Name | PARADIGM-DSL. |
-| Use or propose a DSL? | Propose. |
+| Use or propose a DSL? | Use.|
 | DSL Features | A domain specific language (DSL) for building GUI test models based on UI test patterns (UITP). |
 | Which DSL focus domain? | PGBT is architecture used for Web applications, this study presents a purpose of the DSL for test Mobile Applications. |
 | Technologies and Notations used in DSL development | This study does not present this data. |
@@ -81,6 +81,27 @@
 | Drawbacks in using DSL | DSL does not support some interactions in applications that are different. In addition to adapting to different layouts and different screen sizes. |
 | Trends in using DSL | More support into mobile interactions with "longpress" action and other actions. |
 | Others comments about study | This study presents the PGBT an architecture used to create web and mobile tests. |
+---------------------------------------------
+#### A36 - A Pattern-Based Approach for GUI Modeling and Testing. (2013)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Pattern-Based Approach for GUI Modeling and Testing. |
+| Authors | Rodrigo M. L. M. Moreira, Ana C. R. Paiva, Atif Memon. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study not validate the DSL in all platforms. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Create models of the systems, generate test scripts with coverage. |
+| Which DSL focus domain? | Cross-platform  (e.g., web, mobile and desktop). |
+| Technologies and Notations used in DSL development | Eclipse Modeling Framework (EMF). |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This study presents a method of coverage by means of calculations. Generally, the algorithm traverses the model elements considering the connectors along the way. Elements within the model can be optional. When an element is optional, it means that there will be test cases that skip the corresponding test strategy.  Group elements have a particularity: the inner elements can be executed arbitrarily. Regarding test case generation, it means that there will be test cases for different permutations of those elements. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Init (to mark the beginning of a model), End (to mark the termination of a model), Structural (to structure the models in different levels of abstraction), and Behavioral (UI Test Patterns describing the behavior to test). |
+| Benefits in using DSL | This testing approach is based on a DSL language, called PARADIGM, which aims to simplify the modeling process by promoting reuse. |
+| Drawbacks in using DSL | The study did register some complaints about the usability of the modeling environment. They complained that some configurations, in particular, the configuration of the Find UI  Test Pattern, demanded too many steps, which became boring.  They also had difficulty in modeling a situation in which a B  element appears after an optional A element, but that should only be run when A is executed. |
+| Trends in using DSL | Increase the expressiveness of the DSL language. |
+| Others comments about study | This study proposes a PARADIGM DSL, but not evaluate. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
