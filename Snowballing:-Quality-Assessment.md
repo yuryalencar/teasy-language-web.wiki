@@ -9,6 +9,7 @@
 | A35 |Pattern Based GUI Testing for Mobile Applications.| Y | Y | Y | Y | 4.0 |
 | A36 |A Pattern-Based Approach for GUI Modeling and Testing.| Y | Y | Y | Y | 4.0 |
 | A37 |PARADIGM-COV: A multimensional test coverage analysis tool.| Y | P | Y | N | 2.5 |
+| A38 |Pattern Based GUI Testing Modeling Environment.| Y | P | Y | P | 3.0 |
 ---------------------------------------
 
 #### Captions
