@@ -131,7 +131,7 @@
 | Authors | Tiago Monteiro, Ana C.R. Paiva. |
 | Year of publication | 2013. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | This study present all data. |
 | DSL Name | PARADIGM-DSL. |
 | Use or propose a DSL? | Use. |
 | DSL Features | This DSL use UITP, a UITP is a UI Test Patterns for example a form. Other feature are generate test scripts. |
@@ -144,6 +144,27 @@
 | Drawbacks in using DSL | Not present, because this focus is a environment not the DSL. |
 | Trends in using DSL | Includes new elements and new test case generation algorithms. |
 | Others comments about study | The study focus is the environment not the DSL. |
+---------------------------------------------
+#### A39 - A GUI modeling DSL for pattern-based GUI testing PARADIGM. (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A GUI modeling DSL for pattern-based GUI testing PARADIGM. |
+| Authors | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | UI Test Pattern configuration, test cases generation from models, test case execution and test coverage  information. |
+| Which DSL focus domain? | Not present explicitly, but in evaluation this DSL is used for web, C# and others applications not must specified. |
+| Technologies and Notations used in DSL development | Eclipse Graphical Modeling Framework (GMF). |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is detailed in this study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This DSL has structural elements (to structure the model in different  levels of abstraction – Form element –, and to define a set of  elements that can be exercised in any order – Group element);  behavioral elements (UI Test Patterns); Init and End elements  (to mark the start and end points of a model); and connectors,  that establish relations among elements and define their  sequencing. |
+| Benefits in using DSL | Diminished effort in modeling GUIs with PARADIGM.  Furthermore, the authors also evaluated the DSL at the industrial level and the feedback was promising. |
+| Drawbacks in using DSL | Not presented. |
+| Trends in using DSL | Not presented. |
+| Others comments about study | This DSL is based into VAN4GUIM a UML Profile proposed by authors. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
