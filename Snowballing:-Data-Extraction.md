@@ -103,6 +103,27 @@
 | Trends in using DSL | Increase the expressiveness of the DSL language. |
 | Others comments about study | This study proposes a PARADIGM DSL, but not evaluate. |
 ---------------------------------------------
+#### A37 - PARADIGM-COV: A multimensional test coverage analysis tool. (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | PARADIGM-COV: A multimensional test coverage analysis tool. |
+| Authors | Liliana Vilela, Ana C. R. Paiva. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Not presents. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | This DSL use UITP, a UITP is a UI Test Patterns for example a form. Other feature are generate test scripts. |
+| Which DSL focus domain? | This study presents the PARADIGM-DSL in Web Applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | Does not show how, only DSL provides coverage using pre-defined settings. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This DSL has structural elements (to structure the model in different  levels of abstraction – Form element –, and to define a set of  elements that can be exercised in any order – Group element);  behavioral elements (UI Test Patterns); Init and End elements  (to mark the start and end points of a model); and connectors,  that establish relations among elements and define their  sequencing. |
+| Benefits in using DSL | Not present this data. |
+| Drawbacks in using DSL | Not present this data. |
+| Trends in using DSL | Not present this data. |
+| Others comments about study | This study focus is PARADIGM-COV a coverage analysis tool for tests created by PARADIGM-DSL. |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
