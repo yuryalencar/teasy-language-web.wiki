@@ -124,6 +124,27 @@
 | Trends in using DSL | Not present this data. |
 | Others comments about study | This study focus is PARADIGM-COV a coverage analysis tool for tests created by PARADIGM-DSL. |
 ---------------------------------------------
+#### A38 - Pattern Based GUI Testing Modeling Environment (2013)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Pattern Based GUI Testing Modeling Environment. |
+| Authors | Tiago Monteiro, Ana C.R. Paiva. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | This DSL use UITP, a UITP is a UI Test Patterns for example a form. Other feature are generate test scripts. |
+| Which DSL focus domain? | Not present a specific domain, only UI Tests. |
+| Technologies and Notations used in DSL development | Eclipse Graphical Modeling Framework (GMF). |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This DSL not present in details, only use a recursive algorithm for define paths using the model. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This DSL has structural elements (to structure the model in different  levels of abstraction – Form element –, and to define a set of  elements that can be exercised in any order – Group element);  behavioral elements (UI Test Patterns); Init and End elements  (to mark the start and end points of a model); and connectors,  that establish relations among elements and define their  sequencing. |
+| Benefits in using DSL | Not present, because this focus is a environment not the DSL. |
+| Drawbacks in using DSL | Not present, because this focus is a environment not the DSL. |
+| Trends in using DSL | Includes new elements and new test case generation algorithms. |
+| Others comments about study | The study focus is the environment not the DSL. |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
