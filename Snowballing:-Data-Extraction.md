@@ -166,6 +166,27 @@
 | Trends in using DSL | Not presented. |
 | Others comments about study | This DSL is based into VAN4GUIM a UML Profile proposed by authors. |
 ---------------------------------------------
+#### A40 - Model-Based Test Case Generation for Web Applications. (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Model-Based Test Case Generation for Web Applications. |
+| Authors | Miguel Nabuco, Ana C. R. Paiva. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Generate Test Cases and configuration, Filter Paths, Path Tree. |
+| Which DSL focus domain? | PARADIGM is used to test web and mobile applications, but it can be expanded to test desktop applications. |
+| Technologies and Notations used in DSL development | Not present. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | Configure a Path Generator, Path Filters using: Cycles, Mandatory and Exclusion Elements, Random. Also contains path generation modes: How all invalids Strategy, Default Strategy and Random Strategy. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Each UI pattern instance may have multiple configurations (for example,  for a login test pattern this includes the set of usernames and passwords used). |
+| Benefits in using DSL | PARADIGM  proved to be effective, as the filtering can provide better coverage, finding more bugs and killing more mutants. |
+| Drawbacks in using DSL | To build and configure a PARADIGM model, it takes more effort than compared to technologies already used as Selenium. |
+| Trends in using DSL | The features planned for the near future include a broader set of filtering options, test strategies, and test coverage statistics. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
