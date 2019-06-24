@@ -11,6 +11,7 @@
 | A37 |PARADIGM-COV: A multimensional test coverage analysis tool.| Y | P | Y | N | 2.5 |
 | A38 |Pattern Based GUI Testing Modeling Environment.| Y | P | Y | P | 3.0 |
 | A39 |A GUI modeling DSL for pattern-based GUI testing PARADIGM.| Y | P | Y | P | 3.0 |
+| A40 |Model-Based Test Case Generation for Web Applications.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
