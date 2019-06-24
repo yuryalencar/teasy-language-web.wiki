@@ -187,6 +187,27 @@
 | Trends in using DSL | The features planned for the near future include a broader set of filtering options, test strategies, and test coverage statistics. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A41 - Natural-language scenario descriptions for testing core language models of domain-specific languages (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Natural-language scenario descriptions for testing core language models of domain-specific languages. |
+| Authors | Bernhard Hois, Stefan Sobernig, Mark Strembeck. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | . |
+| Use or propose a DSL? | . |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | Eclipse Xtext. |
+| DSL type | . |
+| Technique/approach/method to ensure coverage of the system with test cases |. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
