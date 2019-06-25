@@ -193,20 +193,20 @@
 | Title of Study | Natural-language scenario descriptions for testing core language models of domain-specific languages. |
 | Authors | Bernhard Hois, Stefan Sobernig, Mark Strembeck. |
 | Year of publication | 2014. |
-| Study objective clearly stated? | . |
+| Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
+| DSL Name | Natural-language Requirements - DSL. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Specify natural-language requirements via scenarios and generate test cases executable. |
+| Which DSL focus domain? | This focus is a DSMLs or DSLs. |
 | Technologies and Notations used in DSL development | Eclipse Xtext. |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases |. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | If each requirement-level scenario is checked via one  (or more) executable test scenario(s), critical test coverage of the most relevant requirements can be achieved. The scenario tests are reviewed by the domain expert and the DSML engineer. This ensures  that the executable scenario descriptions reflect the requirements sufficiently. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The domain expert is able to define scenario-based requirements via natural-language statements. The syntax rules allow for using synonyms for steps (e.g., And, But). This way, the domain expert can,  on the one hand, phrase requirements in a natural  and readable way and, on the other hand, concatenate multiple steps into composite statements (i.e.,  adding multiple steps to each Given , When , or Then  section). |
+| Benefits in using DSL | A benefit of this work is its design for reuse. Step definitions provide a mapping convention for translating natural-language requirements into executable test scenarios. These mapping conventions are separated from the transformation routines. In order to provide for further scenario-based DSML core language model tests, the transformation routines do not change (as they are only dependent on the requirements specification language). |
+| Drawbacks in using DSL | Not cover the metamodel development. |
+| Trends in using DSL | Cover (iterative) metamodel development which differs from the coupled metamodel evolution under DSML integration. |
+| Others comments about study | This study presents a DSML for test a DSML. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
