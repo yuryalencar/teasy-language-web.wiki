@@ -194,7 +194,7 @@
 | Authors | Bernhard Hois, Stefan Sobernig, Mark Strembeck. |
 | Year of publication | 2014. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | Natural-language Requirements - DSL. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | Specify natural-language requirements via scenarios and generate test cases executable. |
