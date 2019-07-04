@@ -222,10 +222,10 @@
 | Which DSL focus domain? | Software-as-a-Service. |
 | Technologies and Notations used in DSL development | Legend has been developed in C# as a Visual Studio (VS) extension. The VS 2010 SDK provides components for extending the VS Editor with a custom language service. |
 | DSL type | Textual. |
-| Technique/approach/method to ensure coverage of the system with test cases |. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
 | System Under Testing (SUT) data are represented in the models and how they are represented | At the core of the language is a set of abstract test commands. There are two types of commands: Action Commands and Assertion Commands (left of Figure  1). Action commands apply inputs that exercise the system under test (SUT).  This includes stimulating UI controls such as text boxes, dropdowns, and buttons,  as well as database-related actions. On the other hand, assertion commands perform UI and database checks to verify the behavior of the SUT. *User Interface:* This model is a generalization of the user interface of the SUT. *Macros:* Testers can define frequently used test setup, input, or assertion command sequences, and store them in a central location. These macros are then named using domain-specific terms, and integrated into our testing language. Similar to our abstract test commands, test macros can target user or database interactions. |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
+| Benefits in using DSL | A major benefit of  Legend is the ease with which test cases can be specified and reviewed by nontechnical users. |
+| Drawbacks in using DSL | A limitation of the current prototype is the lack of an externalized point of extension for the test commands and their syntax. Since domain experts, testers and developers from several teams will be defining new model elements as the application evolves, the authors need to provide a mechanism that allows a new page or control-specific commands to be easily added to the language. Web UI elements with dynamically generated identifiers are also not supported by the prototype,  or the underlying Echo testing framework, but are planned for future releases. |
 | Trends in using DSL | . |
 | Others comments about study | . |
 ---------------------------------------------
