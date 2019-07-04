@@ -208,6 +208,27 @@
 | Trends in using DSL | Cover (iterative) metamodel development which differs from the coupled metamodel evolution under DSML integration. |
 | Others comments about study | This study presents a DSML for test a DSML. |
 ---------------------------------------------
+#### A42 - Towards Domain-Specific Testing Languages for Software-as-a-Service (2013)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Towards Domain-Specific Testing Languages for Software-as-a-Service. |
+| Authors | Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King. |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | Legend. |
+| Use or propose a DSL? | Propose. |
+| DSL Features |  The DSL allows us to provide test case editing,  execution, and debugging tools tailored for domain experts, test engineers, and end users. Generate Test Scripts. |
+| Which DSL focus domain? | Software-as-a-Service. |
+| Technologies and Notations used in DSL development | Legend has been developed in C# as a Visual Studio (VS) extension. The VS 2010 SDK provides components for extending the VS Editor with a custom language service. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases |. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | At the core of the language is a set of abstract test commands. There are two types of commands: Action Commands and Assertion Commands (left of Figure  1). Action commands apply inputs that exercise the system under test (SUT).  This includes stimulating UI controls such as text boxes, dropdowns, and buttons,  as well as database-related actions. On the other hand, assertion commands perform UI and database checks to verify the behavior of the SUT. *User Interface:* This model is a generalization of the user interface of the SUT. *Macros:* Testers can define frequently used test setup, input, or assertion command sequences, and store them in a central location. These macros are then named using domain-specific terms, and integrated into our testing language. Similar to our abstract test commands, test macros can target user or database interactions. |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
