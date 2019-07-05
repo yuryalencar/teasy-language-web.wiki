@@ -229,6 +229,28 @@
 | Trends in using DSL | Not present this data, only require news implementations. |
 | Others comments about study | All data are presented. |
 ---------------------------------------------
+#### A43 - Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation (2012)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation. |
+| Authors | Teemu Kanstrén, Olli-Pekka Puolitaival. |
+| Year of publication | 2012. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | OSMOTester MBT. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Generate test sequences. |
+| Which DSL focus domain? | This approach works both for online (direct test execution in generation) and offline (generate scripts and  execute later) MBT approaches. |
+| Technologies and Notations used in DSL development | OSMOTester MBT tool framework to develop test models using a full (Java) programming language. The OSMOTester toolset provides a framework for creating these test models, and from these test models automatically creates a DSM language that the domain expert can use to guide test generation. (Annotations) |
+| DSL type | Textual, in addition the OSMOTester also provides a graphical user interface (GUI) to
+create these scripts. |
+| Technique/approach/method to ensure coverage of the system with test cases | Similarly, different algorithms for traversing the given models can be defined based on the different elements of the model objects. OSMOTester includes the following algorithms: Random: picks a random transition from the ones available, Balancing: randomly picks an available transition but favors less covered ones, Weighted: randomly picks an available transition but gives a higher probability to ones with higher weight. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Together with the domain expert, the language expert defines the generic overall test model. From this model,  OSMOTester automatically forms a higher-level DSM language that the domain expert can use to guide the test generation from this model. In DSM terminology, a transformation is applied by OSMOTester based on the constraints defined by the domain expert to produce constrained variants of the test model  (TM1, TM2, TM3 in the figure). The OSMOTester test generator then generates test cases from these test model variants. |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
 | ---- | -------- |
