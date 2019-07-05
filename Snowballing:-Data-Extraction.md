@@ -215,19 +215,19 @@
 | Authors | Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King. |
 | Year of publication | 2013. |
 | Study objective clearly stated? | Yes. |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
 | DSL Name | Legend. |
 | Use or propose a DSL? | Propose. |
 | DSL Features |  The DSL allows us to provide test case editing,  execution, and debugging tools tailored for domain experts, test engineers, and end users. Generate Test Scripts. |
-| Which DSL focus domain? | Software-as-a-Service. |
+| Which DSL focus domain? | The DSL focus on web-based applications which are deployed on  cloud computing platforms and Software-as-a-Service. |
 | Technologies and Notations used in DSL development | Legend has been developed in C# as a Visual Studio (VS) extension. The VS 2010 SDK provides components for extending the VS Editor with a custom language service. |
 | DSL type | Textual. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
+| Technique/approach/method to ensure coverage of the system with test cases | This DSL uses Echo Framework to generate test scripts. In order to support debugging at multiple levels of abstraction, the EchoGenerator has two modes of generation: Script – generates test scripts written in the Echo syntax, and Assembly – generates a Common  Intermediate Language (CIL) representation of the Echo test. Our prototype maps the CIL to the domain-specific test steps. A test can, therefore, be executed and debugged at the level of the domain-specific test language, or the script language of the underlying Echo testing framework. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | At the core of the language is a set of abstract test commands. There are two types of commands: Action Commands and Assertion Commands (left of Figure  1). Action commands apply inputs that exercise the system under test (SUT).  This includes stimulating UI controls such as text boxes, dropdowns, and buttons,  as well as database-related actions. On the other hand, assertion commands perform UI and database checks to verify the behavior of the SUT. *User Interface:* This model is a generalization of the user interface of the SUT. *Macros:* Testers can define frequently used test setup, input, or assertion command sequences, and store them in a central location. These macros are then named using domain-specific terms, and integrated into our testing language. Similar to our abstract test commands, test macros can target user or database interactions. |
-| Benefits in using DSL | A major benefit of  Legend is the ease with which test cases can be specified and reviewed by nontechnical users. |
+| Benefits in using DSL | A major benefit of  Legend is the ease with which test cases can be specified and reviewed by nontechnical users. The tool can, therefore, be leveraged by domain experts and end users during acceptance testing. It also allows these stakeholders to assist in debugging issues using a language they understand, and without being concerned with the low-level implementation details of the test automation. Since tests are specified in an English-like syntax, using Legend could reduce or eliminate the need to maintain a separate inventory of test documentation. |
 | Drawbacks in using DSL | A limitation of the current prototype is the lack of an externalized point of extension for the test commands and their syntax. Since domain experts, testers and developers from several teams will be defining new model elements as the application evolves, the authors need to provide a mechanism that allows a new page or control-specific commands to be easily added to the language. Web UI elements with dynamically generated identifiers are also not supported by the prototype,  or the underlying Echo testing framework, but are planned for future releases. |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Trends in using DSL | Not present this data, only require news implementations. |
+| Others comments about study | All data are presented. |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
