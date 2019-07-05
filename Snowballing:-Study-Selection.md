@@ -12,7 +12,7 @@
 | A40 |Model-Based Test Case Generation for Web Applications. | Miguel Nabuco, Ana C. R. Paiva. | 2014 |  A35 |
 | A41 |Natural-language scenario descriptions for testing core language models of domain-specific languages. | Bernhard Hois, Stefan Sobernig, Mark Strembeck. | 2014 |  A14 |
 | A42 |Towards Domain-Specific Testing Languages for Software-as-a-Service. |Dionny Santiago, Adam Cando, Cody Mack, Gabriel Núñez, Troy Thomas, Tariq M. King.| 2013 | A15 |
-| A43 |Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation. |Teemu Kanstrén, Olli-Pekka Puolitaival.| 2012 | A45 |
+| A43 |Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation. |Teemu Kanstrén, Olli-Pekka Puolitaival.| 2012 | A42 |
 | A44 |SeTT: Testing-tool for Measurement System DEWESoft. |TOMAŽ KOS, TOMAŽ KOSAR, MARJAN MERNIK, JURE KNEZ.| 2011 | A21 |
 | A45 |From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer. |Tomaž Kos, Tomaž Kosar, Jure Knez, and Marjan Mernik| 2011 | A47 |
 | A46 |The ETSI Test Description Language TDL and its application. |Andreas Ulrich, Sylvia Jell, Anjelika Votintseva, Andres Kull. | 2014 | A22 |
