@@ -17,6 +17,7 @@
 | A43 |Using Built-In Domain-Specific Modeling Support to Guide Model-Based Test Generation.| Y | Y | Y | Y | 4.0 |
 | A44 |SeTT: Testing-tool for Measurement System DEWESoft.| Y | Y | P | P | 3.0 |
 | A45 |From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer.| P | Y | P | P | 2.5 |
+| A46 |The ETSI Test Description Language TDL and its application.| Y | P | Y | P | 3.0 |
 ---------------------------------------
 
 #### Captions
