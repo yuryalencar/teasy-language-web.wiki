@@ -259,7 +259,7 @@
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | SeTT-DSL (Sequencer). |
-| Use or propose a DSL? | Propose. |
+| Use or propose a DSL? | Use. |
 | DSL Features | The domain framework is in charge of the entire process during the test case and also controls and supervises the hardware, Sequencer enables domain experts to model their  own measurement procedures. |
 | Which DSL focus domain? | Measurement procedures. |
 | Technologies and Notations used in DSL development | As previously mentioned, the SeTT is included within the product DEWESoft. The whole product is implemented in the Delphi. |
@@ -277,20 +277,20 @@
 | Title of Study | From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer. |
 | Authors | Tomaž Kos, Tomaž Kosar, Jure Knez, and Marjan Mernik. |
 | Year of publication | 2011. |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases |. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Sequencer. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Only are all events related with measurement systems. |
+| Which DSL focus domain? | Measurement systems. |
+| Technologies and Notations used in DSL development | DLex. |
+| DSL type | Graphical and Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | No contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In scripts models, the study presents examples of the use. |
+| Benefits in using DSL | The main goal of the Sequencer is to push the development of the application from using DCOM objects to a specialized tool that enables domain experts to develop measurement sequences efficiently in a simple manner, without the need of support from programming engineers. Sequences can be developed  in a textual or visual mode, which is customized for application development. |
+| Drawbacks in using DSL | No contains in this study. |
+| Trends in using DSL | From a usability point of view, the Sequencer’s next feature is to record a  sequence execution and save it in text format. In this manner, sequences can be analyzed in time to see more details. |
+| Others comments about study | Use XML to conversions between types(Graphical and textual). |
 ---------------------------------------------
 #### AID - STUDY TITLE (YEAR)
 | Data | Response |
