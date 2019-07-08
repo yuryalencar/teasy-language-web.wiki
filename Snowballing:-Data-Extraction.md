@@ -256,6 +256,27 @@
 | Title of Study | SeTT: Testing-tool for Measurement System DEWESoft. |
 | Authors | TOMAŽ KOS, TOMAŽ KOSAR, MARJAN MERNIK, JURE KNEZ. |
 | Year of publication | 2011. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | SeTT-DSL (Sequencer). |
+| Use or propose a DSL? | Propose. |
+| DSL Features | The domain framework is in charge of the entire process during the test case and also controls and supervises the hardware, Sequencer enables domain experts to model their  own measurement procedures. |
+| Which DSL focus domain? | Measurement procedures. |
+| Technologies and Notations used in DSL development | As previously mentioned, the SeTT is included within the product DEWESoft. The whole product is implemented in the Delphi. |
+| DSL type | Visual, Textual, or XML. |
+| Technique/approach/method to ensure coverage of the system with test cases | No contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In models using Asserts. |
+| Benefits in using DSL | Sequencer reduces the cost of failures and increases  the quality of the measurement system, Accuracy without human influence, elimination of human errors, test repetition, and reusability, significantly faster than the manual tests performed by humans. |
+| Drawbacks in using DSL | These authors present that it is necessary to invest in the development of a tool. |
+| Trends in using DSL | No contains. |
+| Others comments about study | This study presents test for hardware and software (The focus is in Hardware). |
+---------------------------------------------
+#### A45 - From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer (2011)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer. |
+| Authors | Tomaž Kos, Tomaž Kosar, Jure Knez, and Marjan Mernik. |
+| Year of publication | 2011. |
 | Study objective clearly stated? | . |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
 | DSL Name | . |
