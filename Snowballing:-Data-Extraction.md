@@ -292,24 +292,24 @@
 | Trends in using DSL | From a usability point of view, the Sequencer’s next feature is to record a  sequence execution and save it in text format. In this manner, sequences can be analyzed in time to see more details. |
 | Others comments about study | Use XML to conversions between types(Graphical and textual). |
 ---------------------------------------------
-#### AID - STUDY TITLE (YEAR)
+#### A46 - The ETSI Test Description Language TDL and its application (2014)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | . |
-| Author | . |
-| Year of publication | . |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases |. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Title of Study | The ETSI Test Description Language TDL and its application. |
+| Authors | Andreas Ulrich, Sylvia Jell, Anjelika Votintseva, Andres Kull.  |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | ETSI-TDL. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | It allows describing scenarios on a higher abstraction level than programming or scripting languages. Furthermore, TDL can be used as an intermediate representation of tests generated from other sources, e.g. simulators, test case generators, or logs from previous test runs. |
+| Which DSL focus domain? | Only presents different application domains. |
+| Technologies and Notations used in DSL development | The authors defined the metamodel and implemented using EMF and  Xtext. |
+| DSL type | Textual and Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | No contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The Test Architecture package describes all elements needed to define a test configuration consisting of tester and SUT components, gates, and their interconnections. Connections link two or more gates of different components. A component can act either in the role of a tester or a SUT. |
+| Benefits in using DSL | The authors assume that the following application areas will  benefit from the proposed homogeneous, standardized approach of test design with TDL: Model-based design of test descriptions derived  from the given test objectives, e.g. test purpose  specifications (ETSI process), user stories (TDD)  or other sources;  Representation of test descriptions obtained from  other sources, e.g. generated tests (output from test  generation tools), system simulators, test execution  traces from previous test runs. |
+| Drawbacks in using DSL | Being a new notation, there is naturally little tool support that is ready to use. |
+| Trends in using DSL | Focus into coverage. |
+| Others comments about study | The Foundation package covers the fundamental concepts needed to express the structure and contents of a TDL specification and defines additional elements of a test description such as test objectives,  annotations, and comments. The Test Architecture package describes all elements needed to define a test configuration consisting of tester and SUT components, gates, and their interconnections. Connections link two or more gates of different components. A component can act either in the role of a tester or a SUT. The Data package defines the elements needed to express data sets and data instances used in test descriptions. TDL does not feature a complete data type system. Instead, it relies on parameterizable data instances, which serve as surrogates for concrete data types and values outside of TDL. The Test Behaviour package defines all elements needed to describe the structure and behaviour of a  test description. It is the most elaborate package to accommodate various behaviour kinds and provides the definitions for interactions and actions. Moreover, it defines a way to link a test description or any of the behavioural elements it contains to test objectives reflecting test purposes or other forms of system requirements to be validated. The Time package defines all elements to express time and operations over time. There are two different concepts in TDL to operate on time:   A descriptive way to express time in terms of wait  (for the tester) and quiescence (for the SUT) operations;   An operational way in terms of timers and operations over timers start, stop, timeout.  Additionally, time constraints can be specified between behavioural elements. |
 ---------------------------------------------
