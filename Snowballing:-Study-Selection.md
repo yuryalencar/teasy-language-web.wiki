@@ -20,4 +20,9 @@
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
-| A47 | Model-Based API Testing of Apache ZooKeeper | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto| 2017 | A17 |
+| A47 | Model-Based API Testing of Apache ZooKeeper. | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto. | 2017 | A17 |
+| A48 | Model-Based Testing of Stateful APIs with Modbat. | Cyrille Artho, Martina Seidl, Quentin Gros, Eun-Hye Choi, Takashi Kitamura, Akira Mori, Rudolf Ramler, Yoriyuki Yamagata. | 2015 | A17 |
+| A49 | Domain-Specific Languages with Scala. | Cyrille Artho, Klaus Havelund, Rahul Kumar, Yoriyuki Yamagata. | 2015 | A17 |
+| A50 | With an Open Mind: How to Write Good Models. | Cyrille Artho, Koji Hayamizu, Rudolf Ramler, Yoriyuki Yamagata. | 2013 | A17 |
+
+
