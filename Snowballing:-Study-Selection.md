@@ -20,4 +20,4 @@
 #### Included Articles By Snowballing (Forwards)
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
-| A32 | @TODO | @TODO | @TODO | @TODO |
+| A47 | Model-Based API Testing of Apache ZooKeeper | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto| 2017 | A17 |
