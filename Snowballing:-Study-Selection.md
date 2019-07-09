@@ -25,5 +25,6 @@
 | A49 | Domain-Specific Languages with Scala. | Cyrille Artho, Klaus Havelund, Rahul Kumar, Yoriyuki Yamagata. | 2015 | A17 |
 | A50 | With an Open Mind: How to Write Good Models. | Cyrille Artho, Koji Hayamizu, Rudolf Ramler, Yoriyuki Yamagata. | 2013 | A17 |
 | A51 | An environment for automatic tests generation from use case specifications. | Cunha, Carolina D; Song, Mark A J. | 2014 | A25 |
+| A52 | Capturing and validating personalization requirements in Web applications. | Esteban Robles Luna, Irene Garrigós, Gustavo Rossi. | 2010 | A26 |
 
 
