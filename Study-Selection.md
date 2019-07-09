@@ -24,7 +24,7 @@
 | A19 |On the Industrial Applicability of TextTest: An Empirical Case Study| Emil Alegroth, Geoffrey Bache and Emily Bache | 2015 |
 | A20 |Photon: A Domain-Specific Language for Testing Converged Applications| Anne Miller, Balaji Kumar and Anukul Singhal. | 2009 |
 | A21 |Test automation of a measurement system using a domain-specific modelling language| Tomaž Kos, Marjan Mernik, Tomaž Kosar. | 2016 |
-| A22 |Test descriptions with ETSI TDL| Philip Makedonski, Gusztav Adamis, Martti Kaarik, Finn Kristoffersen, Michele Carignani, Andreas Ulrich and Jens Grabowski | 2018 |
+| A22 |Test descriptions with ETSI TDL| Philip Makedonski, Gusztav Adamis, Martti Kaarik, Finn Kristoffersen, Michele Carignani, Andreas Ulrich and Jens Grabowski | 2019 |
 | A23 |Test process improvement with documentation driven integration testing| Florian Häser, Michael Felderer and Ruth Breu. | 2014 |
 | A24 |The MIDAS Cloud Platform for Testing SOA Applications| Steffen Herbold, Alberto De Francesco, Jens Grabowski, Patrick Harms, Lom M. Hillah,Fabrice Kordon, Ariele-Paolo Maesano, Libero Maesano, Claudia Di Napoli, Fabio De Rosa,Martin A. Schneider, Nicola Tonellotto, Marc-Florian Wendland, Pierre-Henri Wuillemin. | 2015 |
 | A25 |WebSpec: a visual language for specifying interaction and navigation requirements in web applications| Esteban Robles Luna, Gustavo Rossi, and Irene Garrigós. | 2011 |
