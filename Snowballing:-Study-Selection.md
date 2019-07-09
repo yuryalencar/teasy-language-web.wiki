@@ -35,3 +35,4 @@
 | A59 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
 | A60 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. | Rodrigo M.L.M. Moreira, Ana C.R. Paiva. | 2014 | A36 |
 | A61 |Multidimensional test coverage analysis: PARADIGM-COV tool. | Ana C. R. Paiva, Liliana Vilela. | 2017 | A36 |
+| A62 |Pattern-Based Usability Testing. | Fernando Dias, Ana C. R. Paiva. | 2017 | A36 |
