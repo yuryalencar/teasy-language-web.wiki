@@ -26,5 +26,7 @@
 | A50 | With an Open Mind: How to Write Good Models. | Cyrille Artho, Koji Hayamizu, Rudolf Ramler, Yoriyuki Yamagata. | 2013 | A17 |
 | A51 | An environment for automatic tests generation from use case specifications. | Cunha, Carolina D; Song, Mark A J. | 2014 | A25 |
 | A52 | Capturing and validating personalization requirements in Web applications. | Esteban Robles Luna, Irene Garrigós, Gustavo Rossi. | 2010 | A26 |
+| A53 | User acceptance testing for Agile-developed web-based applications: Empowering customers through wikis and mind maps. | I.Otaduy, O.Diaz. | 2017 | A32 |
+| A54 | Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering. | Florian Häser, Michael Felderer, Ruth Breu. | 2017 | A32 |
 
 
