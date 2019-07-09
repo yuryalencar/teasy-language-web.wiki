@@ -28,5 +28,8 @@
 | A52 | Capturing and validating personalization requirements in Web applications. | Esteban Robles Luna, Irene Garrigós, Gustavo Rossi. | 2010 | A26 |
 | A53 | User acceptance testing for Agile-developed web-based applications: Empowering customers through wikis and mind maps. | I.Otaduy, O.Diaz. | 2017 | A32 |
 | A54 | Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering. | Florian Häser, Michael Felderer, Ruth Breu. | 2017 | A32 |
+| A55 |Towards Flexible and Automated Testing in Production Systems Engineering Projects. | Dietmar Winkler, Kristof Meixner, Stefan Biffl. | 2018 | A34 |
+| A56 |Pattern‐based GUI testing: Bridging the gap between design and quality assurance. | Rodrigo M. L. M. Moreira, Ana Cristina Paiva, Miguel Nabuco, Atif Memon. | 2017 | A34 |
+| A57 |Test patterns for android mobile applications. | Inês Coimbra Morgado, Ana C. R. Paiva. | 2015 | A34 |
 
 
