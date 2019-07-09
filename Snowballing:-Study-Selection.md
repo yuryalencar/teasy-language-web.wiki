@@ -32,5 +32,5 @@
 | A56 |Pattern‐based GUI testing: Bridging the gap between design and quality assurance. | Rodrigo M. L. M. Moreira, Ana Cristina Paiva, Miguel Nabuco, Atif Memon. | 2017 | A35 |
 | A57 |Test patterns for android mobile applications. | Inês Coimbra Morgado, Ana C. R. Paiva. | 2015 | A35 |
 | A58 |AppFlow: using machine learning to synthesize robust, reusable UI tests. | Gang Hu, Linjie Zhu, Junfeng Yang. | 2018 | A35 |
-
+| A59 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
 
