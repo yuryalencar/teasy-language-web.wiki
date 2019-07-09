@@ -33,4 +33,5 @@
 | A57 |Test patterns for android mobile applications. | Inês Coimbra Morgado, Ana C. R. Paiva. | 2015 | A35 |
 | A58 |AppFlow: using machine learning to synthesize robust, reusable UI tests. | Gang Hu, Linjie Zhu, Junfeng Yang. | 2018 | A35 |
 | A59 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
-
+| A60 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. | Rodrigo M.L.M. Moreira, Ana C.R. Paiva. | 2014 | A36 |
+| A61 |Multidimensional test coverage analysis: PARADIGM-COV tool. | Ana C. R. Paiva, Liliana Vilela. | 2017 | A36 |
