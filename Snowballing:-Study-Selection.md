@@ -46,3 +46,10 @@
 | A70 |Towards the Generation of Tests in the Test Description Language from Use Case Map Models. | Patrice Boulet, Daniel Amyot, Bernard Stepien. | 2015 | A46 |
 | A71 |A Domain Specific Test Language for Systems Integration. | Robin Bussenot, Hervé Leblanc, Christian Percebois. | 2016 | A46 |
 | A72 |From use case maps to executable test procedures: a scenario-based approach. |Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche. | 2019 | A46 |
+| A73 |Testing and Gherkin in agile projects. | Magnus Härlin. | 2016 | A15 |
+| A74 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. | Thiago ROCHA SILVA. | 2018 | A26 |
+| A75 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
+| A76 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
+| A76 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
+| A77 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
+| A78 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
