@@ -45,3 +45,4 @@
 | A69 |Automated test case generation from high-level logic requirements using model transformation techniques. | IOyindamola Olajubu, Suraj Ajit, Mark Johnson, Scott Thomson, Mark Edwards, Scott Turner. | 2017 | A43 |
 | A70 |Towards the Generation of Tests in the Test Description Language from Use Case Map Models. | Patrice Boulet, Daniel Amyot, Bernard Stepien. | 2015 | A46 |
 | A71 |A Domain Specific Test Language for Systems Integration. | Robin Bussenot, Hervé Leblanc, Christian Percebois. | 2016 | A46 |
+| A72 |From use case maps to executable test procedures: a scenario-based approach. |Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche. | 2019 | A46 |
