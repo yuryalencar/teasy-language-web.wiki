@@ -40,4 +40,6 @@
 | A64 |Towards a Test Specification Language for Information Systems:  Focus on Data Entity and State Machine Tests. | Alberto Rodrigues da Silva, Ana C. R. Paiva, and, Valter Emanuel R. da Silva. | 2018 | A38 |
 | A65 |A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva. | 2019 | A38 |
 | A66 |Towards a pattern language for model-based GUI testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva. | 2014 | A38 |
-| A67 |Improving Model-Driven Software Testing by using Formal Languages. | I Rosenfeld, C Pons, G Baum. | 2019| A40 |
+| A67 |Improving Model-Driven Software Testing by using Formal Languages. | I Rosenfeld, C Pons, G Baum. | 2019 | A40 |
+| A68 |A review of domain-specific modelling and software testing. | T Kanstrén. | 2013 | A43 |
+| A69 |Automated test case generation from high-level logic requirements using model transformation techniques. | IOyindamola Olajubu, Suraj Ajit, Mark Johnson, Scott Thomson, Mark Edwards, Scott Turner. | 2017 | A43 |
