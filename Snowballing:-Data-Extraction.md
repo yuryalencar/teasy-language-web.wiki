@@ -344,15 +344,15 @@
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | Modbat. |
 | Use or propose a DSL? | Use. |
-| DSL Features | . |
-| Which DSL focus domain? | . |
+| DSL Features | Probabilistic and non-deterministic transitions, component models with inheritance, and exceptions. |
+| Which DSL focus domain? | Its runs on  the Java VM, which makes it easy to test programs written  in Java, Scala, C, and other language. |
 | Technologies and Notations used in DSL development | This DSL is scala-based. |
 | DSL type | Textual. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Technique/approach/method to ensure coverage of the system with test cases | Use the transition-based paradigm. Random and stochastic tests using random and search-based, methods to generate. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In model script using how input and output. |
+| Benefits in using DSL | This is based into flexible language (Scala). |
+| Drawbacks in using DSL | Even with an elegant and expressive modeling platform,  writing a model that includes an output oracle requires an in-depth understanding of the system. |
+| Trends in using DSL | Provide a graphical support and focus into coverage. |
 | Others comments about study | . |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
