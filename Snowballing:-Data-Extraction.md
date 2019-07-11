@@ -313,3 +313,45 @@
 | Trends in using DSL | Focus into coverage. |
 | Others comments about study | The Foundation package covers the fundamental concepts needed to express the structure and contents of a TDL specification and defines additional elements of a test description such as test objectives,  annotations, and comments. The Test Architecture package describes all elements needed to define a test configuration consisting of tester and SUT components, gates, and their interconnections. Connections link two or more gates of different components. A component can act either in the role of a tester or a SUT. The Data package defines the elements needed to express data sets and data instances used in test descriptions. TDL does not feature a complete data type system. Instead, it relies on parameterizable data instances, which serve as surrogates for concrete data types and values outside of TDL. The Test Behaviour package defines all elements needed to describe the structure and behaviour of a  test description. It is the most elaborate package to accommodate various behaviour kinds and provides the definitions for interactions and actions. Moreover, it defines a way to link a test description or any of the behavioural elements it contains to test objectives reflecting test purposes or other forms of system requirements to be validated. The Time package defines all elements to express time and operations over time. There are two different concepts in TDL to operate on time:   A descriptive way to express time in terms of wait  (for the tester) and quiescence (for the SUT) operations;   An operational way in terms of timers and operations over timers start, stop, timeout.  Additionally, time constraints can be specified between behavioural elements. |
 ---------------------------------------------
+#### A47 - Model-Based API Testing of Apache ZooKeeper (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Model-Based API Testing of Apache ZooKeeper. |
+| Authors | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto.  |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Modbat. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Describe system behavior, Enable preconditions, actions and, transitions. In addition results of actions on the SUT can be checked using assertions and support exception scenario, overriding the state with exception. Call API. |
+| Which DSL focus domain? | Networked systems. |
+| Technologies and Notations used in DSL development | Modbat is based in Scala language. |
+| DSL type | data not presented. |
+| Technique/approach/method to ensure coverage of the system with test cases | Test cases are derived by exploring available transitions,  starting from the initial state (EFMS). A test case continues until a  configurable limit is hit or a property is violated. Properties include unexpected exceptions and assertion failures. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This data not is presented in this study. |
+| Benefits in using DSL | Modbat was superior to Junit in this type of test.. |
+| Drawbacks in using DSL | Not presented. |
+| Trends in using DSL | Challenges in the modeling process involve writing a correct test oracle in the presence of concurrent requests on the same data. |
+| Others comments about study | This study focus is test using the Modbat in Zookeper creating a news users in system. |
+---------------------------------------------
+#### AID - ARTICLE NAME (YEAR)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | . |
+| Authors | .  |
+| Year of publication | . |
+| Study objective clearly stated? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | . |
+| Use or propose a DSL? | . |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | . |
+| DSL type | . |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
