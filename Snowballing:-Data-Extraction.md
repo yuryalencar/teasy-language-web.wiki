@@ -327,12 +327,33 @@
 | Which DSL focus domain? | Networked systems. |
 | Technologies and Notations used in DSL development | Modbat is based in Scala language. |
 | DSL type | data not presented. |
-| Technique/approach/method to ensure coverage of the system with test cases | Test cases are derived by exploring available transitions,  starting from the initial state (EFMS). A test case continues until a  configurable limit is hit or a property is violated. Properties include unexpected exceptions and assertion failures. |
+| Technique/approach/method to ensure coverage of the system with test cases | Test cases are derived by exploring available transitions,  starting from the initial state (EFMS). A test case continues until a  configurable limit is hit or a property is violated. Properties include unexpected exceptions and assertion failures. (SPIN) |
 | System Under Testing (SUT) data are represented in the models and how they are represented | This data not is presented in this study. |
 | Benefits in using DSL | Modbat was superior to Junit in this type of test.. |
 | Drawbacks in using DSL | Not presented. |
 | Trends in using DSL | Challenges in the modeling process involve writing a correct test oracle in the presence of concurrent requests on the same data. |
 | Others comments about study | This study focus is test using the Modbat in Zookeper creating a news users in system. |
+---------------------------------------------
+#### A48 - Model-Based Testing of Stateful APIs with Modbat (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Model-Based Testing of Stateful APIs with Modbat. |
+| Authors | Cyrille Artho, Martina Seidl, Quentin Gros, Eun-Hye Choi, Takashi Kitamura, Akira Mori, Rudolf Ramler, Yoriyuki Yamagata.  |
+| Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Modbat. |
+| Use or propose a DSL? | Use. |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | This DSL is scala-based. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
