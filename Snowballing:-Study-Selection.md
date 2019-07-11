@@ -50,6 +50,6 @@
 | A74 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. | Thiago ROCHA SILVA. | 2018 | A26 |
 | A75 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
 | A76 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
-| A76 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
-| A77 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
-| A78 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
+| A77 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
+| A78 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
+| A79 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
