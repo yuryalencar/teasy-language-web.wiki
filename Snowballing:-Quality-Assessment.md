@@ -1,3 +1,5 @@
+To qualify the studies was used quality criteria and responses present in [[Quality Assessment Checklist]](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment-Checklist#questions).
+
 ### In this table, the Quality Assessment Phase results are presented.
 -------------------------------------
 
