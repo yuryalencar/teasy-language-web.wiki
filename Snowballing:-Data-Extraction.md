@@ -1,3 +1,6 @@
+To Extract data of the studies was used data extraction form present in [[Data Extraction Form]](https://github.com/yuryalencar/Teasy/wiki/Data-Extraction-Form).
+
+----------------------------------
 #### A32 - Is business domain language support beneficial for creating test case specifications (2016)
 | Data | Response |
 | ---- | -------- |
