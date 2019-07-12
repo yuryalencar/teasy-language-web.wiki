@@ -1,4 +1,6 @@
 ### In this table, the Quality Assessment Phase results are presented.
+To qualify the studies was used quality criteria and responses present in [Quality Assessment Checklist].
+
 -------------------------------------
 
 | ID | Title | QA01 | QA02 | QA03 | QA04 | TOTAL |
