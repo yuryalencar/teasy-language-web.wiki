@@ -29,10 +29,10 @@ SUMMARY
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Snowballing:-Data-Extraction)
-4. [Language Definition](#TODO-PAGE)
-   - [Configuration File](#TODO-PAGE)
-   - [Declarations File](#TODO-PAGE)
-   - [Flows File](#TODO-PAGE)
+4. [Language Definition](https://github.com/yuryalencar/Teasy/wiki/Language-Definition)
+   - [Configuration File](https://github.com/yuryalencar/Teasy/wiki/Configuration-File)
+   - [Declarations File](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
+   - [Flows File](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
