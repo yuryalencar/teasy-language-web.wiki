@@ -376,6 +376,27 @@
 | Trends in using DSL | The Trends presented not is of the DSL. |
 | Others comments about study | This study contains a comparative between develop external and internal DSLs. |
 ---------------------------------------------
+#### A50 - An environment for automatic tests generation from use case specifications (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | An environment for automatic tests generation from use case specifications. |
+| Authors | Cunha, Carolina D; Song, Mark A J. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Not presented (UC-DSL). |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Test specification and Test Generation. |
+| Which DSL focus domain? | Web Applications. |
+| Technologies and Notations used in DSL development | Xtext. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | This article use the activity diagram to generate tests by understood by users. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In use case model. This study use the use case model "Fully Dressed".This template uses one text column and numbered steps with a convention of numbers and letters for alternate steps. This numbering structure supports the identification and generation of scenarios. |
+| Benefits in using DSL | Generate test scripts, provides debug in script generated. |
+| Drawbacks in using DSL | Non-treatment of asynchronous steps and lack of permission for variations of more than one level, inside the alternate flux, situations. |
+| Trends in using DSL | Pairwise test, boundary-value analysis and equivalence class partitioning techniques, Screen modeling, Importing specifications created with other tools and export (XMI), capture and Replay, execute only UC modifieds. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
