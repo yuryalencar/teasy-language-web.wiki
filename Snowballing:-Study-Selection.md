@@ -23,33 +23,32 @@
 | A47 | Model-Based API Testing of Apache ZooKeeper. | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto. | 2017 | A17 |
 | A48 | Model-Based Testing of Stateful APIs with Modbat. | Cyrille Artho, Martina Seidl, Quentin Gros, Eun-Hye Choi, Takashi Kitamura, Akira Mori, Rudolf Ramler, Yoriyuki Yamagata. | 2015 | A17 |
 | A49 | Domain-Specific Languages with Scala. | Cyrille Artho, Klaus Havelund, Rahul Kumar, Yoriyuki Yamagata. | 2015 | A17 |
-| A50 | With an Open Mind: How to Write Good Models. | Cyrille Artho, Koji Hayamizu, Rudolf Ramler, Yoriyuki Yamagata. | 2013 | A17 |
-| A51 | An environment for automatic tests generation from use case specifications. | Cunha, Carolina D; Song, Mark A J. | 2014 | A25 |
-| A52 | Capturing and validating personalization requirements in Web applications. | Esteban Robles Luna, Irene Garrigós, Gustavo Rossi. | 2010 | A26 |
-| A53 | User acceptance testing for Agile-developed web-based applications: Empowering customers through wikis and mind maps. | I.Otaduy, O.Diaz. | 2017 | A32 |
-| A54 | Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering. | Florian Häser, Michael Felderer, Ruth Breu. | 2017 | A32 |
-| A55 |Towards Flexible and Automated Testing in Production Systems Engineering Projects. | Dietmar Winkler, Kristof Meixner, Stefan Biffl. | 2018 | A34 |
-| A56 |Pattern‐based GUI testing: Bridging the gap between design and quality assurance. | Rodrigo M. L. M. Moreira, Ana Cristina Paiva, Miguel Nabuco, Atif Memon. | 2017 | A35 |
-| A57 |Test patterns for android mobile applications. | Inês Coimbra Morgado, Ana C. R. Paiva. | 2015 | A35 |
-| A58 |AppFlow: using machine learning to synthesize robust, reusable UI tests. | Gang Hu, Linjie Zhu, Junfeng Yang. | 2018 | A35 |
-| A59 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
-| A60 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. | Rodrigo M.L.M. Moreira, Ana C.R. Paiva. | 2014 | A36 |
-| A61 |Multidimensional test coverage analysis: PARADIGM-COV tool. | Ana C. R. Paiva, Liliana Vilela. | 2017 | A36 |
-| A62 |Pattern-Based Usability Testing. | Fernando Dias, Ana C. R. Paiva. | 2017 | A36 |
-| A63 |GUICop: Approach and toolset for specification‐based GUI testing. | Dalal Hammoud  Fadi A. Zaraket  Wes Masri. | 2017 | A36 |
-| A64 |Towards a Test Specification Language for Information Systems:  Focus on Data Entity and State Machine Tests. | Alberto Rodrigues da Silva, Ana C. R. Paiva, and, Valter Emanuel R. da Silva. | 2018 | A38 |
-| A65 |A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva. | 2019 | A38 |
-| A66 |Towards a pattern language for model-based GUI testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva. | 2014 | A38 |
-| A67 |Improving Model-Driven Software Testing by using Formal Languages. | I Rosenfeld, C Pons, G Baum. | 2019 | A40 |
-| A68 |A review of domain-specific modelling and software testing. | T Kanstrén. | 2013 | A43 |
-| A69 |Automated test case generation from high-level logic requirements using model transformation techniques. | IOyindamola Olajubu, Suraj Ajit, Mark Johnson, Scott Thomson, Mark Edwards, Scott Turner. | 2017 | A43 |
-| A70 |Towards the Generation of Tests in the Test Description Language from Use Case Map Models. | Patrice Boulet, Daniel Amyot, Bernard Stepien. | 2015 | A46 |
-| A71 |A Domain Specific Test Language for Systems Integration. | Robin Bussenot, Hervé Leblanc, Christian Percebois. | 2016 | A46 |
-| A72 |From use case maps to executable test procedures: a scenario-based approach. |Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche. | 2019 | A46 |
-| A73 |Testing and Gherkin in agile projects. | Magnus Härlin. | 2016 | A15 |
-| A74 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. | Thiago ROCHA SILVA. | 2018 | A26 |
-| A75 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
-| A76 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
-| A77 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
-| A78 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
-| A79 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
+| A50 | An environment for automatic tests generation from use case specifications. | Cunha, Carolina D; Song, Mark A J. | 2014 | A25 |
+| A51 | Capturing and validating personalization requirements in Web applications. | Esteban Robles Luna, Irene Garrigós, Gustavo Rossi. | 2010 | A26 |
+| A52 | User acceptance testing for Agile-developed web-based applications: Empowering customers through wikis and mind maps. | I.Otaduy, O.Diaz. | 2017 | A32 |
+| A53 | Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering. | Florian Häser, Michael Felderer, Ruth Breu. | 2017 | A32 |
+| A54 |Towards Flexible and Automated Testing in Production Systems Engineering Projects. | Dietmar Winkler, Kristof Meixner, Stefan Biffl. | 2018 | A34 |
+| A55 |Pattern‐based GUI testing: Bridging the gap between design and quality assurance. | Rodrigo M. L. M. Moreira, Ana Cristina Paiva, Miguel Nabuco, Atif Memon. | 2017 | A35 |
+| A56 |Test patterns for android mobile applications. | Inês Coimbra Morgado, Ana C. R. Paiva. | 2015 | A35 |
+| A57 |AppFlow: using machine learning to synthesize robust, reusable UI tests. | Gang Hu, Linjie Zhu, Junfeng Yang. | 2018 | A35 |
+| A58 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
+| A59 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. | Rodrigo M.L.M. Moreira, Ana C.R. Paiva. | 2014 | A36 |
+| A60 |Multidimensional test coverage analysis: PARADIGM-COV tool. | Ana C. R. Paiva, Liliana Vilela. | 2017 | A36 |
+| A61 |Pattern-Based Usability Testing. | Fernando Dias, Ana C. R. Paiva. | 2017 | A36 |
+| A62 |GUICop: Approach and toolset for specification‐based GUI testing. | Dalal Hammoud  Fadi A. Zaraket  Wes Masri. | 2017 | A36 |
+| A63 |Towards a Test Specification Language for Information Systems:  Focus on Data Entity and State Machine Tests. | Alberto Rodrigues da Silva, Ana C. R. Paiva, and, Valter Emanuel R. da Silva. | 2018 | A38 |
+| A64 |A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva. | 2019 | A38 |
+| A65 |Towards a pattern language for model-based GUI testing. | Rodrigo M. L. M. Moreira, Ana C. R. Paiva. | 2014 | A38 |
+| A66 |Improving Model-Driven Software Testing by using Formal Languages. | I Rosenfeld, C Pons, G Baum. | 2019 | A40 |
+| A67 |A review of domain-specific modelling and software testing. | T Kanstrén. | 2013 | A43 |
+| A68 |Automated test case generation from high-level logic requirements using model transformation techniques. | IOyindamola Olajubu, Suraj Ajit, Mark Johnson, Scott Thomson, Mark Edwards, Scott Turner. | 2017 | A43 |
+| A69 |Towards the Generation of Tests in the Test Description Language from Use Case Map Models. | Patrice Boulet, Daniel Amyot, Bernard Stepien. | 2015 | A46 |
+| A70 |A Domain Specific Test Language for Systems Integration. | Robin Bussenot, Hervé Leblanc, Christian Percebois. | 2016 | A46 |
+| A71 |From use case maps to executable test procedures: a scenario-based approach. |Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche. | 2019 | A46 |
+| A72 |Testing and Gherkin in agile projects. | Magnus Härlin. | 2016 | A15 |
+| A73 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. | Thiago ROCHA SILVA. | 2018 | A26 |
+| A74 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
+| A75 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
+| A76 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
+| A77 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
+| A78 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
