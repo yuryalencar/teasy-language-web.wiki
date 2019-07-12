@@ -20,6 +20,8 @@
 | A46 |The ETSI Test Description Language TDL and its application.| Y | P | Y | P | 3.0 |
 | A47 |Model-Based API Testing of Apache ZooKeeper.| Y | Y | N | P | 2.5 |
 | A48 |Model-Based Testing of Stateful APIs with Modbat.| Y | Y | Y | Y | 4.0 |
+| A49 |Domain-Specific Languages with Scala.| Y | N | Y | N | 2.0 |
+| A50 |An environment for automatic tests generation from use case specifications.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
