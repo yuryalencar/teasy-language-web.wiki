@@ -1,3 +1,5 @@
+### This page contains the studies included by Snowballing.
+--------------------------------------------------------------
 #### Included Articles By Snowballing (Backwards)
 | ID | Title | Authors | Year | Cited By |
 | -- | ----- | ------- | ---- | -------------- |
