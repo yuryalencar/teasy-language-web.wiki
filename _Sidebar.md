@@ -30,6 +30,9 @@ SUMMARY
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/YTL/wiki/Snowballing:-Data-Extraction)
 4. [Language Definition](#TODO-PAGE)
+   - [Configuration File](#TODO-PAGE)
+   - [Declarations File](#TODO-PAGE)
+   - [Flows File](#TODO-PAGE)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
