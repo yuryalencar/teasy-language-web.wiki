@@ -355,6 +355,27 @@
 | Trends in using DSL | Provide a graphical support and focus into coverage. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A49 - Domain-Specific Languages with Scala (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Domain-Specific Languages with Scala. |
+| Authors | Cyrille Artho, Klaus Havelund, Rahul Kumar, Yoriyuki Yamagata. |
+| Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Modbat. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Generates test cases from extended finite-state machines. |
+| Which DSL focus domain? | Not presented. |
+| Technologies and Notations used in DSL development | Modbat has been used to verify a Java model library and a SAT solver. And use Scala |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented, only use a extended finite-state machines. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | A Modbat model contains definitions of transitions: source and target states, and transition actions (code to be executed when a transition is taken). The key Scala features that are used for deeply embedding the DSL are the definition of a  custom operator: = in Transition.scala, together with an implicit conversion of  a string pair "a" -> "b", to a transition (in Model.scala). |
+| Benefits in using DSL | The Benefits presented not is of the DSL. |
+| Drawbacks in using DSL | The Drawbacks presented not is of the DSL. |
+| Trends in using DSL | The Trends presented not is of the DSL. |
+| Others comments about study | This study contains a comparative between develop external and internal DSLs. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
