@@ -1,6 +1,6 @@
 ### This page contains the studies included by Snowballing.
 --------------------------------------------------------------
-#### Included Articles By Snowballing (Backwards)
+#### Included in Backwards
 | ID | Title | Authors | Year | Cited By |
 | -- | ----- | ------- | ---- | -------------- |
 | A32 | Is business domain language support beneficial for creating test case specifications. | Florian Häser, Michael Felderer, Ruth Breu. | 2016 | A01 |
@@ -19,7 +19,9 @@
 | A45 |From DCOM Interfaces to Domain-Specific Modeling Language: A Case Study on the Sequencer. |Tomaž Kos, Tomaž Kosar, Jure Knez, and Marjan Mernik| 2011 | A44 |
 | A46 |The ETSI Test Description Language TDL and its application. |Andreas Ulrich, Sylvia Jell, Anjelika Votintseva, Andres Kull. | 2014 | A22 |
 
-#### Included Articles By Snowballing (Forwards)
+---------------------------------------------
+
+#### Included in Forwards
 | ID | Title | Authors | Year | Referenced By |
 | -- | ----- | ------- | ---- | -------------- |
 | A47 | Model-Based API Testing of Apache ZooKeeper. | Cyrille Artho, Quentin Gros, Guillaume Rousset, Kazuaki Banzai, Lei Ma, Takashi Kitamura, Masami Hagiya, Yoshinori Tanabe, Mitsuharu Yamamoto. | 2017 | A17 |
