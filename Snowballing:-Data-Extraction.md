@@ -411,11 +411,11 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | DSL Name | WebSpec. |
 | Use or propose a DSL? | Use. |
 | DSL Features | Specify the requirements. |
-| Which DSL focus domain? | . |
+| Which DSL focus domain? | Web Applications. |
 | Technologies and Notations used in DSL development | . |
 | DSL type | Graphical. |
 | Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | A WebSpec diagram has two key elements: interactions and navigations. An interaction (the counterpart of a Web page in the requirements stage) represents a point where the user can interact with the application by using its interface objects. Interactions may have widgets such us: labels, list boxes, buttons, radio buttons, checkboxes, and panels.  Labels define the content (information) shown by an interaction. A diagram has a starting interaction which is represented with dashed lines. Some actions (clicking a  button, adding some text in a text field, etc) might activate navigation from one interaction to another. |
 | Benefits in using DSL | . |
 | Drawbacks in using DSL | . |
 | Trends in using DSL | . |
