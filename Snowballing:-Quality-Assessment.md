@@ -26,6 +26,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A48 |Model-Based Testing of Stateful APIs with Modbat.| Y | Y | Y | Y | 4.0 |
 | A49 |Domain-Specific Languages with Scala.| Y | N | Y | N | 2.0 |
 | A50 |An environment for automatic tests generation from use case specifications.| Y | Y | Y | Y | 4.0 |
+| A51 |Capturing and validating personalization requirements in Web applications.| Y | Y | Y | P | 3.5 |
 ---------------------------------------
 
 #### Captions
