@@ -412,15 +412,14 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Use or propose a DSL? | Use. |
 | DSL Features | Specify the requirements. |
 | Which DSL focus domain? | Web Applications. |
-| Technologies and Notations used in DSL development | . |
+| Technologies and Notations used in DSL development | EMF and GMF. |
 | DSL type | Graphical. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
+| Technique/approach/method to ensure coverage of the system with test cases | After a requirement has been specified by means of  WebSpec diagrams, we are able to automatically derive meaningful interaction tests to assess whether the requirement has been successfully implemented. An interaction test opens a Web browser and executes a set of actions in the same way a user would do it.  Interaction tests allow making assertions on HTML elements  based on XPath expressions so we can check the values of  the different widgets. For each diagram, we create a test suite. Each path depicted in the diagram will be translated into a test case that will be named as the complete path’s trail. A test case will follow the actions specified in the path, and assertions will be generated from the invariants of every interaction. The actions specified on navigations will be translated into sentences in the test, for example typing text into a text field or clicking buttons. Reaching an interaction will require that we check its invariant (if any), by generating assertions on the test. As different interactions may alter the variables bound to an invariant, it may be necessary to repeat the updated assertions after navigating to the same interaction more than once. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | A WebSpec diagram has two key elements: interactions and navigations. An interaction (the counterpart of a Web page in the requirements stage) represents a point where the user can interact with the application by using its interface objects. Interactions may have widgets such us: labels, list boxes, buttons, radio buttons, checkboxes, and panels.  Labels define the content (information) shown by an interaction. A diagram has a starting interaction which is represented with dashed lines. Some actions (clicking a  button, adding some text in a text field, etc) might activate navigation from one interaction to another. |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Benefits in using DSL | Specify web application and generate test scripts in Selenium WebDriver. |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | Deal with the evolution of model. |
 | Others comments about study | . |
----------------------------------------------
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
