@@ -431,15 +431,15 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this article. |
 | DSL Name | TestMind - DSL. |
 | Use or propose a DSL? | Propose. |
-| DSL Features | Collaborative test by Fitnesse and TestMind generate test script can be then saved as Fitnesse test pages, test specification. |
-| Which DSL focus domain? | . |
+| DSL Features | Collaborative test by Fitnesse and TestMind generate test script can be then saved as Fitnesse test pages, test specification, screenshots. |
+| Which DSL focus domain? | Web-based applications. |
 | Technologies and Notations used in DSL development | This data not is presented, only TestMind are a Freemind for test plugin. |
 | DSL type | Graphical. |
 | Technique/approach/method to ensure coverage of the system with test cases | UAT Scripts. These scripts are the executable artifacts generated from UATCases. Each UATScript exercises a UATCase using different input data sets to check out the behaviour of the application in different scenarios. For each set of input data, the customer might have a different expectation (e.g., “if I introduce 16/02/02, the application should pass”, “if I introduce, 16/42/42, the application should throw an error”). The customer manually defines this expectation based on application screenshots that are taken during the test execution (ExpectationShots). Once checked, ExpectationStatements can be created in order to point out whether the test passed (i.e., the application worked as desired) or failed (i.e., the application did not behave as expected). |
 | System Under Testing (SUT) data are represented in the models and how they are represented | UAT Cases: Test cases are defined as “sets of test inputs, execution conditions, and expected results” [41].  In our approach, test cases represent a sequence of steps denoted as “UATActions”, i.e. commands that mimic user interaction with the web interface (e.g. click, data input). To ease customer understanding, UATActions are  grouped into the Page where these actions happen. As for the expected results, they are defined as test oracles,  that is, methods for checking whether the WAUT has behaved correctly on a particular execution [42]. In scripting languages, these oracles are realized as assertions, i.e. checking actions to be performed in order to validate the  UAT case result (e.g. check the content of an element,  check that a specific page is loaded). Traditionally, assertions are boolean expressions set by developers at a specific  point in a program which will be true unless there is a bug. |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Benefits in using DSL | Final user involvement with test development. |
+| Drawbacks in using DSL | No presents. |
+| Trends in using DSL | Use of the mind maps into Regression test. |
 | Others comments about study | "In acceptance testing, Cucumber is a  popular tool [12]. As another example, Selenium provides  a different notation (called Selenese) that permits to define test cases in terms of a sequence of user interactions  with the application UI [36]. No matter the notation used,  an important requirement is for the test cases to be executable since users other than the author might need to run the test". Contains because a stakeholders not are involvement. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
