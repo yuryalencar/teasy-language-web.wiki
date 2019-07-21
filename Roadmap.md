@@ -1,3 +1,5 @@
+#### This page presents the roadmap to the definition, implementation and, Validation of the Teasy language. 
+
 |  Activity  | Period | Status|
 |------------|--------|-------|
 |SMS Planning| 01/08/2018 - 01/09/2019 | Finalized |
