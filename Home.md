@@ -1,6 +1,6 @@
 # Teasy Language - When and Why use
 
-#### The Teasy language is a Domain-Specific Language for functional tests into web applications. This name is of the "Too Easy" abbreviation. Teasy is a textual language implemented using the Meta Programming System (MPS).
+#### The Teasy language is a Domain-Specific Language for functional tests into web applications. This name is of the "Too Easy" abbreviation. Teasy is a textual language implemented using the [Meta Programming System (MPS)](https://www.jetbrains.com/mps/).
 
 ## Why use
 
