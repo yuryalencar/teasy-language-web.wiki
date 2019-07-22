@@ -442,6 +442,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Use of the mind maps into Regression test. |
 | Others comments about study | "In acceptance testing, Cucumber is a  popular tool [12]. As another example, Selenium provides  a different notation (called Selenese) that permits to define test cases in terms of a sequence of user interactions  with the application UI [36]. No matter the notation used,  an important requirement is for the test cases to be executable since users other than the author might need to run the test". Contains because a stakeholders not are involvement. |
 ---------------------------------------------
+#### A53 - Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering. |
+| Authors | Florian Häser, Michael Felderer, Ruth Breu. |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | Not present (Sample-DSL). |
+| Use or propose a DSL? | Use. |
+| DSL Features | Specify test scenarios. |
+| Which DSL focus domain? | Web applications. |
+| Technologies and Notations used in DSL development | MPS. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | This study not presents this data. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In script test using keywords with click, type and more. |
+| Benefits in using DSL | No contains. |
+| Drawbacks in using DSL | No contains. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
