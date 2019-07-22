@@ -463,6 +463,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | This data not is presented. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A54 - Towards Flexible and Automated Testing in Production Systems Engineering Projects (2018)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Towards Flexible and Automated Testing in Production Systems Engineering Projects. |
+| Authors | Dietmar Winkler, Kristof Meixner, Stefan Biffl.  |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Gherkin. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Define test cases by system behaviour. |
+| Which DSL focus domain? | This data not is presented. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Standardized input sequence [12], i.e.,  GIVEN (x), WHEN (y), THEN (z).  While <GIVEN> describes pre-conditions and the test  environment, <WHEN> focuses on the action under test, and  <THEN> describes the expected outcomes of the test. |
+| Benefits in using DSL | Define the test cases without knowing details on the implemented test cases. |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | this data not is presented. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
