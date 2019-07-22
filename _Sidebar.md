@@ -33,6 +33,7 @@ SUMMARY
    - [Configuration File](https://github.com/yuryalencar/Teasy/wiki/Configuration-File)
    - [Declarations File](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
    - [Flows File](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
+   - [Examples of the Use](https://github.com/yuryalencar/Teasy/wiki/Examples-Of-The-Use)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
