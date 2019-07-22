@@ -28,6 +28,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A50 |An environment for automatic tests generation from use case specifications.| Y | Y | Y | Y | 4.0 |
 | A51 |Capturing and validating personalization requirements in Web applications.| Y | Y | Y | P | 3.5 |
 | A52 |User acceptance testing for Agile-developed web-based applications: Empowering customers through wikis and mind maps.| Y | Y | Y | P | 3.5 |
+| A53 |Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering.| P | Y | P | N | 2.0 |
 ---------------------------------------
 
 #### Captions
