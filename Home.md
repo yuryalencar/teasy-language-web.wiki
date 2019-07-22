@@ -22,10 +22,12 @@ Declaration File: This file is Required, and contains the declaration of the sys
 
 Configuration File: This file is Required, and contains the configuration of how the declarations files will be manipulated. Like: Amount of the test cases are generated, whether scripts or test sequences are created, what page the tests should start on, and whether to read the flow files. For more details go to: [[Configuration File]](https://github.com/yuryalencar/Teasy/wiki/Configuration-File)
 
-Flows File: This file is optional, and contains the main system flows, in which the test analyst wants to ensure coverage. This file is important because if it has some critical flow the generation and coverage can be hampered by the number of test cases to be generated, but this data is informed by the test analyst. For more details go to: [[Flows File]](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
+Flows File: This file is optional and contains the main system flows, in which the test analyst wants to ensure coverage. This file is important because if it has some critical flow the generation and coverage can be hampered by the number of test cases to be generated, but this data is informed by the test analyst. For more details go to: [[Flows File]](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
 
 ## When to use
 
 The Teasy language is recommended for web applications due to the generation of test scripts. But it can also be used for the generation of test sequences, which can help in the implementation and assurance of coverage in other types of systems.
 
 Currently, Teasy does not have an HTML-based reverse engineering parser, so joint development specification is recommended. The specification, after development, can take time, however, is compensated by the guarantee of the coverage.
+
+For more details go to: [[Examples of the Use]](https://github.com/yuryalencar/Teasy/wiki/Examples-Of-The-Use)
