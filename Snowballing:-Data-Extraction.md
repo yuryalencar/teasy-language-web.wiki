@@ -493,14 +493,14 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this Study. |
 | DSL Name | Paradigm-DSL. |
-| Use or propose a DSL? | . |
-| DSL Features | . |
+| Use or propose a DSL? | Use. |
+| DSL Features | Building GUI test models based on UI Test  Patterns, generate test cases from PARADIGM models, and has a execution tool for run test cases and analyze coverage, and generate reports. |
 | Which DSL focus domain? | Web Applications. |
 | Technologies and Notations used in DSL development | Eclipse Modeling Framework . |
 | DSL type | Graphical. |
 | Technique/approach/method to ensure coverage of the system with test cases | . |
 | System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
+| Benefits in using DSL | Higher level of abstraction requiring less modeling effort. |
 | Drawbacks in using DSL | . |
 | Trends in using DSL | . |
 | Others comments about study | . |
