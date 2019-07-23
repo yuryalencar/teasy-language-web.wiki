@@ -494,16 +494,16 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this Study. |
 | DSL Name | Paradigm-DSL. |
 | Use or propose a DSL? | Use. |
-| DSL Features | Building GUI test models based on UI Test  Patterns, generate test cases from PARADIGM models, and has a execution tool for run test cases and analyze coverage, and generate reports. |
+| DSL Features | Building GUI test models based on UI Test  Patterns, generate test cases from PARADIGM models, generate PARADIGM models from Web pages without requiring access to the source code, and has a execution tool for run test cases and analyze coverage, generate reports. |
 | Which DSL focus domain? | Web Applications. |
-| Technologies and Notations used in DSL development | Eclipse Modeling Framework . |
-| DSL type | Graphical. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | Higher level of abstraction requiring less modeling effort. |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Technologies and Notations used in DSL development | Eclipse Modeling Framework. |
+| DSL type | Graphical (Similar with Activity Diagram). |
+| Technique/approach/method to ensure coverage of the system with test cases | Generically, the first step is to flatten the model into 1 level by recursively expanding all structural (Forms and Groups) elements. After this process, the model does not have Forms nor Groups, so every node is a  UI Test Pattern. Then, the tool generates (whenever possible) all possible paths that traverse the model from Init to End. In short, a test path is a sequence of UI Test Patterns. For instance, for the model in Figure 14,  the test paths are [1,2] and [3], where 1, 2, and 3 are the IDs of the UI  Test Patterns within the model in Figure 14. And contains random, default and invalids strategy for generate TC. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Provide a generic test strategy for GUIs that feature input fields or  drop-down menus, across their different implementations. The test  strategy consists in the following:  1. Test Goals: “Valid data” (INP_VD) and “Invalid data” (INP_ID);  2. Set of variables V: {input};  3. Sequence of actions A: [provide input].  4. Set of checksC: {“message box X”, “label Y”, “error provider Z”} where  X, Y, and Z correspond to the text to be displayed;  During configuration, the user has to provide valid input data for  INP_VD (and invalid input data for INP_ID), select the checks to perform, and define the precondition. |
+| Benefits in using DSL | Higher level of abstraction requiring less modeling effort, the PBGT approach can also be useful during development of Web applications starting the construction of the PARADIGM models when eliciting requirements, Along with the development, the PARADIGM models can be updated (if needed) and configured.  |
+| Drawbacks in using DSL | Too much effort to create the models, usability issues in reporting.. |
+| Trends in using DSL | Reverse engineering approached to extract automatically UI Test Patterns (and possible some configurations of those patterns and mapping) from  Web applications to diminish further the modeling effort. |
+| Others comments about study | "Finally, we intend to promote the PBGT approach in the testing community and direct the approach towards industry adoption. The idea is  to promote sessions at software companies, so test teams could see the  value of PBGT, its benefits and adopt it". |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
