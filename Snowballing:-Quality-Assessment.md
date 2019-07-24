@@ -31,6 +31,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A53 |Evaluation of an Integrated Tool Environment for Experimentation in DSL Engineering.| P | Y | P | N | 2.0 |
 | A54 |Towards Flexible and Automated Testing in Production Systems Engineering Projects.| Y | N | Y | P | 2.5 |
 | A55 |Pattern‐based GUI testing: Bridging the gap between design and quality assurance.| Y | Y | Y | Y | 4.0 |
+| A56 |Test patterns for android mobile applications.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
