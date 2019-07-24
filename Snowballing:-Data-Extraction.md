@@ -505,6 +505,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Reverse engineering approached to extract automatically UI Test Patterns (and possible some configurations of those patterns and mapping) from  Web applications to diminish further the modeling effort. |
 | Others comments about study | "Finally, we intend to promote the PBGT approach in the testing community and direct the approach towards industry adoption. The idea is  to promote sessions at software companies, so test teams could see the  value of PBGT, its benefits and adopt it". |
 ---------------------------------------------
+#### A56 - Test patterns for android mobile applications (2015)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Test patterns for android mobile applications. |
+| Authors | Inês Coimbra Morgado, Ana C. R. Paiva. |
+| Year of publication | 2015. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Build test models based on UITPs, Modelling environment to build and configure GUI models, Reverse engineering process to automatically extract and generate the model of a web application, test case generator based on PARADIGM models. |
+| Which DSL focus domain? | Web and Mobile Applications. |
+| Technologies and Notations used in DSL development | Eclipse Modelling Framework. |
+| DSL type | This data not is presented in this study. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented in this study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Um Padrão de Teste de UI é o conjunto das estratégias de teste associadas e consiste em: <Objetivo, V, A, C, P>, conforme definido em [Moreira et al. 2013] em que: Meta. o ID do teste; V. um conjunto de pares variável, valor que relaciona dados de entrada de teste com as variáveis envolvidas no teste; A. a seqüência de ações a serem executadas durante a execução do caso de teste; C. o conjunto de verificações a executar durante a execução do caso de teste, isto é, a indicação de se o padrão está corretamente implementado ou não; P. a pré-condição (expressão booleana) definindo as condições nas quais é possível executar o teste. |
+| Benefits in using DSL | The PBGT project has proven the usefulness of defining test strategies (UI Test Patterns) for testing recurring behaviour (UI Patterns) on web applications, and contains three UI Test Patterns to test mobile applications.  |
+| Drawbacks in using DSL | Moreover, the experiment conducted on Android has proven that even though the same approach can be applied to mobile applications, it is necessary to specify UI Test Patterns that are mobile-specific. This happens because mobile applications have additional behaviour that is not present in web applications, such as changing the orientation of the screen. |
+| Trends in using DSL | Develop more UI Test Patterns specific to the mobile world, integrate these three  UITPs within the PARADIGM language (the DSL used in the context of the PBGT project) in order to enable the  modelling of additional test goals specific for the mobile world and implement the test strategies for these UITPs in  order to allow its automatic execution. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
