@@ -526,6 +526,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Develop more UI Test Patterns specific to the mobile world, integrate these three  UITPs within the PARADIGM language (the DSL used in the context of the PBGT project) in order to enable the  modelling of additional test goals specific for the mobile world and implement the test strategies for these UITPs in  order to allow its automatic execution. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A57 - AppFlow: using machine learning to synthesize robust, reusable UI tests (2018)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | AppFlow: Using Machine Learning to Synthesize Robust, Reusable UI Tests. |
+| Authors | Gang Hu, Linjie Zhu and, Junfeng Yang.  |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Gherkin. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Describe Flows in application, . |
+| Which DSL focus domain? | Mobile and Web Applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented in this study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The actions in a flow are specified using a verb followed by its arguments. The verbs are common operations and checks, such as  “see”, “click”, and “text”. The arguments can be widgets or values.  For widgets, either canonical ones or real ones can be used. Canonical ones are referenced with @<canonical widget name>. Simple methods such as “id(arg)”, “text(arg)” and “desc(arg)”  find widgets by comparing their corresponding attributes with the argument “arg,” while method “marked(arg)” matches any of those attributes. Here “arg” may be a constant or a configuration variable indicated using @<variable name>. This study extend the Gherkin language additioning visible and abstract properties and use machine learning. |
+| Benefits in using DSL | This machine learning approach enables the AppFlow tests to refer to canonical screens and widgets instead of app-specific ones, enjoying a variety of benefits. First, apps’ UI can now evolve without breaking tests as long as the new designs can be recognized by  AppFlow. Second, app UI can now respond to device factors such as screen size without breaking tests. Third, canonical screens and widgets abstract app-specific variations, making it easy to share tests across apps. Fourth, AppFlow’s ability to recognize screens enables developers to focus on testing the specific flows of a screen without writing much boilerplate code to first bring the app to the screen or later restore the app to a previous state. . |
+| Drawbacks in using DSL | AppFlow aims at greatly reducing manual effort in implementing automated UI testing.  We did not design AppFlow to replace manual testing completely:  it is well known that as of now automated UI testing cannot replace manual UI testing completely because the user experience is highly subjective. Support only Android Plataform |
+| Trends in using DSL | Support all plataforms. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
