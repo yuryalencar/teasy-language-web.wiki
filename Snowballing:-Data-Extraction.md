@@ -547,6 +547,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Support all plataforms. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A58 - Model refactoring within a Sequencer (2012)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Model refactoring within a Sequencer. |
+| Authors | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK.  |
+| Year of publication | 2012. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Sequencer. |
+| Use or propose a DSL? | . |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | . |
+| DSL type | . |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | This DSL not only for functional tests. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
