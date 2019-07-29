@@ -556,16 +556,16 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | Sequencer. |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Use or propose a DSL? | Use. |
+| DSL Features | Used for developing and verification measurement procedures. |
+| Which DSL focus domain? | Measurement procedures. |
+| Technologies and Notations used in DSL development | This data not presented in this study. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | No contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Use of Assert block in Sequencer Script. |
+| Benefits in using DSL | This data not is presented, because this study focus is model refactoring. |
+| Drawbacks in using DSL | This data not is presented, because this study focus is model refactoring. |
+| Trends in using DSL | This data not is presented, because this study focus is model refactoring. |
 | Others comments about study | This DSL not only for functional tests. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
