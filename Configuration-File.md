@@ -3,10 +3,22 @@
 #### Based on:@TODO
 
 --------------------------------------
-## Definition
-@TODO
-@TODO
+## Definition - SAMPLE YET !
+```
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
 
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
 --------------------------------------
 ## Example of use
 @TODO
