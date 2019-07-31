@@ -589,6 +589,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Promote the tool, and offer support for desktop and iOS applications. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A60 - Multidimensional test coverage analysis: PARADIGM-COV tool (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Multidimensional test coverage analysis: PARADIGM-COV tool. |
+| Authors | Ana C. R. Paiva, Liliana Vilela. |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | This data not is presented, but samples in study this DSL is the Eclipse Plugin. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
