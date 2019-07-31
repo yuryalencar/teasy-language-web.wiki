@@ -610,6 +610,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Implement this analysis for more languages. |
 | Others comments about study | This study presents PARADIGM-COV, this is a tool for analysis coverage test. "This  approach relies on the fact that most GUIs end up having  similar elements and behavior (the so-called User Interface  Patterns), which can be reused across several applications." |
 ---------------------------------------------
+#### A61 - Pattern-Based Usability Testing (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Pattern-Based Usability Testing. |
+| Authors | Fernando Dias, Ana C. R. Paiva..  |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | PARADIGM, which allows building models describing testing goals. The test cases generated from these models are then executed on a graphical user interface to find failures. |
+| Which DSL focus domain? | Web Plataforms. |
+| Technologies and Notations used in DSL development | This data not is presented in this study. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | The test pattern is executed by exploring the website under analysis and by building a  tree where each vertex corresponds to a link  (or URL) in the website and each edge corresponds to a possible transition between two links. Thus, based on the depth n, indicated by the user, which corresponds to the maximum number of clicks to reach the destination URL,  a tree is constructed resulting from the exploration. Whenever a new URL is reached, it is checked whether it is the destination sought.  In constructing the tree we do not consider return transitions and each node is only inserted if it is not already present in the tree.  If the desired URL can be reached in n steps,  the test passes. If the tree is fully scanned to the indicated depth and the destination is not found, the test fails.  The tree is built using the Breadth-first search algorithm, where all the children of a  node are explored before moving to the node below. Each node has an associated URL achievable through the website exploration, and the children of the current node  368 and their children are always collected until the depth n is reached. The depth corresponds  to the maximum number of clicks, n, to reach  the destination. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | A Test Pattern is the set of associated test  strategies that may be defined as [2]:  <Goal; V; A; C; P>  • Goal is the ID of the test  • V is a set of pairs variable, value relating  test input data with the variables involved  in the test  • A is the sequence of actions to perform  during test case execution  • C is the set of checks to perform during  the test case execution  • P is the precondition (Boolean expression)  defining the conditions in which it is possible to run the test. In addition this data are represented in System Graph. |
+| Benefits in using DSL | Different levels of abstraction. |
+| Drawbacks in using DSL | Not support dynamic behavior of web applications. |
+| Trends in using DSL | Insert new usability patterns and support to dynamic behavior. |
+| Others comments about study | "Goal: "Is it possible to achieve a feature in  n steps?"  • V is the set of input variables and their values, the target URL and the maximum number of steps (n) to perform in order to reach the target URL;  • A is empty. The actions performed aim to explore the GUI under test, are automatic and do not need additional inputs  • C will check if the target URL is achieved in n steps  • P is true. It will always be possible to  execute this test strategy". |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
