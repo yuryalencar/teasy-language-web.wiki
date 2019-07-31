@@ -41,7 +41,7 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A58 |Model refactoring within a Sequencer. | TOMAŽ KOS, TOMAŽ KOSAR, JURE KNEZ, MARJAN MERNIK. | 2012 | A44 |
 | A59 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. | Rodrigo M.L.M. Moreira, Ana C.R. Paiva. | 2014 | A36 |
 | A60 |Multidimensional test coverage analysis: PARADIGM-COV tool. | Ana C. R. Paiva, Liliana Vilela. | 2017 | A36 |
-| A61 |Pattern-Based Usability Testing. | Fernando Dias, Ana C. R. Paiva. | 2017 | A36 |
+| A61 |[Pattern-Based Usability Testing.](https://ieeexplore.ieee.org/abstract/document/7899082) | Fernando Dias, Ana C. R. Paiva. | 2017 | A36 |
 | A62 |GUICop: Approach and toolset for specification‐based GUI testing. | Dalal Hammoud  Fadi A. Zaraket  Wes Masri. | 2017 | A36 |
 | A63 |Towards a Test Specification Language for Information Systems:  Focus on Data Entity and State Machine Tests. | Alberto Rodrigues da Silva, Ana C. R. Paiva, and, Valter Emanuel R. da Silva. | 2018 | A38 |
 | A64 |A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva. | 2019 | A38 |
@@ -57,7 +57,7 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A74 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
 | A75 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
 | A76 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
-| A77 |Pattern Based Usability Testing. | Francisco Carvalho Rodrigues. | 2018 | A36 |
+| A77 |[Pattern Based Usability Testing.](https://repositorio-aberto.up.pt/bitstream/10216/114092/2/277638.pdf) | Francisco Carvalho Rodrigues. | 2018 | A36 |
 | A78 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
 | A79 |[Model-Based Testing: From Requirements to Tests.](https://repositorio-aberto.up.pt/handle/10216/106157)| Valter Emanuel Ribeiro da Silva. |2017| A55 |
 | A80 |[Model-based testing: From requirements to tests.](https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf) | Daniel Ademar Magalhães Maciel.| 2019| A55 |
