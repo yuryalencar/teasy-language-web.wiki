@@ -568,6 +568,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | This data not is presented, because this study focus is model refactoring. |
 | Others comments about study | This DSL not only for functional tests. |
 ---------------------------------------------
+#### A59 - PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing. |
+| Authors | Rodrigo M.L.M. Moreira, Ana C.R. Paiva.  |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Using this DSL you can: Reverse engineering, building GUI test models based on UI Test Patterns, generate and execute test cases. |
+| Which DSL focus domain? | Web and Mobile Applications. |
+| Technologies and Notations used in DSL development | Eclipse Modeling Framework (EMF). |
+| DSL type | this data not is presented in this study (Graphical). |
+| Technique/approach/method to ensure coverage of the system with test cases | This generate is graph-based, using the init and end elements. In addition use the configuration previously by Tester. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The PARADIGM language has seven Base UI Test Patterns:  • Input – this pattern should be used to test the behavior of input fields for valid and invalid input data;  • Login – this pattern should be used to verify user  authentication. The goal is to check if it is possible  to authenticate with a valid username/password and  check if it is not possible to authenticate otherwise;  • Master/Detail – this pattern should be used to test  two related objects (master and detail) in order to verify if changing the master’s value, correctly updates the  contents of the detail;  • Find – the purpose of this pattern is to check if the  result of a search is the correct set of values;  • Sort – this pattern is used to check if the result of a  sort action is ordered accordingly to the chosen sort  criteria;  • Call – this pattern should be used to check the behavior of the corresponding call, for instance, check if a  link opens a new page;  • Option Set – this pattern should be used to check  the expected behavior for multiple selections. |
+| Benefits in using DSL | Reusability concerns, Reduced efforts, Goal focus, Platform independent, No source code is required, Low maintenance and evolutionary and Simple to use. |
+| Drawbacks in using DSL | No test desktop and iOS applications. |
+| Trends in using DSL | Promote the tool, and offer support for desktop and iOS applications. |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
