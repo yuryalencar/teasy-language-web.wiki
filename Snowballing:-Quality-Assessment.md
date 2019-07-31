@@ -35,6 +35,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A57 |AppFlow: Using Machine Learning to Synthesize Robust, Reusable UI Tests.| Y | Y | Y | Y | 4.0 |
 | A58 |Model refactoring within a Sequencer.| Y | Y | Y | N | 3.0 |
 | A59 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing.| Y | Y | Y | Y | 4.0 |
+| A60 |Multidimensional test coverage analysis: PARADIGM-COV tool.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
