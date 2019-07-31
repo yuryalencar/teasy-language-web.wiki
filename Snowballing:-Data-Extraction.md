@@ -599,12 +599,12 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
 | DSL Name | PARADIGM-DSL. |
 | Use or propose a DSL? | Use. |
-| DSL Features | . |
+| DSL Features | Build part of the model by a reverse engineering process  and complete it manually afterwards, the configuration phase where the tester selects the testing  goals (TGs) and provides test input data,  establishing the mapping between model elements and  GUI controls to identify the controls in which to act during  test case execution,  generating test cases from PARADIGM models, execution of the test cases over the application under test  (AUT),  build reports with the test cases execution results. |
 | Which DSL focus domain? | This sample is using a Web Applications. |
 | Technologies and Notations used in DSL development | This data not is presented, but samples in study this DSL is the Eclipse Plugin. |
 | DSL type | Graphical. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Technique/approach/method to ensure coverage of the system with test cases | In order to generate test  cases from a PARADIGM model, the tester must go through  a configuration step in which he selects the TGs for each UI  Test Pattern within the model and provides test configuration  data (TGConf): 1. the test input data,  2. the checks to perform, and  3. the preconditions defining the states in which a TGConf  may be executed. A PARADIGM model can be structured into different levels of abstraction, thus, to generate test cases, the algorithm starts by (1) flattening the model. It does this by replacing recursively all structural elements (Forms and Groups) within  a hierarchical level of a model by their internal elements,  present at the next level, until all Forms and Groups are discarded. After this flattening process, (2) it calculates the set of paths (SPaths) that go from the Init to the End elements within the model and guarantees full connector coverage.  Considering that some UITPs can be optional (as is the case of ID[2][True] inside Fig. 2), some additional paths may be created ignoring such optional UITPs. Then, (3) it expands every path within SPaths into test cases according to the  TGConf defined for the UITP within each path. At the end,  the algorithm (4) discards all the configurations that cannot be executed because their precondition can never be True.  More details about this generation process can be found in. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Using UITP (User Interface Test Patterns) in System graph. |
 | Benefits in using DSL | . |
 | Drawbacks in using DSL | . |
 | Trends in using DSL | . |
