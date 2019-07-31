@@ -600,7 +600,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | DSL Name | PARADIGM-DSL. |
 | Use or propose a DSL? | Use. |
 | DSL Features | . |
-| Which DSL focus domain? | . |
+| Which DSL focus domain? | This sample is using a Web Applications. |
 | Technologies and Notations used in DSL development | This data not is presented, but samples in study this DSL is the Eclipse Plugin. |
 | DSL type | Graphical. |
 | Technique/approach/method to ensure coverage of the system with test cases | . |
@@ -608,7 +608,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Benefits in using DSL | . |
 | Drawbacks in using DSL | . |
 | Trends in using DSL | . |
-| Others comments about study | . |
+| Others comments about study | This study presents PARADIGM-COV, this is a tool for analysis coverage test. "This  approach relies on the fact that most GUIs end up having  similar elements and behavior (the so-called User Interface  Patterns), which can be reused across several applications." |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
