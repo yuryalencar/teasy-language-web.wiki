@@ -631,6 +631,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Insert new usability patterns and support to dynamic behavior. |
 | Others comments about study | "Goal: "Is it possible to achieve a feature in  n steps?"  • V is the set of input variables and their values, the target URL and the maximum number of steps (n) to perform in order to reach the target URL;  • A is empty. The actions performed aim to explore the GUI under test, are automatic and do not need additional inputs  • C will check if the target URL is achieved in n steps  • P is true. It will always be possible to  execute this test strategy". |
 ---------------------------------------------
+#### A62 - GUICop: Approach and toolset for specification‐based GUI testing (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | GUICop: Approach and toolset for specification‐based GUI testing. |
+| Authors | Dalal Hammoud Fadi A. Zaraket Wes Masri.  |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | GUI specification language. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | ANTLR for create abstract syntax tree. |
+| DSL type | . |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
