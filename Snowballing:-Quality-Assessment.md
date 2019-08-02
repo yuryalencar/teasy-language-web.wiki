@@ -37,6 +37,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A59 |PBGT tool: an integrated modeling and testing environment for pattern-based GUI testing.| Y | Y | Y | Y | 4.0 |
 | A60 |Multidimensional test coverage analysis: PARADIGM-COV tool.| Y | Y | Y | Y | 4.0 |
 | A61 |Pattern-Based Usability Testing.| Y | Y | Y | Y | 4.0 |
+| A62 |GUICop: Approach and toolset for specification‐based GUI testing.| Y | Y | Y | P | 3.5 |
 ---------------------------------------
 
 #### Captions
