@@ -30,4 +30,11 @@ The Teasy language is recommended for web applications due to the generation of 
 
 Currently, Teasy does not have an HTML-based reverse engineering parser, so joint development specification is recommended. The specification, after development, can take time, however, is compensated by the guarantee of the coverage.
 
+
+### In the new Project
+@TODO
+
+### In the older Project
+@TODO
+
 For more details go to: [[Examples of the Use]](https://github.com/yuryalencar/Teasy/wiki/Examples-Of-The-Use)
