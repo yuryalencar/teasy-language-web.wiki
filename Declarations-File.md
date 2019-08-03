@@ -7,6 +7,8 @@
 ```
                                 DECLARATION FILE
 
+VIEW: <Insert Page Name, is Unique Name>
+
 How is root Page in System: <Choose Page Name Defined>
 
 The generation use Specified Flows: <Yes or No> 
