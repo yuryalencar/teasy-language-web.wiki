@@ -5,7 +5,7 @@
 --------------------------------------
 ## Definition
 ```
-                                               CONFIGURATION FILE
+                                CONFIGURATION FILE
 
 How is root Page in System: <Choose Page Name Defined>
 
