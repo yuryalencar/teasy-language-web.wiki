@@ -5,7 +5,7 @@
 --------------------------------------
 ## Definition
 ```
-                                                  CONFIGURATION FILE
+                                               CONFIGURATION FILE
 
 How is root Page in System: <Choose Page Name Defined>
 
@@ -13,11 +13,11 @@ The generation use Specified Flows: <Yes or No>
 The generation use Generated Flows: <Yes or No> 
 
 Generate Test Scripts: <Yes or No>
-        Maximum of the Test Scripts to Generate: <Insert the value, default is all sequences>
-        How Language: <Choose a Language to create the Test Scripts>
+     Maximum of the Test Scripts to Generate: <Insert the value, default is all sequences>
+     How Language: <Choose a Language to create the Test Scripts>
 
 Generate Test Sequences: <Yes or No>
-        Maximum of the Test Sequences to Generate: <Insert the value, default is all sequences>
+     Maximum of the Test Sequences to Generate: <Insert the value, default is all sequences>
 
 ```
 --------------------------------------
