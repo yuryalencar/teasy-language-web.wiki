@@ -1,23 +1,24 @@
 #### What is it for: @TODO
-#### Motivation of Creation:@TODO
-#### Based on:@TODO
-
+#### When to create: @TODO
+#### Motivation of Creation: @TODO
+#### Based on: @TODO
 --------------------------------------
-## Definition - SAMPLE YET !
+## Definition
 ```
-function fancyAlert(arg) {
-  if(arg) {
-    $.facebox({div:'#foo'})
-  }
-}
-```
+                                                  CONFIGURATION FILE
 
-```javascript
-function fancyAlert(arg) {
-  if(arg) {
-    $.facebox({div:'#foo'})
-  }
-}
+How is root Page in System: <Choose Page Name Defined>
+
+The generation use Specified Flows: <Yes or No> 
+The generation use Generated Flows: <Yes or No> 
+
+Generate Test Scripts: <Yes or No>
+        Maximum of the Test Scripts to Generate: <Insert the value, default is all sequences>
+        How Language: <Choose a Language to create the Test Scripts>
+
+Generate Test Sequences: <Yes or No>
+        Maximum of the Test Sequences to Generate: <Insert the value, default is all sequences>
+
 ```
 --------------------------------------
 ## Example of use
