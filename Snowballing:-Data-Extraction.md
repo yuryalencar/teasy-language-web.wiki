@@ -652,6 +652,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | 1. Explore the possibility of integrating GUICop within the GUITAR framework [38].  2. Extend the GUICop specifications to support the following: (1) temporal operators to check event timings; (2) more string operators; (3) regular  expression matching; (4) operators such as intersects and occludes; and (5) properties such as font, style, line thickness, line type, and colour.  3. Extend and simplify the GUICop Specification Language and provide a GUI tool that would facilitate writing GUICop specifications.  4. Allow for better reuse of existing specifications by extending the GUICop Library to include most widely used GUI components.  5. Allow for generic specifications to be checked in a global manner. For example, instead of requiring the user to configure the Code Weaver to  inject MainMenuLabel checks at specific locations, checks would be performed every time a menu label is displayed. |
 | Others comments about study | "PushedRadiobutton = {  variables {  Ellipse e1, e2;  }  properties {  X = e1.x;  Y = e1.y;  WIDTH = e1.width;  HEIGHT = e1.height;  }  constraints {  (e1 contains e2);  }  } ". Example of push radio button specification |
 ---------------------------------------------
+#### A63 - Towards a Test Specification Language for Information Systems: Focus on Data Entity and State Machine Tests (2018)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Towards a Test Specification Language for Information Systems: Focus on Data Entity and State Machine Tests. |
+| Authors | Alberto Rodrigues da Silva, Ana C. R. Paiva, and, Valter Emanuel R. da Silva. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | TSL (Test Specification Language). |
+| Use or propose a DSL? | Propose. |
+| DSL Features |  TSL support human-readable executable specifications closer to natural language than models usually used in model-based testing approaches. TSL  includes several constructs logically arranged into views according to multiple testing engineering strategies,  commonly found in the information systems domain, such as: data entity tests and state machine tests, all of them produced from equivalent requirement specification in RSL. In addition is Gherkin-Based |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | . |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
