@@ -34,7 +34,8 @@ ACTION: <Insert Action Name>
 BLOCK ACTION: <Insert Block Action Name>
    ACTION: <Insert Action Name>
       OBJECTIVE: <Insert Action Objective>
-      NEXT VIEW AFTER ACTION: <Choose of the next View>
+      NEXT VIEW AFTER ACTION IN VALID FLOW: <Choose of the next View>
+      NEXT VIEW AFTER ACTION IN INVALID FLOW: <Choose of the next View>
       VIEW ELEMENT TO VERIFY IN VALID FLOW: <Choose of the specific Element to verify / OPTIONAL>
       VIEW ELEMENT TO VERIFY IN INVALID FLOW: <Choose of the specific Element to verify / OPTIONAL>
       ELEMENT TO ACTIVE ACTION:
