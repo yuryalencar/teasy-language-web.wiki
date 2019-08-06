@@ -31,7 +31,6 @@ ACTION: <Insert Action Name>
          WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Choose Buttons>
 <<...>>
 
-
 BLOCK ACTION: <Insert Block Action Name>
    ACTION: <Insert Action Name>
       OBJECTIVE: <Insert Action Objective>
