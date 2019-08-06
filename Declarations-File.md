@@ -28,7 +28,7 @@ ACTION: <Insert Action Name>
       CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       IS CLICKABLE: <Yes or No>
       CONTAINS SHORTCUTS: <Yes or No>
-         WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Choose Buttons>
+         WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Choose Buttons> // CASE YES
 <<...>>
 
 BLOCK ACTION: <Insert Block Action Name>
