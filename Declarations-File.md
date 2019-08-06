@@ -36,11 +36,11 @@ DATA FOR ACTION: <Choose Action Declared>
       XPATH: <Insert Element XPATH / OPTIONAL>
       CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       INSERT EQUIVALENCE PARTITION: <Yes or No>
-         VALID DATA: <Insert Equivalence Partitioning>   // CASE NO
-         INVALID DATA: <Insert Equivalence Partitioning> // CASE NO
+         VALID DATA: <Insert Equivalence Partitioning>   // CASE YES
+         INVALID DATA: <Insert Equivalence Partitioning> // CASE YES
 
-         INSERT SPECIFIC VALID DATA: <Insert specific data for Element>   // CASE YES
-         INSERT SPECIFIC INVALID DATA: <Insert specific data for Element> // CASE YES
+         INSERT SPECIFIC VALID DATA: <Insert specific data for Element>   // CASE NO
+         INSERT SPECIFIC INVALID DATA: <Insert specific data for Element> // CASE NO
    <...>
 
 <...>
