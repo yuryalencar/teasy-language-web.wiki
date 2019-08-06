@@ -20,7 +20,8 @@ VERIFIER ELEMENT: <Insert Verifier Element Name>
 ACTION: <Insert Action Name>
    OBJECTIVE: <Insert Action Objective>
    NEXT VIEW AFTER ACTION: <Choose of the next View>
-   VIEW ELEMENT TO VERIFY: <Choose of the specific Element to verify / OPTIONAL>
+   VIEW ELEMENT TO VERIFY IN VALID FLOW: <Choose of the specific Element to verify / OPTIONAL>
+   VIEW ELEMENT TO VERIFY IN INVALID FLOW: <Choose of the specific Element to verify / OPTIONAL>
    ELEMENT TO ACTIVE ACTION:
       ID: <Insert Element ID / OPTIONAL>
       XPATH: <Insert Element XPATH / OPTIONAL>
@@ -36,8 +37,9 @@ DATA FOR ACTION: <Choose Action Declared>
       XPATH: <Insert Element XPATH / OPTIONAL>
       CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       INSERT EQUIVALENCE PARTITION: <Yes or No>
-         VALID DATA: <Insert Equivalence Partitioning>   // CASE YES // INSERT MORE DATA ???
-         INVALID DATA: <Insert Equivalence Partitioning> // CASE YES // INSERT MORE DATA ???
+         VALID DATA: <Insert Equivalence Partitioning>   // CASE YES
+         INVALID DATA: <Insert Equivalence Partitioning> // CASE YES
+         <...>
 
          INSERT SPECIFIC VALID DATA: <Insert specific data for Element>   // CASE NO
          INSERT SPECIFIC INVALID DATA: <Insert specific data for Element> // CASE NO
