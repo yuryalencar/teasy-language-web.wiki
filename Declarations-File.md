@@ -10,10 +10,10 @@
 VIEW: <Insert Page Name, is Unique Name>
 
 VERIFIER ELEMENT: <Insert Verifier Element Name>
-   ID: <Insert Element ID/ OPTIONAL>
-   XPATH: <Insert Element XPATH/ OPTIONAL>
-   CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
-   TEXT PRESENT IN ELEMENT: <Insert Text present in Element/ OPTIONAL>
+   ID: <Insert Element ID / OPTIONAL>
+   XPATH: <Insert Element XPATH / OPTIONAL>
+   CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
+   TEXT PRESENT IN ELEMENT: <Insert Text present in Element / OPTIONAL>
 <...>
 
 ACTION: <Insert Action Name>
@@ -23,7 +23,7 @@ ACTION: <Insert Action Name>
    ELEMENT TO ACTIVE ACTION:
       ID: <Insert Element ID / OPTIONAL>
       XPATH: <Insert Element XPATH / OPTIONAL>
-      CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
+      CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       IS CLICKABLE: <Yes or No>
       CONTAINS SHORTCUTS: <Yes or No>
          FOR USE COMBINATIONS BUTTON YOU CAN INSERT USE THE + SYMBOL
@@ -34,7 +34,7 @@ DATA FOR ACTION: <Choose Action Declared>
    ELEMENT TO RECEIVED DATA:
       ID: <Insert Element ID / OPTIONAL>
       XPATH: <Insert Element XPATH / OPTIONAL>
-      CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
+      CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       INSERT EQUIVALENCE PARTITION: <Yes or No>
          VALID DATA: <Insert Equivalence Partitioning>   // CASE NO
          INVALID DATA: <Insert Equivalence Partitioning> // CASE NO
