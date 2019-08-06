@@ -9,18 +9,41 @@
 
 VIEW: <Insert Page Name, is Unique Name>
 
-How is root Page in System: <Choose Page Name Defined>
+VERIFIER ELEMENT: <Insert Verifier Element Name>
+   ID: <Insert Element ID/ OPTIONAL>
+   XPATH: <Insert Element XPATH/ OPTIONAL>
+   CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
+   TEXT PRESENT IN ELEMENT: <Insert Text present in Element/ OPTIONAL>
+<...>
 
-The generation use Specified Flows: <Yes or No> 
-The generation use Generated Flows: <Yes or No> 
+ACTION: <Insert Action Name>
+   OBJECTIVE: <Insert Action Objective>
+   NEXT VIEW AFTER ACTION: <Choose of the next View>
+   VIEW ELEMENT TO VERIFY: <Choose of the specific Element to verify / OPTIONAL>
+   ELEMENT TO ACTIVE ACTION:
+      ID: <Insert Element ID / OPTIONAL>
+      XPATH: <Insert Element XPATH / OPTIONAL>
+      CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
+      IS CLICKABLE: <Yes or No>
+      CONTAINS SHORTCUTS: <Yes or No>
+         FOR USE COMBINATIONS BUTTON YOU CAN INSERT USE THE + SYMBOL
+         WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Insert buttons>
+<...>
 
-Generate Test Scripts: <Yes or No>
-   Maximum of the Test Scripts to Generate: <Insert the value, default is all sequences>
-   How Language: <Choose a Language to create the Test Scripts>
+DATA FOR ACTION: <Choose Action Declared>
+   ELEMENT TO RECEIVED DATA:
+      ID: <Insert Element ID / OPTIONAL>
+      XPATH: <Insert Element XPATH / OPTIONAL>
+      CLASS CSS: <Insert Element CLASS CSS/ OPTIONAL>
+      INSERT EQUIVALENCE PARTITION: <Yes or No>
+         VALID DATA: <Insert Equivalence Partitioning>   // CASE NO
+         INVALID DATA: <Insert Equivalence Partitioning> // CASE NO
 
-Generate Test Sequences: <Yes or No>
-   Maximum of the Test Sequences to Generate: <Insert the value, default is all sequences>
+         INSERT SPECIFIC DATA: <Insert specific data for Element> // CASE YES
+   <...>
 
+<...>
+      
 ```
 --------------------------------------
 ## Example of use
