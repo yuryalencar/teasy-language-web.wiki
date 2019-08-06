@@ -662,15 +662,15 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | TSL (Test Specification Language). |
 | Use or propose a DSL? | Propose. |
-| DSL Features |  TSL support human-readable executable specifications closer to natural language than models usually used in model-based testing approaches. TSL  includes several constructs logically arranged into views according to multiple testing engineering strategies,  commonly found in the information systems domain, such as: data entity tests and state machine tests, all of them produced from equivalent requirement specification in RSL. In addition is Gherkin-Based |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
+| DSL Features |  TSL support human-readable executable specifications closer to natural language than models usually used in model-based testing approaches. TSL  includes several constructs logically arranged into views according to multiple testing engineering strategies,  commonly found in the information systems domain, such as: data entity tests and state machine tests, all of them produced from equivalent requirement specification in RSL. In addition is generate a Gherkin script for automate the test case generation process, parser to RSL to TSL. |
+| Which DSL focus domain? | This data not is presented. |
+| Technologies and Notations used in DSL development | Xtext for use in Eclipse IDE. |
 | DSL type | Textual. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Technique/approach/method to ensure coverage of the system with test cases | Use State Machine, and use Switch-0 coverage (Means that you exercise every direct transition possible in the model). |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In script using specification of data entities, can be use of the equivalence partitioning. |
+| Benefits in using DSL | The benefit of the TSL is that it builds a view with  all the entities and attributes for which the tester  should define test input data. In case of sequential  attribute values (such has numbers), it is also possible  to apply boundary value analysis to define test input  data. For instance, if we have an attribute B that  ranges from 5 to 7, the tester can define test input data  on the boundaries, e.g., 5 and 7 for valid, and 4 and 8  for invalid values. |
+| Drawbacks in using DSL | The coverage criteria can not applicable in real scenario yet. |
+| Trends in using DSL | Extend for generate Users Stories and Use Cases, implements others algorithms for coverage how Switch-1 or Switch-2. |
 | Others comments about study | . |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
