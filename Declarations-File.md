@@ -39,7 +39,7 @@ DATA FOR ACTION: <Choose Action Declared>
          VALID DATA: <Insert Equivalence Partitioning>   // CASE NO
          INVALID DATA: <Insert Equivalence Partitioning> // CASE NO
 
-         INSERT SPECIFIC VALID DATA: <Insert specific data for Element> // CASE YES
+         INSERT SPECIFIC VALID DATA: <Insert specific data for Element>   // CASE YES
          INSERT SPECIFIC INVALID DATA: <Insert specific data for Element> // CASE YES
    <...>
 
