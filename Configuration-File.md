@@ -3,7 +3,7 @@
 #### Motivation of Creation: @TODO
 #### Based on: @TODO
 --------------------------------------
-## Definition
+## Syntax
 ```
                                 CONFIGURATION FILE
 
