@@ -3,7 +3,7 @@
 #### Based on:@TODO
 
 --------------------------------------
-## Definition
+## Syntax
 @TODO
 @TODO
 
