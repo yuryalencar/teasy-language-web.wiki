@@ -663,7 +663,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | DSL Name | TSL (Test Specification Language). |
 | Use or propose a DSL? | Propose. |
 | DSL Features |  TSL support human-readable executable specifications closer to natural language than models usually used in model-based testing approaches. TSL  includes several constructs logically arranged into views according to multiple testing engineering strategies,  commonly found in the information systems domain, such as: data entity tests and state machine tests, all of them produced from equivalent requirement specification in RSL. In addition is generate a Gherkin script for automate the test case generation process, parser to RSL to TSL. |
-| Which DSL focus domain? | This data not is explicitly presented, only your tecnologies used can be cross-plataforms scenarios. |
+| Which DSL focus domain? | Information Systems. |
 | Technologies and Notations used in DSL development | Xtext for use in Eclipse IDE. |
 | DSL type | Textual. |
 | Technique/approach/method to ensure coverage of the system with test cases | Use State Machine, and use Switch-0 coverage (Means that you exercise every direct transition possible in the model). |
