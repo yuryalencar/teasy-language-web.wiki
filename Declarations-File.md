@@ -26,8 +26,7 @@ ACTION: <Insert Action Name>
       CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
       IS CLICKABLE: <Yes or No>
       CONTAINS SHORTCUTS: <Yes or No>
-         FOR USE COMBINATIONS BUTTON YOU CAN INSERT USE THE + SYMBOL
-         WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Insert buttons>
+         WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Choose Buttons>
 <...>
 
 DATA FOR ACTION: <Choose Action Declared>
