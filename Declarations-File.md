@@ -1,7 +1,7 @@
 #### What is it for: @TODO
 #### When to create: @TODO
 #### Motivation of Creation: @TODO
-#### Based on: @TODO
+#### Based on: The Studies [A03](https://github.com/yuryalencar/Teasy/wiki/Study-Selection), [A63](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection) and, [A36](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
 --------------------------------------
 ## Definition
 ```
