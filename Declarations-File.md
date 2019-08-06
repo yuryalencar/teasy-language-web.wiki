@@ -7,7 +7,7 @@
 ```
                                 DECLARATION FILE
 
-VIEW: <Insert Page Name, is Unique Name>
+VIEW: <Insert Page Name, must be a unique name>
 
 VERIFIER ELEMENT: <Insert Verifier Element Name>
    ID: <Insert Element ID / OPTIONAL>
