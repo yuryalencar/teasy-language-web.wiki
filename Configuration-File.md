@@ -7,17 +7,19 @@
 ```
                                 CONFIGURATION FILE
 
-How is root Page in System: <Choose Page Name Defined>
+ROOT PAGE IN SYSTEM: <Choose Page Name Defined>
 
-The generation use Specified Flows: <Yes or No> 
-The generation use Generated Flows: <Yes or No> 
+THE GENERATION USE SPECIFIED FLOWS: <Yes or No> 
+THE GENERATION USE GENERATED FLOWS: <Yes or No> 
 
-Generate Test Scripts: <Yes or No>
-   Maximum of the Test Scripts to Generate: <Insert the value, default is all sequences>
-   How Language: <Choose a Language to create the Test Scripts>
+TIME IN MILLISECONDS FOR PAGE RENDERING: <Insert time> 
 
-Generate Test Sequences: <Yes or No>
-   Maximum of the Test Sequences to Generate: <Insert the value, default is all sequences>
+GENERATE TEST SCRIPTS: <Yes or No>
+    MAXIMUM OF THE TEST SCRIPTS TO GENERATE: <Insert the value, default is all sequences>
+   SCRIPT LANGUAGE: <Choose a Language to create the Test Scripts>
+
+GENERATE TEST SEQUENCES: <Yes or No>
+   MAXIMUM OF THE TEST SEQUENCES TO GENERATE: <Insert the value, default is all sequences>
 
 ```
 --------------------------------------
