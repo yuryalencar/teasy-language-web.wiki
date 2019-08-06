@@ -38,7 +38,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A60 |Multidimensional test coverage analysis: PARADIGM-COV tool.| Y | Y | Y | Y | 4.0 |
 | A61 |Pattern-Based Usability Testing.| Y | Y | Y | Y | 4.0 |
 | A62 |GUICop: Approach and toolset for specification‐based GUI testing.| Y | Y | Y | P | 3.5 |
-| A63 |Towards a Test Specification Language for Information Systems: Focus on Data Entity and State Machine Tests.| Y | N | Y | Y | 3.0 |
+| A63 |Towards a Test Specification Language for Information Systems: Focus on Data Entity and State Machine Tests.| Y | Y | Y | Y | 4.0 |
 ---------------------------------------
 
 #### Captions
