@@ -37,4 +37,4 @@ Currently, Teasy does not have an HTML-based reverse engineering parser, so join
 ### In the older Project
 @TODO
 
-For more details go to: [[How Modeling your Application]](https://github.com/yuryalencar/Teasy/wiki/Examples-Of-The-Use)
+For more details go to: [[How Modeling your Application]](https://github.com/yuryalencar/Teasy/wiki/How-Modeling-Your-Application)
