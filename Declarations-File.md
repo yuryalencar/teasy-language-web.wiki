@@ -15,7 +15,7 @@ VERIFIER ELEMENT: <Insert Verifier Element Name>
    CLASS CSS: <Insert Element CLASS CSS / OPTIONAL>
    IS A TEMPORARY ELEMENT: <Yes or No> 
    TEXT PRESENT IN ELEMENT: <Insert Text present in Element / OPTIONAL>
-<...>
+<<...>>
 
 ACTION: <Insert Action Name>
    OBJECTIVE: <Insert Action Objective>
@@ -29,7 +29,7 @@ ACTION: <Insert Action Name>
       IS CLICKABLE: <Yes or No>
       CONTAINS SHORTCUTS: <Yes or No>
          WHICH KEYBOARD BUTTON TRIGGERS THE ACTION: <Choose Buttons>
-<...>
+<<...>>
 
 DATA FOR ACTION: <Choose Action Declared>
    ELEMENT TO RECEIVED DATA:
@@ -39,13 +39,13 @@ DATA FOR ACTION: <Choose Action Declared>
       INSERT EQUIVALENCE PARTITION: <Yes or No>
          VALID DATA: <Insert Equivalence Partitioning>   // CASE YES
          INVALID DATA: <Insert Equivalence Partitioning> // CASE YES
-         <...>
+         <<...>>
 
          INSERT SPECIFIC VALID DATA: <Insert specific data for Element>   // CASE NO
          INSERT SPECIFIC INVALID DATA: <Insert specific data for Element> // CASE NO
-   <...>
+   <<...>>
 
-<...>
+<<...>>
       
 ```
 --------------------------------------
