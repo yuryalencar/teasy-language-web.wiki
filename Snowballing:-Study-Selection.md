@@ -64,3 +64,4 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A81 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
 | A82 | GUICop: Approach and toolset for specification‐based GUI testing. | Dalal Hammoud, Fadi A. Zaraket, Wes Masri. | 2017 | A59 |
 | A83 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
+| A84 |Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
