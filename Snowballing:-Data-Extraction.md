@@ -673,6 +673,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Extend for generate Users Stories and Use Cases, implements others algorithms for coverage how Switch-1 or Switch-2. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A64 - A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines (2019)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. |
+| Authors | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva.  |
+| Year of publication | 2018. |
+| Study objective clearly stated? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | Test Specification Language (TSL). |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Conversion of the RSL to TSL and TSL to Gherkin. |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | . |
+| DSL type | Textual, based in RSL. |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
