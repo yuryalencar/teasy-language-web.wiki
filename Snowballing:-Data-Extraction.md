@@ -679,20 +679,20 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Title of Study | A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines. |
 | Authors | Alberto Rodrigues da Silva, Ana C. R. Paiva, Valter E. R. da Silva.  |
 | Year of publication | 2018. |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | Test Specification Language (TSL). |
 | Use or propose a DSL? | Propose. |
-| DSL Features | Conversion of the RSL to TSL and TSL to Gherkin. |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | Textual, based in RSL. |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| DSL Features | Conversion of the RSL to TSL and TSL to Gherkin, TSL to TSL for refined test cases. Specification and generation (whenever relevant) of software tests defined. (i) extend the RSLingo approach with the support for testing activities; (ii) define a set of strategies that would allow generating test cases from the RSL constructs; and (iii) automate the test case generation process. |
+| Which DSL focus domain? | Information Systems Based on Data Entities. |
+| Technologies and Notations used in DSL development | This data not is presented, only the TSL allows systematizing the test developing process with both Xtext-based and Excel RSL formats. Xtext based format is handled with the integration of the Eclipse IDE. |
+| DSL type | Textual, based in RSL (Input for Language). |
+| Technique/approach/method to ensure coverage of the system with test cases | DataEntityTestCases can be defined by applying equivalence class partitioning and boundary value analysis [31] over RSL DataEntities;  – UseCaseTestCase can be defined by exploring multiple sequences of steps  defined in RSL use cases’ scenarios, and also by associating data values to  the involved data entities;  – StateMachineTestCases can be defined by applying different algorithms to  traverse the state machine defined in RSL, so that it shall be possible to  build different test cases that correspond to different paths through the state  machine. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In Data Entity Test Cases: Define of the valid and invalid values into TSL. In Use Case Test Cases the scenario is defined using actor and is derived for flows the RSL specification. In State Machine Test Cases: defined using state machine based in RSL and using algorithms for extract sequences, but has defined if sequence is valid or not. |
+| Benefits in using DSL | Generate test cases based of the RSL Specification. The benefit of the TSL is that it builds a view with all the entities and attributes for which the tester should define test input data. In the case of sequential  attribute values (such as numbers), it is also possible to apply boundary value  analysis to define test input data.  |
+| Drawbacks in using DSL | The language does not contain the most variety of the methods for generating tests sequences.|
+| Trends in using DSL | Using of the test data generation. Using others algorithms for generate test sequences based into State Machine (i.e. Switch-1 and Switch-2), Integrations with Cucumber and Specflow. |
+| Others comments about study | TSL allows specifying various black-box test cases in a syntactic manner similar to that expressed by RSL. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
