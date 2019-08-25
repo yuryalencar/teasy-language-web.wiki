@@ -40,6 +40,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A62 |GUICop: Approach and toolset for specification‐based GUI testing.| Y | Y | Y | P | 3.5 |
 | A63 |Towards a Test Specification Language for Information Systems: Focus on Data Entity and State Machine Tests.| Y | Y | Y | Y | 4.0 |
 | A64 |A Test Specification Language for Information Systems Based on Data Entities, Use Cases and State Machines.| Y | Y | Y | P | 4.0 |
+| A65 |Towards a pattern language for model-based GUI testing.| Y | Y | Y | P | 4.0 |
 ---------------------------------------
 
 #### Captions
