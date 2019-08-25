@@ -715,6 +715,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Automate this process, so could automatically identify a set of elements that represent UI Patterns and then be able to map them to the associated UI  Test Pattern. |
 | Others comments about study | This study focus is in use of the PARADIGM-DSL. |
 ---------------------------------------------
+#### A66 - Automated test case generation from high-level logic requirements using model transformation techniques (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Automated test case generation from high-level logic requirements using model transformation techniques. |
+| Authors | Oyindamola Olajubu, Suraj Ajit, Mark Johnson, Scott Thomson, Mark Edwards, and Scott Turner.  |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | A66 - DSL (Name not is specified). |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Specify high-level requirements. |
+| Which DSL focus domain? | Aviation Systems. |
+| Technologies and Notations used in DSL development | Xtext. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | Specifications with more than one condition decision have two outcomes, one when the condition is true and another when the condition is false. The MC/DC criterion is applied when there are multiple conditions within the decision. To  achieve this coverage for the requirements-based test cases,  the following requirements for MC/DC are considered:  –every decision in the program has taken all possible  outcomes at least once  –every condition in a decision in the program has taken all  possible outcomes at least once  –every condition in a decision has shown to independently  affect that decision’s outcome  To derive test cases to satisfy the coverage criterion for  specifications with multiple conditions with a single operator  (AND / OR), the total number of test cases required is n+1  where n is the number of conditions in the specification [6]. Depending on the operator type, a walking false (AND) or walking true (OR) pattern is applied. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Directly into Test Script. The script is Gherkin-like and contains the domain vocabulary. example: **The** displayPanel **shall be** Off **when** brightnessMonitor = Off.|
+| Benefits in using DSL | Benefit of natural language expressiveness while supporting model manipulation techniques. |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | "The use of a textual  DSL combines the benefit of natural language expressiveness while supporting model manipulation techniques. This implies that stakeholders can use a notation which incorporates domain  jargon to define the functionality of software". |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
