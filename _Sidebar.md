@@ -34,6 +34,7 @@ SUMMARY
    - [Declarations File](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
    - [Flows File](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
 5. [How Modeling Your Application](https://github.com/yuryalencar/Teasy/wiki/How-Modeling-Your-Application)
+5. [Test Project Architecture](https://github.com/yuryalencar/Teasy/wiki/Test-Project-Architecture)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
