@@ -63,4 +63,4 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A80 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
 | A81 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
 | A82 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
-| A83 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A82 |
+| A83 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
