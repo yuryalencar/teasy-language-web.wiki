@@ -63,4 +63,5 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A80 |[Model-based testing: From requirements to tests.](https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf) | Daniel Ademar Magalhães Maciel.| 2019| A55 |
 | A81 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
 | A82 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
-| A83 |Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
+| A83 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
+| A84 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A82 |
