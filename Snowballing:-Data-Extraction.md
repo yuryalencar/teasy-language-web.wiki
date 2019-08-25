@@ -694,6 +694,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Using of the test data generation. Using others algorithms for generate test sequences based into State Machine (i.e. Switch-1 and Switch-2), Integrations with Cucumber and Specflow. |
 | Others comments about study | TSL allows specifying various black-box test cases in a syntactic manner similar to that expressed by RSL. |
 ---------------------------------------------
+#### A65 - Towards a pattern language for model-based GUI testing (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Towards a pattern language for model-based GUI testing. |
+| Authors | Rodrigo M. L. M. Moreira, Ana C. R. Paiva. |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | PARADIGM - DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Generate Test Scripts, Parameterized data. |
+| Which DSL focus domain? | Web Applications and Recently Mobile Applications, only Android SO. |
+| Technologies and Notations used in DSL development | This article not present this data. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented in this study. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | All data required for create a test in PARADIGM-DSL: 1. The goal is the ID of the test;  2. V is a set of pairs {[variable, inputData]} relating test input data with the variables involved in the test;  3. A is the sequence of actions to perform during test case execution;  4. C is the set of possible checks to perform during test case execution and;  5. P is a Boolean expression (precondition) defining the conditions over variables that determine when it is possible to execute the test. In addition is possible parameter data in this DSL. |
+| Benefits in using DSL | Parameterized data. Reuse of GUI testing strategies. |
+| Drawbacks in using DSL | Currently, UI Patterns have to be identified by the tester, representing a manual task. |
+| Trends in using DSL | Automate this process, so could automatically identify a set of elements that represent UI Patterns and then be able to map them to the associated UI  Test Pattern. |
+| Others comments about study | This study focus is in use of the PARADIGM-DSL. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
