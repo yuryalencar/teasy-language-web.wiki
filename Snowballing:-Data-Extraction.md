@@ -736,6 +736,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Application of model transformation techniques to other types of requirement specifications including pseudo requirements,  boundary value analysis, and timing requirements. |
 | Others comments about study | "The use of a textual  DSL combines the benefit of natural language expressiveness while supporting model manipulation techniques. This implies that stakeholders can use a notation which incorporates domain  jargon to define the functionality of software". |
 ---------------------------------------------
+#### A67 - A Domain Specific Test Language for Systems Integration (2018)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Domain Specific Test Language for Systems Integration. |
+| Authors | Robin Bussenot, Hervé Leblanc, Christian Percebois. |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | A67-DSL (Name not specified). |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Generate structure of the Unit Tests and Integration tests. In addition is possible use of the automations part of the procedures, integration with OCL constraints. |
+| Which DSL focus domain? | Avionic Systems and Networks System Integration. |
+| Technologies and Notations used in DSL development | MPS. |
+| DSL type | Textual, Gherkin-Like. |
+| Technique/approach/method to ensure coverage of the system with test cases | To place the TestProcedure correctly in the workflow document, we have added additional concepts as  enumeration types: LabTestRequest, Tool, TestBench and TestObjective. TestObjectives are shared by LabRestRequest and TestChapter in order to generate a traceability matrix that ensures the cover of TestObjectives by TestProcedures. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | In this DSL the SUT data are inserted using five kinds instructions: 1)Step: an action is performed on the SUT, or on the test bench, or on a tool.  2)Check: a verification is performed about the state of the  SUT. There are two contexts of use: a precondition on the SUT to perform the test and a verdict on the test. 3)Log: an action to store some parameter values involved in the test.  4)Trace: action on a tool in order to record relevant test data. 5)Reminder: instruction addressed to a tester concerning the management of test executions. |
+| Benefits in using DSL | The authors to provide a common specific language that improves communications for the team of test designers and between test designers and test performers. In the same manner as agile test frameworks, this language allows structuring the test procedures.  Moreover, this language tends to facilitate the automatic execution of some parts of the procedures. The structure we provide for this specific language may be reusable for other specific domains of avionic systems|
+| Drawbacks in using DSL | Not generate executable tests. |
+| Trends in using DSL | Use of the Ontologies for avionic scenario, use of the state machines for generation and new instructions. |
+| Others comments about study | This study contains: Benefits of the DSL use, Others DSLs Language Workbenches (MPS, XText e Spoofax) and comparison between thus. And follow a bottom-up approach. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
