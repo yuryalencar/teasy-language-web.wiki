@@ -763,8 +763,8 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Title of Study | From use case maps to executable test procedures: a scenario-based approach. |
 | Authors | Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche.  |
 | Year of publication | 2019. |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
 | DSL Name | . |
 | Use or propose a DSL? | . |
 | DSL Features | . |
