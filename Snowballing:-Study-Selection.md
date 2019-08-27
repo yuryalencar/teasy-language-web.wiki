@@ -62,3 +62,4 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A79 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
 | A80 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
 | A81 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
+| A82 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
