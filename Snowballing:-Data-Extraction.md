@@ -757,6 +757,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Use of the Ontologies for avionic scenario, use of the state machines for generation and new instructions. |
 | Others comments about study | This study contains: Benefits of the DSL use, Others DSLs Language Workbenches (MPS, XText e Spoofax) and comparison between thus. And follow a bottom-up approach. |
 ---------------------------------------------
+#### A68 - From use case maps to executable test procedures: a scenario-based approach (2019)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | From use case maps to executable test procedures: a scenario-based approach. |
+| Authors | Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche.  |
+| Year of publication | 2019. |
+| Study objective clearly stated? | . |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
+| DSL Name | . |
+| Use or propose a DSL? | . |
+| DSL Features | . |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | . |
+| DSL type | . |
+| Technique/approach/method to ensure coverage of the system with test cases | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| Benefits in using DSL | . |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
