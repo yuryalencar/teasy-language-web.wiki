@@ -765,18 +765,18 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Year of publication | 2019. |
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| DSL Name | TDL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Describe Test Cases, convert to executable test procedures, Specify Data Sets can be used in Tests and Test configurations, objectives and Descriptions. |
+| Which DSL focus domain? | Embedded Systems, the case study is using a avionic system. |
+| Technologies and Notations used in DSL development | Xtext, Xtend. |
+| DSL type | Textual, but can be represented using a Graphical representation (example in article). |
+| Technique/approach/method to ensure coverage of the system with test cases | The authors of [5], have explored the automated generation of TDL Test Descriptions from requirements expressed as UCM scenario models using the jUCMNav tool. This transformation enables the exploration of model-based testing where the use of TDL models simplifies the generation of tests in various languages such as TTCN-3. The authors determined the basic differences between scenarios and test cases in the handling of alternative paths that result from  UCM alternatives. They concluded that the use of scenarios for test case generation is feasible, but requires either a  different traversal mechanism with a different scenario metamodel or post-processing of scenarios to merge those that constitute alternate test behaviors. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | 1) A Test Objective that states the reason for designing either a Test Description or a particular behavior of a Test  Description. It can be written as a simple text in natural language. 2) A set of typed Data Sets used in the interactions between components in a Test Description. 3) A Test Configuration, which is a set of interacting components (Tester and SUTs). 4) A set of Test Descriptions to describe one or more test  scenarios based on the interactions of data exchanged  between the Tester and the SUTs. The control flow of a Test Description is expressed in terms of the composition of operations such as sequential, parallel, alternative,  iterative. |
+| Benefits in using DSL | Describe scenarios on a higher abstraction level than programming or scripting language. Used mainly for communication between stakeholders as the basis for implementing concrete tests. |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | This data not is presented. |
+| Others comments about study | This study propose a novel methodology for testing functional requirements. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
