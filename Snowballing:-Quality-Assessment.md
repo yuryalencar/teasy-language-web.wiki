@@ -44,6 +44,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A66 |Automated test case generation from high-level logic requirements using model transformation techniques.| Y | Y | Y | P | 3.5 |
 | A67 |A Domain-Specific Test Language for Systems Integration.| Y | Y | Y | Y | 4.0 |
 | A68 |From use case maps to executable test procedures: a scenario-based approach.| Y | Y | Y | P | 3.5 |
+| A69 |Testing and Gherkin in agile projects.| Y | Y | Y | P | 3.5 |
 ---------------------------------------
 
 #### Captions
