@@ -778,6 +778,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | This data not is presented. |
 | Others comments about study | This study propose a novel methodology for testing functional requirements. |
 ---------------------------------------------
+#### A69 - Testing and Gherkin in agile projects (2016)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Testing and Gherkin in agile projects. |
+| Author | Magnus Härlin. |
+| Year of publication | 2016. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | Gherkin. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Describe Software Behaviour, integration with cucumber framework to provide implementation of the behaviour described. |
+| Which DSL focus domain? | The case used in this study is in web-based system, but this data not is explicity. |
+| Technologies and Notations used in DSL development | This data not is presented in this study. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | The Gherkin use not ensure coverage of the system, this DSL require Cucumber Framework for implementation of the scenarios when. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Gherkin is written in files with the extension ”feature” where each feature have an independent file, one feature file can consist of several scenarios.  Each scenario is described with a title and with the given, when, then format. A scenario in Gherkin consists of a list of steps and is an example that illustrates a business value. A step starts with one of the keywords: ”Given”,  ”When” and ”Then”, ”And” and ”But” can be used to write multiple steps underneath each of the keywords. The scenarios should, however, be kept simple and unambiguous. |
+| Benefits in using DSL | Communication with stakeholder not technician. Provide feedback and ideas before any actual code is written depending on the implementation of the tester. |
+| Drawbacks in using DSL | Can be ambiguous, depending on the writing mode other levels may not understand. |
+| Trends in using DSL | No contains. |
+| Others comments about study | The study is focus of the Gherkin Specification in communication and implementation scenario using cucumber framework. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
