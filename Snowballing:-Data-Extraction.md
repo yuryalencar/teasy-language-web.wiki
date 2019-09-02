@@ -799,6 +799,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | No contains. |
 | Others comments about study | The study is focus of the Gherkin Specification in communication and implementation scenario using cucumber framework. |
 ---------------------------------------------
+#### A70 - A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems (2018)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. |
+| Author | Thiago ROCHA SILVA.  |
+| Year of publication | 2018. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented in this study. |
+| DSL Name | Gherkin. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Specifying executable requirements. |
+| Which DSL focus domain? | Web-Based Applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | Not contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Use the Given-when-then format. And insert others reservates words for use a strategy for running tests. example: When I select ‘<field>’ ,  “Click on <field>”.|
+| Benefits in using DSL | Documentation and automated tests. Documentation and making easier for clients and other stakeholders to set their final acceptance tests. |
+| Drawbacks in using DSL | Vocabulary limited, no classifier errors, Unknown impact of maintaining and successively evolving the mentioned artifacts throughout a real software development process. |
+| Trends in using DSL | Use of ontology, present task model assessment results, analyzing charts and results, and  coverage of concepts in the current ontology. |
+| Others comments about study | this study use of the ontology for running test scripts. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
