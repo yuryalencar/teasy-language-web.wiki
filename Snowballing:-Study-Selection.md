@@ -51,15 +51,14 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A68 |From use case maps to executable test procedures: a scenario-based approach. |Nader Kesserwan, Rachida Dssouli, Jamal Bentahar, Bernard Stepien, Pierre Labrèche. | 2019 | A46 |
 | A69 |Testing and Gherkin in agile projects. | Magnus Härlin. | 2016 | A15 |
 | A70 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems. | Thiago ROCHA SILVA. | 2018 | A26 |
-| A71 |EventFlowSlicer: A Goal-based Test Case Generation Strategy for Graphical User Interfaces. | Jonathan Saddler. | 2016 | A34 |
-| A72 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
-| A73 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
-| A74 |[Pattern Based Usability Testing.](https://repositorio-aberto.up.pt/bitstream/10216/114092/2/277638.pdf) | Francisco Carvalho Rodrigues. | 2018 | A36 |
-| A75 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
-| A76 |[Model-Based Testing: From Requirements to Tests.](https://repositorio-aberto.up.pt/handle/10216/106157)| Valter Emanuel Ribeiro da Silva. |2017| A55 |
-| A77 |[Model-based testing: From requirements to tests.](https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf) | Daniel Ademar Magalhães Maciel.| 2019| A55 |
-| A78 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
-| A79 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
-| A80 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
-| A81 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
-| A82 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
+| A71 |A Comparative Study of GUI Testing Approaches. | Rui Emanuel Veigas de Carvalho. | 2016 | A36 |
+| A72 |Reverse Engineering of Interaction Patterns. | Clara Sacramento. | 2014 | A36 |
+| A73 |[Pattern Based Usability Testing.](https://repositorio-aberto.up.pt/bitstream/10216/114092/2/277638.pdf) | Francisco Carvalho Rodrigues. | 2018 | A36 |
+| A74 |Test Coverage Analysis. | Liliana Borges Vilela. | 2013| A38 |
+| A75 |[Model-Based Testing: From Requirements to Tests.](https://repositorio-aberto.up.pt/handle/10216/106157)| Valter Emanuel Ribeiro da Silva. |2017| A55 |
+| A76 |[Model-based testing: From requirements to tests.](https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf) | Daniel Ademar Magalhães Maciel.| 2019| A55 |
+| A77 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
+| A78 | XIS-Mobile: A DSL for Mobile Applications. | André Ribeiro, Alberto Rodrigues da Silva. | 2014 | A63 |
+| A79 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
+| A80 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
+| A81 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
