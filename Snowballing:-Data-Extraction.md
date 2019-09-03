@@ -841,6 +841,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Data not is Presented. |
 | Others comments about study | Datas the DSL PARADIGM not is explained in the thesis. |
 ---------------------------------------------
+#### A72 - ARTICLE NAME (2014)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Reverse Engineering of Interaction Patterns. |
+| Author | C. Sacramento.  |
+| Year of publication | 2014. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Yes. |
+| DSL Name | PARADIGM - DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Define GUI testing models based on UI Test Patterns, generate test scripts, generate coverage methods and reverse engineering. |
+| Which DSL focus domain? | Web Applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | The PARADIGM language is comprised of elements and connectors. There are four types of elements: Init (to mark the beginning of a model), End (to mark the termination of a model), Structural (to structure the models in different levels of abstraction), and Behavioral (UI  Test Patterns describing the testing goals). A UI Test Pattern defines a test strategy to test a specific UI pattern, which is formally defined by a set of test goals (for later configuration) with the form:  < Goal;V;A;C;P >  Goal is the ID of the test. V is a set of pairs [variable, inputData] relating test input data with the variables involved in the test. A is the sequence of actions to perform during test case execution. C is the set of possible checks to perform during test case execution, for example, “check if it remains in the same page”. P is a Boolean expression (precondition) defining the set of states in which it is possible to execute the test. The language also defines language constraints to guarantee the building of well-formed models, such as “A Connector cannot connect an element to itself ” and “A Connector cannot have Init a destination, or End as source”, to cite a few examples. |
+| Benefits in using DSL | Can be Reverse Engineering, and generate test scripts. |
+| Drawbacks in using DSL | The tool for reverse engineering does not handle dynamic pages very well. |
+| Trends in using DSL | Use of the exploration algorithms for navigate into web page and extract UI elements. |
+| Others comments about study | The study propose is a reverse engineering of interaction Patterns into Paradigm DSL scripts. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
@@ -862,4 +883,5 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | . |
 | Others comments about study | . |
 ---------------------------------------------
+
 
