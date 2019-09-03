@@ -820,26 +820,26 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Use of ontology, present task model assessment results, analyzing charts and results, and  coverage of concepts in the current ontology. |
 | Others comments about study | this study use of the ontology for running test scripts. |
 ---------------------------------------------
-#### A71 - ARTICLE NAME (YEAR)
+#### A71 - A Comparative Study of GUI Testing Aproaches(2016)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | . |
-| Authors | .  |
-| Year of publication | . |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
+| Title of Study | A Comparative Study of GUI Testing Aproaches. |
+| Authors | Rui Carvalho.  |
+| Year of publication | 2016. |
+| Study objective clearly stated? | yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? |All data are presented in this study. |
+| DSL Name | PARADIGM. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Generate Test Scripts, Execution Test Scripts, Parameterized data. |
+| Which DSL focus domain? |  Web-Based Applications. |
+| Technologies and Notations used in DSL development | This data not is presented. |
+| DSL type | This data not is presented. |
 | Technique/approach/method to ensure coverage of the system with test cases | . |
 | System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Benefits in using DSL | Automated tests, generated scripts test. |
+| Drawbacks in using DSL | Data not is Presented. |
+| Trends in using DSL | Data not is Presented. |
+| Others comments about study | Datas the DSL PARADIGM not is explained in the thesis. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
@@ -862,23 +862,4 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | . |
 | Others comments about study | . |
 ---------------------------------------------
-#### AID - ARTICLE NAME (YEAR)
-| Data | Response |
-| ---- | -------- |
-| Title of Study | . |
-| Authors | .  |
-| Year of publication | . |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+
