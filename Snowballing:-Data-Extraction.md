@@ -835,7 +835,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Technologies and Notations used in DSL development | This data not is presented. |
 | DSL type | This data not is presented. |
 | Technique/approach/method to ensure coverage of the system with test cases | This data not is presented. |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
+| System Under Testing (SUT) data are represented in the models and how they are represented |This data not is presented. |
 | Benefits in using DSL | Automated tests, generated scripts test. |
 | Drawbacks in using DSL | Data not is Presented. |
 | Trends in using DSL | Data not is Presented. |
