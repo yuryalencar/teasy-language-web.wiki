@@ -841,7 +841,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Data not is Presented. |
 | Others comments about study | Datas the DSL PARADIGM not is explained in the thesis. |
 ---------------------------------------------
-#### A72 - ARTICLE NAME (2014)
+#### A72 - Reverse Engineering of Interaction Patterns (2014)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Reverse Engineering of Interaction Patterns. |
@@ -862,12 +862,12 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Use of the exploration algorithms for navigate into web page and extract UI elements. |
 | Others comments about study | The study propose is a reverse engineering of interaction Patterns into Paradigm DSL scripts. |
 ---------------------------------------------
-#### A73 - ARTICLE NAME (YEAR)
+#### A73 - Pattern Based Usability Testing (2018)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | . |
-| Authors | .  |
-| Year of publication | . |
+| Title of Study | Pattern Based Usability Testing. |
+| Authors | Francisco Carvalho Rodrigues.  |
+| Year of publication | 2018. |
 | Study objective clearly stated? | . |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
 | DSL Name | . |
