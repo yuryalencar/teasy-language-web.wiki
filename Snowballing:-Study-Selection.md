@@ -62,4 +62,4 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A79 | Evaluation of XIS-Mobile, a Domain Specific Language for Mobile Application Development. | Ribeiro, A. and Rodrigues da Silva, A. | 2014 | A64 |
 | A80 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
 | A81 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
-| A82 | Pattern-Based Usability Testing. | Fernando Dias, Ana C. R. Paiva | 2017 | A73 |
+| A82 | [Pattern-Based Usability Testing.](https://ieeexplore.ieee.org/document/7899082) | Fernando Dias, Ana C. R. Paiva | 2017 | A73 |
