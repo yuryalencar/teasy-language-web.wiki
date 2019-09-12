@@ -900,8 +900,8 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Technique/approach/method to ensure coverage of the system with test cases | In order to generate test paths, and since a PARADIGM model can be structured into different levels of abstraction, PARADIGM-ME starts by flattening the model, i.e., it replaces recursively all structural elements (Forms) within a hierarchical level of a model by their internal elements, present at the next level, until all Forms are discarded. After this flattening process, PARADIGMME calculates the set of paths (SPaths) that go from the Init to the End elements within the model. Following, it expands every path within SPaths into test cases according to the TGConf defined for the UITP within each path. To conclude, it analyses the preconditions to determine which steps can be performed from said test cases. |
 | System Under Testing (SUT) data are represented in the models and how they are represented | This DSL has structural elements (to structure the model in different levels of abstraction), behavioural elements (UI Test Patterns), Init and End elements (to mark the start and end points of a model), and connectors to establish relations among the elements and define their sequencing. |
 | Benefits in using DSL | Has a environment and analysis coverage. |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | Extension of code coverage analysis to other programming languages besides PHP. |
 | Others comments about study | This study proposes PARADIGM-COV. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
