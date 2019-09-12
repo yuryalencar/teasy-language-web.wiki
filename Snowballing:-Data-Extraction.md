@@ -883,6 +883,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Extends to support usability patterns. |
 | Others comments about study | . |
 ---------------------------------------------
+#### A74 - Test Coverage Analysis (2013)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Test Coverage Analysis. |
+| Authors | Liliana Borges Vilela.  |
+| Year of publication | 2013. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Describe SUT, test generation and can use the reverse engineering. |
+| Which DSL focus domain? | In case study are website as tested. |
+| Technologies and Notations used in DSL development | Eclipse Plugin. |
+| DSL type | Graphical DSL. |
+| Technique/approach/method to ensure coverage of the system with test cases | In order to generate test paths, and since a PARADIGM model can be structured into different levels of abstraction, PARADIGM-ME starts by flattening the model, i.e., it replaces recursively all structural elements (Forms) within a hierarchical level of a model by their internal elements, present at the next level, until all Forms are discarded. After this flattening process, PARADIGMME calculates the set of paths (SPaths) that go from the Init to the End elements within the model. Following, it expands every path within SPaths into test cases according to the TGConf defined for the UITP within each path. To conclude, it analyses the preconditions to determine which steps can be performed from said test cases. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This DSL has structural elements (to structure the model in different levels of abstraction), behavioural elements (UI Test Patterns), Init and End elements (to mark the start and end points of a model), and connectors to establish relations among the elements and define their sequencing. |
+| Benefits in using DSL | Has a environment and analysis coverage. |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | This study proposes PARADIGM-COV. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
@@ -904,5 +925,3 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | . |
 | Others comments about study | . |
 ---------------------------------------------
-
-
