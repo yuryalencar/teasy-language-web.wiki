@@ -868,19 +868,19 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Title of Study | Pattern Based Usability Testing. |
 | Authors | Francisco Carvalho Rodrigues.  |
 | Year of publication | 2018. |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | PARADIGM-DSL. |
+| Use or propose a DSL? | Use. |
+| DSL Features | Test execution, analyzing the test coverage, test generation, reverse engineering and describe your application using graphical model. |
+| Which DSL focus domain? | web applications. |
+| Technologies and Notations used in DSL development | This data not is presented, but is a Eclipse Plugin. |
+| DSL type | Graphical. |
+| Technique/approach/method to ensure coverage of the system with test cases | This data not is presented. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This data not is presented. |
+| Benefits in using DSL | Execution and reverse engineering. |
+| Drawbacks in using DSL | This data not is presented. |
+| Trends in using DSL | Extends to support usability patterns. |
 | Others comments about study | . |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
