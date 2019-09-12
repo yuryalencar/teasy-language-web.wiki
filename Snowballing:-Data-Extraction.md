@@ -904,6 +904,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Extension of code coverage analysis to other programming languages besides PHP. |
 | Others comments about study | This study proposes PARADIGM-COV. |
 ---------------------------------------------
+#### A75 - Model Based Testing - From requirements to tests (2017)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Model Based Testing - From requirements to tests. |
+| Authors | Valter Emanuel Ribeiro da Silva.  |
+| Year of publication | 2017. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | TSTL(Test Specification Language)-DSL. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Use the RSL, generate functional tests. |
+| Which DSL focus domain? | . |
+| Technologies and Notations used in DSL development | XText framework and Eclipse work environment. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | As mentioned before, the sequence of states are defined to exercise the SUT following a certain  criteria. In this case it was explored a Switch-0 approach, covering sequences with the maximum  valid transactions present in the model. This was achieved through the usage of a Depth-First  Algorithm (DFS). It traverses a graph in a depth-ward motion and uses a stack to store vertexes  to effectuate the search. When a dead end is ecountered, then it means that a full state transaction  (test case) has been disclose. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | This linguistic pattern contains the attributes for its  definition (more specifically: <id>, <name>, <type>, <useCase>, <dataEntity>, <background>,  <description>, <scenario>, <scenarioType>, <actor>, <step> and <stepDefinition>).  This construct begins by defining the test set, including ID, name and the use case type. Then it encompasses the references keys [UseCase] indicating the Use Case in which the test is proceeding, background [UseCase] in the circumstances of prevailing event flow that take place before the current Use Case, [DataEntity] referring to a possible data entity that is managed throughout the action flow. Considering the flow diagram, for each test case, multiple scenarios can be retrieved.  For each of these scenarios it is specified a name, the Scenario Type (Main, Alternative or Exception flow, respectively), and the set of steps needed to be performed. For each step it must be indicated the actor who performs it [Actor], a reference to the Use Case step [Step] and a step definition,  describing the action executed. |
+| Benefits in using DSL | Functional test cases can be derived from Use Cases. Use Cases describe the interactions between an actor and the system through a sequence of steps. Has a Eclipse Editor Environment. |
+| Drawbacks in using DSL | . |
+| Trends in using DSL | . |
+| Others comments about study | Functional test cases are mapped from the various RSL package-system views,  containing several constructs that describe the system behavior, concretely: Actor view, DataEntity view, UseCase view, and StateMachine view. This lead to the creation of three main test constructs  by applying of black-box test design techniques. |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 | Data | Response |
 | ---- | -------- |
