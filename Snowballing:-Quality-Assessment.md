@@ -48,6 +48,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A70 |A Behavior-Driven Approach for Specifying and Testing User Requirements in Interactive Systems.| Y | Y | Y | Y | 4.0 |
 | A71 |A Comparative Study of GUI Testing Aproaches.| Y | Y | N | N | 2.0 |
 | A72 |Reverse Engineering of Interaction Patterns.| Y | Y | Y | Y | 4.0 |
+| A73 |Pattern Based Usability Testing.| Y | Y | N | P | 2.5 |
 
 ---------------------------------------
 
