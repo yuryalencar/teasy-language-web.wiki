@@ -912,7 +912,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Year of publication | 2017. |
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
-| DSL Name | TSTL(Test Specification Language)-DSL. |
+| DSL Name | RSL/TSTL(Test Specification Language)-DSL. |
 | Use or propose a DSL? | Propose. |
 | DSL Features | Use the RSL, generate functional tests. |
 | Which DSL focus domain? | All domains, because this solution not generated Scripts tests only sequences for manual tests. |
@@ -925,24 +925,24 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Provides automation execution of generated tests. |
 | Others comments about study | Functional test cases are mapped from the various RSL package-system views,  containing several constructs that describe the system behavior, concretely: Actor view, DataEntity view, UseCase view, and StateMachine view. This lead to the creation of three main test constructs  by applying of black-box test design techniques. |
 ---------------------------------------------
-#### AID - ARTICLE NAME (YEAR)
+#### A76 - Model-based testing: From requirements to tests. (2019)
 | Data | Response |
 | ---- | -------- |
-| Title of Study | . |
-| Authors | .  |
-| Year of publication | . |
-| Study objective clearly stated? | . |
-| Are there enough data to assess the validity of the findings? If not, what are they missing? | . |
-| DSL Name | . |
-| Use or propose a DSL? | . |
-| DSL Features | . |
-| Which DSL focus domain? | . |
-| Technologies and Notations used in DSL development | . |
-| DSL type | . |
-| Technique/approach/method to ensure coverage of the system with test cases | . |
-| System Under Testing (SUT) data are represented in the models and how they are represented | . |
-| Benefits in using DSL | . |
-| Drawbacks in using DSL | . |
-| Trends in using DSL | . |
-| Others comments about study | . |
+| Title of Study | Model-based testing: From requirements to tests. |
+| Authors | Daniel Ademar Magalhães Maciel. |
+| Year of publication | 2019. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | All data are presented. |
+| DSL Name | RSL(Requirement Specification Language). |
+| Use or propose a DSL? | Use. |
+| DSL Features | Supports requirements and tests specification, Besides the use and extension of the RSL grammar, the  approach also uses support tools such as the Robot framework and Web Scrapper. |
+| Which DSL focus domain? | This data not explicitly, but use case are used into web application. |
+| Technologies and Notations used in DSL development | Xtext Framework. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | use the model transformation for convert RSL to Robot Language |
+| System Under Testing (SUT) data are represented in the models and how they are represented | RSL constructs are logically classified according to two perspectives:  abstraction level and specific concerns they address. The abstraction levels are: business, application, software and hardware levels. On the other hand, the concerns are: active structure (subjects), behaviour (actions), passive structure (objects), requirements, tests, other concerns, relations and sets. RSL specifications based on Use Cases can involve the definition of some views with the respective constructs and inherent relations:  • DataEntity view: defines the structural entities that exist in an information system, commonly associated to data concepts captured and identified from the domain analysis. A  Data Entity denotes an individual structural entity that might include the specification of attributes, foreign keys, and other check data constraints;  • DataEntityCluster view: denotes a cluster of several structural entities that present logical arrangements among themselves;  • Actor view: defines the participants of Use Cases or user stories. Represent end-users and external systems that interact directly with the system under study, and in some particular situations can represent timers that trigger the start of some Use Cases;  • Use Case view: defines the use cases of a system under study. Traditionally a use case means a sequence of actions that one or more actors perform in a system to obtain a particular result. RSL supports the specification and generation of software tests, directly from requirements specifications. As showed in Figure 3.2, RSL provides a hierarchy of Test constructs and supports  the specification of the following specializations of test cases [Sil18]:  • DataEntityTest: apply equivalence class partitioning and boundary value analysis techniques over the domains defined for the DataEntities [BQ15] in RSL DataEntities;  • UseCaseTest: explores multiple sequences of steps defined in RSL use cases’ scenarios, and  associates data values to the involved data entities;  • StateMachineTest: apply different algorithms to traverse the RSL state machines so that it  is possible to define different test cases that correspond to valid or invalid paths through the  respective state machine;  • AcceptanceCriteriaTest: define acceptance criteria based on two distinct approaches: scenario-based (i.e., Given-When-Then pattern) or rule-based; this test case is applied generically to any type of RSL Requirement. |
+| Benefits in using DSL | Can be used and adapted by different organizations with different processes or methodologies and supported by multiple types of software tools, traceability between requirements and test cases, Logs Creation. |
+| Drawbacks in using DSL | Human intervention continues to be imperative. |
+| Trends in using DSL | Extract informations using the browser extension automatically and generate tests scripts that may be executed through other test automation tools. |
+| Others comments about study | RSL is a DSL that provides a comprehensive set of constructs that might be logically arranged into views according to specific concerns. These constructs are defined by linguistic patterns  and represented textually according to concrete linguistic styles. But is most complexity |
 ---------------------------------------------
