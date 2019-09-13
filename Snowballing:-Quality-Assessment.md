@@ -52,6 +52,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A74 |Test Coverage Analysis.| Y | Y | Y | P | 3.5 |
 | A75 |Model Based Testing - From requirements to tests (2017).| Y | Y | Y | Y | 4.0 |
 | A76 |Model Based Testing - From requirements to tests (2019).| Y | Y | Y | Y | 4.0 |
+| A77 |Web Application Model Generation through Reverse Engineering and UI Pattern Inferring.| Y | Y | Y | Y | 4.0 |
 
 ---------------------------------------
 
