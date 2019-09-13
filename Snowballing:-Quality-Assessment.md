@@ -50,6 +50,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A72 |Reverse Engineering of Interaction Patterns.| Y | Y | Y | Y | 4.0 |
 | A73 |Pattern Based Usability Testing.| Y | Y | N | P | 2.5 |
 | A74 |Test Coverage Analysis.| Y | Y | Y | P | 3.5 |
+| A75 |Model Based Testing - From requirements to tests (2017).| Y | Y | Y | Y | 4.0 |
 
 ---------------------------------------
 
