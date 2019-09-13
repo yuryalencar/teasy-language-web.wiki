@@ -946,14 +946,14 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Extract informations using the browser extension automatically and generate tests scripts that may be executed through other test automation tools. |
 | Others comments about study | RSL is a DSL that provides a comprehensive set of constructs that might be logically arranged into views according to specific concerns. These constructs are defined by linguistic patterns  and represented textually according to concrete linguistic styles. But is most complexity |
 ---------------------------------------------
-#### AID - ARTICLE NAME (YEAR)
+#### A77 - Web Application Model Generation through Reverse Engineering and UI Pattern Inferring (2014)
 |Data | Response|
 | ---- | -------- |
-|Title of Study| . |
-|Authors| . |
-|Year of publication| . |
-|Study objective clearly stated?| . |
-|Are there enough data to assess the validity of the findings? If not, what are they missing?| . |
+|Title of Study| Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. |
+|Authors| Clara Sacramento, Ana C.R. Paiva.. |
+|Year of publication| 2014. |
+|Study objective clearly stated?| Yes. |
+|Are there enough data to assess the validity of the findings? If not, what are they missing?| All data are presented. |
 |DSL Name| . |
 |Use or propose a DSL?| . |
 |DSL Features| . |
