@@ -967,6 +967,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 |Trends in using DSL| Using others Algorithms to exploration algorithms and provides a better support for Dynamic Pages. |
 |Others comments about study| This  paper presents a dynamic reverse engineering approach that  aims to extract part of the model of an existing web application through the identification of User Interface (UI) patterns. |
 ---------------------------------------------
+#### A78 - XIS-Mobile: A DSL for Mobile Applications (2014)
+|Data | Response|
+| ---- | -------- |
+|Title of Study| XIS-Mobile: A DSL for Mobile Applications. |
+|Authors| André Ribeiro, Alberto Rodrigues da Silva. |
+|Year of publication| 2014. |
+|Study objective clearly stated?| Yes. |
+|Are there enough data to assess the validity of the findings? If not, what are they missing?| All data are presented. |
+|DSL Name| XIS-Mobile. |
+|Use or propose a DSL?| . |
+|DSL Features| . |
+|Which DSL focus domain?| Mobile Applications. |
+|Technologies and Notations used in DSL development| . |
+|DSL type| . |
+|Technique/approach/method to ensure coverage of the system with test cases| . |
+|System Under Testing (SUT) data are represented in the models and how they are represented| . |
+|Benefits in using DSL| . |
+|Drawbacks in using DSL| . |
+|Trends in using DSL| . |
+|Others comments about study| . |
+---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 |Data | Response|
 | ---- | -------- |
