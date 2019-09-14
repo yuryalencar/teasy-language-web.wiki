@@ -58,6 +58,5 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A75 |[Model-Based Testing: From Requirements to Tests.](https://repositorio-aberto.up.pt/handle/10216/106157)| Valter Emanuel Ribeiro da Silva. |2017| A55 |
 | A76 |[Model-based testing: From requirements to tests.](https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf) | Daniel Ademar Magalhães Maciel.| 2019| A55 |
 | A77 | Web Application Model Generation through Reverse Engineering and UI Pattern Inferring. | Clara Sacramento, Ana C.R. Paiva.| 2014| A56 |
-| A78 | A novel approach using alloy in Domain-Specific Language engineering. | Rodrigo M. L. M. Moreira and Ana C. R. Paiva. | 2015 | A65 |
-| A79 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
-| A80 | [Pattern-Based Usability Testing.](https://ieeexplore.ieee.org/document/7899082) | Fernando Dias, Ana C. R. Paiva | 2017 | A73 |
+| A78 | Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach. | Robin Bussenot, Hervé Leblanc, and Christian Percebois | 2018 | A67 |
+| A79 | [Pattern-Based Usability Testing.](https://ieeexplore.ieee.org/document/7899082) | Fernando Dias, Ana C. R. Paiva | 2017 | A73 |
