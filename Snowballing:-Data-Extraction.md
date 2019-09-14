@@ -979,14 +979,14 @@ To Extract data of the studies was used data extraction form present in [[Data E
 |Use or propose a DSL?| Propose/Use. |
 |DSL Features| . |
 |Which DSL focus domain?| . |
-|Technologies and Notations used in DSL development| . |
+|Technologies and Notations used in DSL development| Alloy Analyzer. |
 |DSL type| . |
 |Technique/approach/method to ensure coverage of the system with test cases| . |
-|System Under Testing (SUT) data are represented in the models and how they are represented| . |
+|System Under Testing (SUT) data are represented in the models and how they are represented| PARADIGM is comprised of elements and connectors. PARADIGM is defined by four types of elements: Init, End, Structural and Behavioral. A model written in PARADIGM can be  structured in different levels of abstraction (i.e. can  be defined hierarchically). |
 |Benefits in using DSL| . |
 |Drawbacks in using DSL| . |
 |Trends in using DSL| . |
-|Others comments about study| . |
+|Others comments about study| This study proposes a new approach creating a new DSL for GUI Testing. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 |Data | Response|
