@@ -967,26 +967,26 @@ To Extract data of the studies was used data extraction form present in [[Data E
 |Trends in using DSL| Using others Algorithms to exploration algorithms and provides a better support for Dynamic Pages. |
 |Others comments about study| This  paper presents a dynamic reverse engineering approach that  aims to extract part of the model of an existing web application through the identification of User Interface (UI) patterns. |
 ---------------------------------------------
-#### A78 - A novel approach using alloy in Domain-Specific Language engineering (2015)
+#### A78 - Orchestration of Domain Specific Test Languages with a Behavior Driven Development approach (2018)
 |Data | Response|
 | ---- | -------- |
-|Title of Study| A novel approach using alloy in Domain-Specific Language engineering. |
-|Authors| Rodrigo M. L. M. Moreira and Ana C. R. Paiva. |
-|Year of publication| 2015. |
+|Title of Study| Orchestration of Domain Specific Test Languages with a Behavior Driven Development approach. |
+|Authors| Robin Bussenot, Hervé Leblanc, and Christian Percebois. |
+|Year of publication| 2018. |
 |Study objective clearly stated?| Yes. |
 |Are there enough data to assess the validity of the findings? If not, what are they missing?| All data are presented. |
-|DSL Name| PARADIGM DSL. |
-|Use or propose a DSL?| Propose/Use. |
-|DSL Features| . |
-|Which DSL focus domain?| . |
-|Technologies and Notations used in DSL development| Alloy Analyzer. |
-|DSL type| . |
-|Technique/approach/method to ensure coverage of the system with test cases| . |
-|System Under Testing (SUT) data are represented in the models and how they are represented| PARADIGM is comprised of elements and connectors. PARADIGM is defined by four types of elements: Init, End, Structural and Behavioral. A model written in PARADIGM can be  structured in different levels of abstraction (i.e. can  be defined hierarchically). |
-|Benefits in using DSL| . |
-|Drawbacks in using DSL| . |
-|Trends in using DSL| . |
-|Others comments about study| This study proposes a new approach creating a new DSL for GUI Testing. |
+|DSL Name| ATA21-DSL / ATA42-DSL (are used in study). |
+|Use or propose a DSL?| Use. |
+|DSL Features| Specify behaviour for a specific avionic system aspect and generate Pivot Language code. In addition the Pivot Language generate execution code in Python. (Using model-to-model transformations) |
+|Which DSL focus domain?| Avionic Domain. |
+|Technologies and Notations used in DSL development| This data not is presented. |
+|DSL type| ATA21/ATA42:Textual. |
+|Technique/approach/method to ensure coverage of the system with test cases| Each language specify a aspect system by area expert. |
+|System Under Testing (SUT) data are represented in the models and how they are represented|In ATA21: Each path from SUT to a leaf is represented by a DSTL  statement. For example, the Increase statement can be  instantiated in two manners, the first one to increase the  temperature of an area (Increase the temperature  of Expected_Temperature_Area1 up to 20.◦c)  and the second one to increase the air flow rate of a  set of ducts (Increase the air flow rate of  Ducts_Area1 up to 0.2 kg/s). In ATA42: Procedures are composed by a set of test cases and test cases are completed by sentences divided into five kinds (Step, Check,  Trace, Log and Reminder). The authors have used  Natural Language Processing tools to provide statistics about verbs the most used for each kind of sentence. |
+|Benefits in using DSL| ATA21: focuses on airflow control systems of an airplane. ATA42:focuses on Integrated Modular Avionic systems. |
+|Drawbacks in using DSL| Not support all avionic system requirements. |
+|Trends in using DSL| Design a new DSTL dedicated to another ATA. |
+|Others comments about study| This study proposes a new approach for orchestration DSLs for avionic domain. |
 ---------------------------------------------
 #### AID - ARTICLE NAME (YEAR)
 |Data | Response|
