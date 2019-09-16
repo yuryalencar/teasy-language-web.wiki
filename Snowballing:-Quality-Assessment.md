@@ -54,6 +54,7 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 | A76 |Model Based Testing - From requirements to tests (2019).| Y | Y | Y | Y | 4.0 |
 | A77 |Web Application Model Generation through Reverse Engineering and UI Pattern Inferring.| Y | Y | Y | Y | 4.0 |
 | A78 |Orchestration of Domain-Specific Test Languages with a Behavior Driven Development approach.| Y | Y | Y | Y | 4.0 |
+| A79 |Pattern-Based Usability Testing.| Y | Y | Y | Y | 4.0 |
 
 ---------------------------------------
 
