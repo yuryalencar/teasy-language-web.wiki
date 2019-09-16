@@ -988,24 +988,24 @@ To Extract data of the studies was used data extraction form present in [[Data E
 |Trends in using DSL| Design a new DSTL dedicated to another ATA. |
 |Others comments about study| This study proposes a new approach for orchestration DSLs for avionic domain. |
 ---------------------------------------------
-#### AID - ARTICLE NAME (YEAR)
+#### A79 - Pattern-Based Usability Testing (2017)
 |Data | Response|
 | ---- | -------- |
-|Title of Study| . |
-|Authors| . |
-|Year of publication| . |
-|Study objective clearly stated?| . |
-|Are there enough data to assess the validity of the findings? If not, what are they missing?| . |
-|DSL Name| . |
-|Use or propose a DSL?| . |
-|DSL Features| . |
-|Which DSL focus domain?| . |
-|Technologies and Notations used in DSL development| . |
-|DSL type| . |
-|Technique/approach/method to ensure coverage of the system with test cases| . |
-|System Under Testing (SUT) data are represented in the models and how they are represented| . |
-|Benefits in using DSL| . |
-|Drawbacks in using DSL| . |
-|Trends in using DSL| . |
+|Title of Study| Pattern-Based Usability Testing (2017). |
+|Authors| Fernando Dias, Ana C. R. Paiva. |
+|Year of publication| 2017. |
+|Study objective clearly stated?| Yes. |
+|Are there enough data to assess the validity of the findings? If not, what are they missing?| All data are presented. |
+|DSL Name| PARADIGM-DSL (This study propose a extension). |
+|Use or propose a DSL?| Use. |
+|DSL Features| Build models describing  testing goals. The test cases generated from  these models are then executed on a graphical  user interface to find failures. |
+|Which DSL focus domain?| Web Applications. |
+|Technologies and Notations used in DSL development| This data not is presented in this study. |
+|DSL type| Graphical. |
+|Technique/approach/method to ensure coverage of the system with test cases| Using the navigation tree: The navigation tree is build using Breadth-first search algorithm. |
+|System Under Testing (SUT) data are represented in the models and how they are represented| PARADIGM is a  graphical DSL with elements and connectors.  Besides structural elements to allow structuring models in different levels of abstraction,  there are elements called Test Patterns that define generic test strategies aiming to test common recurrent behavior on different GUIs. |
+|Benefits in using DSL| The test cases generated from  these models are then executed on a graphical  user interface to find failures. |
+|Drawbacks in using DSL| Not support return transitions and probably has errors into SPAs. |
+|Trends in using DSL| Include dynamic behavior of web applications. |
 |Others comments about study| . |
 ---------------------------------------------
