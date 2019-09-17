@@ -22,7 +22,7 @@ GENERATE TEST SEQUENCES: <Yes or No>
    MAXIMUM OF THE TEST SEQUENCES TO GENERATE: <Insert the value, default is all sequences>
 
 SYSTEM HAS ACTORS: <Yes or No>
-   ACTOR: <Insert the actor name>
+   ACTOR: <Insert the actor name> LOGIN: <Insert actor login> PASSWORD: <Insert actor password>
    <...>
 ```
 --------------------------------------
