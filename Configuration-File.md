@@ -7,7 +7,7 @@
 ```
                                 CONFIGURATION FILE
 
-ROOT PAGE IN SYSTEM: <Choose Page Name Defined>
+ROOT PAGE IN SYSTEM: <Choose Page Name Defined> // DECLARATION FILE
 
 THE GENERATION USE SPECIFIED FLOWS: <Yes or No> 
 THE GENERATION USE GENERATED FLOWS: <Yes or No> 
@@ -22,7 +22,7 @@ GENERATE TEST SEQUENCES: <Yes or No>
    MAXIMUM OF THE TEST SEQUENCES TO GENERATE: <Insert the value, default is all sequences>
 
 SYSTEM HAS ACTORS: <Yes or No>
-   ACTOR: <Insert the actor name> LOGIN: <Insert actor login> PASSWORD: <Insert actor password>
+   ACTOR: <Insert the actor name> LOGIN: <Insert actor login> PASSWORD: <Insert actor password> // ACTOR FILE
    <...>
 ```
 --------------------------------------
