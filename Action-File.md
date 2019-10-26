@@ -8,6 +8,8 @@
                                 ACTION FILE
 
 ACTION: <Insert Action Name>
+   ACTOR CAN EXECUTE ACTION: <Choose a actor by name>
+   <<...>>
    OBJECTIVE: <Insert Action Objective>
    NEXT VIEW AFTER ACTION: <Choose of the next View>
    VIEW ELEMENT TO VERIFY IN VALID FLOW: <Choose of the specific Element to verify / OPTIONAL> // VERIFIER ELEMENT FILE
