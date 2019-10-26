@@ -10,7 +10,7 @@
 BLOCK ACTION: <Insert Block Action Name>
    ACTION: <Choose Action to use in sequence> // ACTION FILE
    <<...>>
-      
+<<...>>
 ```
 --------------------------------------
 ## Example of use
