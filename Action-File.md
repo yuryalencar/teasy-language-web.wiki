@@ -15,6 +15,7 @@ ACTION: <Insert Action Name>
    DATA FOR ACTION: <Choose of the data for execute action> // DATA FOR ACTION FILE
    ELEMENT TO ACTIVE ACTION: <Choose of the active action element for init this action> // ACTIVE ACTION ELEMENT
    <<...>>
+<<...>>
 ```
 --------------------------------------
 ## Example of use
