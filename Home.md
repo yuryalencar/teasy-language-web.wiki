@@ -16,7 +16,7 @@ The Teasy language is intended to facilitate the process of creating, specifying
 
 ## How to use
 
-The language is composed of three types of files, where two of them are mandatory and one is optional. The following are all presented:
+The language is composed of the main three types of files, where two of them are mandatory and one is optional. The following are all presented:
 
 Declaration File: This file is Required, and contains the declaration of the system screens. This file consists of actions, assertions, and data that can be used in the elements of the pages. For more details go to:[[Declarations File]](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
 
