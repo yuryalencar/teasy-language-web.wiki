@@ -11,7 +11,7 @@ ACTION: <Insert Action Name>
    ACTOR CAN EXECUTE ACTION: <Choose an actor by name> // ACTION FILE
    <<...>>
    OBJECTIVE: <Insert Action Objective>
-   NEXT VIEW AFTER ACTION: <Choose of the next View>
+   NEXT PAGE AFTER ACTION: <Choose of the next View>
    VIEW ELEMENT TO VERIFY IN VALID FLOW: <Choose of the specific Element to verify / OPTIONAL> // VERIFIER ELEMENT FILE
    VIEW ELEMENT TO VERIFY IN INVALID FLOW: <Choose of the specific Element to verify / OPTIONAL> // VERIFIER ELEMENT FILE
    DATA FOR ACTION: <Choose of the data for execute action> // DATA FOR ACTION FILE
