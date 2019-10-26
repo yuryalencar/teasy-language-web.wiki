@@ -8,7 +8,7 @@
                                 ACTION FILE
 
 ACTION: <Insert Action Name>
-   ACTOR CAN EXECUTE ACTION: <Choose an actor by name> // ACTION FILE
+   ACTOR CAN EXECUTE ACTION: <Choose an actor by name> // ACTOR FILE
    <<...>>
    OBJECTIVE: <Insert Action Objective>
    NEXT PAGE AFTER ACTION: <Choose of the next View>
