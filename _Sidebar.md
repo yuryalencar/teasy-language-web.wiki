@@ -38,6 +38,7 @@ SUMMARY
    - [Block Action File](https://github.com/yuryalencar/Teasy/wiki/Block-Action-File)
    - [Data for Action File](https://github.com/yuryalencar/Teasy/wiki/Data-for-Action-File)
    - [Actor File](https://github.com/yuryalencar/Teasy/wiki/Actor-File)
+   - [Element to receive data](https://github.com/yuryalencar/Teasy/wiki/Element-to-Receive-Data)
    - [Flows File](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
 5. [How Modeling Your Application](https://github.com/yuryalencar/Teasy/wiki/How-Modeling-Your-Application)
 5. [Test Project Architecture](https://github.com/yuryalencar/Teasy/wiki/Test-Project-Architecture)
