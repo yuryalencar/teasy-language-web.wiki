@@ -16,7 +16,6 @@ ACTION: <Insert Action Name>
    VIEW ELEMENT TO VERIFY IN INVALID FLOW: <Choose of the specific Element to verify / OPTIONAL> // VERIFIER ELEMENT FILE
    DATA FOR ACTION: <Choose of the data for execute action> // DATA FOR ACTION FILE
    ELEMENT TO ACTIVE ACTION: <Choose of the active action element for init this action> // ACTIVE ACTION ELEMENT
-   <<...>>
 <<...>>
 ```
 --------------------------------------
