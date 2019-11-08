@@ -7,7 +7,7 @@
 ```
                                 ACTOR FILE
 
-ACTION: <Insert Actor Name>
+ACTOR: <Insert Actor Name>
    USERNAME: <Insert Actor Username>
    PASSWORD: <Insert Actor Password>
 <<...>>
