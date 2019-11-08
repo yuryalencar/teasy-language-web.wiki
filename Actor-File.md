@@ -5,12 +5,11 @@
 --------------------------------------
 ## Syntax
 ```
-                                ACTOR FILE
-
-ACTOR: <Insert Actor Name>
-   USERNAME: <Insert Actor Username>
-   PASSWORD: <Insert Actor Password>
-<<...>>
+ACTORS:
+   ACTOR: <Insert Actor Name>
+      USERNAME: <Insert Actor Username>
+      PASSWORD: <Insert Actor Password>
+   <<...>>
 ```
 --------------------------------------
 ## Example of use
