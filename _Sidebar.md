@@ -23,8 +23,6 @@ SUMMARY
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/Teasy/wiki/Data-Extraction)
-     - Data Analysis
-        - [Reporting](https://github.com/yuryalencar/Teasy/wiki/Reporting)
    - [Snowballing](https://github.com/yuryalencar/Teasy/wiki/Snowballing)
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
