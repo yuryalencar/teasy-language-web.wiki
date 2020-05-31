@@ -27,6 +27,7 @@ SUMMARY
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Data-Extraction)
+   - [Data Analysis](https://github.com/yuryalencar/Teasy/wiki/Data-Analysis-(SMS-and-Snowballing))
 4. [Language Definition](https://github.com/yuryalencar/Teasy/wiki/Language-Definition)
    - [Configuration File](https://github.com/yuryalencar/Teasy/wiki/Configuration-File)
    - [Declarations File](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
