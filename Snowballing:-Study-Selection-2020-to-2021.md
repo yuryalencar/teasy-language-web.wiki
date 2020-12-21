@@ -12,4 +12,4 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A81 | RTCM: a natural language based, automated, and practical test case generation framework. | Tao Yue, Shaukat Ali and Man Zhang. | 2015 | A78 |
 | A82 | A Tailored Domain Analysis Method for the Development of System-Specific Testing DSLs Enabling Their Smooth Introduction in Automotive Practice. | Katharina Juhnke, Matthias Tichy. | 2019 | A04 |
 | A83 | Implementation of the simple domain-specific language for system testing in V-Model development lifecycle. | Katharina Juhnke, Matthias Tichy. | 2020 | A05 |
-| A83 | Implementation of the simple domain-specific language for system testing in V-Model development lifecycle. | Katharina Juhnke, Matthias Tichy. | 2020 | A05 |
+| A84 | Advantageous Usage of Textual Domain-Specific Languages for Scenario-Driven Development of Automated Driving Functions. | Christoph Sippl, Florian Bock, Christoph Lauer, Aaron Heinz, Thomas Neumayer and Reinhard German. | 2019 | A13 |
