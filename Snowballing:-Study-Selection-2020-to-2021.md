@@ -11,5 +11,5 @@ For select the studies was used the strategy search present in [[Strategy Search
 | A80 | Towards Deploying Model-Based Testing with a Domain-Specific Modeling Approach. | M. Katara, A. Kervinen, M. Maunumaa, T. Paakkonen, M. Satama. | 2006 | A79 |
 | A81 | RTCM: a natural language based, automated, and practical test case generation framework. | Tao Yue, Shaukat Ali and Man Zhang. | 2015 | A78 |
 | A82 | A Tailored Domain Analysis Method for the Development of System-Specific Testing DSLs Enabling Their Smooth Introduction in Automotive Practice. | Katharina Juhnke, Matthias Tichy. | 2019 | A04 |
-| A82 | A Tailored Domain Analysis Method for the Development of System-Specific Testing DSLs Enabling Their Smooth Introduction in Automotive Practice. | Katharina Juhnke, Matthias Tichy. | 2019 | A04 |
-
+| A83 | Implementation of the simple domain-specific language for system testing in V-Model development lifecycle. | Katharina Juhnke, Matthias Tichy. | 2020 | A05 |
+| A83 | Implementation of the simple domain-specific language for system testing in V-Model development lifecycle. | Katharina Juhnke, Matthias Tichy. | 2020 | A05 |
