@@ -3,7 +3,7 @@
 For select the studies was used the strategy search present in [[Strategy Search SMS]](https://github.com/yuryalencar/Teasy/wiki/Protocol#search-strategy), and Inclusion or Exclusion Criteria are used criteria presents in [[Selection Criteria SMS]](https://github.com/yuryalencar/Teasy/wiki/Protocol#selection-criteria).
 
 --------------------------------------------------------------
-#### Included in Backwards
+#### Included in Forwards (SMS)
 | ID | Title | Authors | Year | Cited By |
 | -- | ----- | ------- | ---- | -------------- |
 | A78 | Model-Based Testing in Agile Projects: An Approach Based on Domain-Specific Languages. | Aline Zanin, Avelino Fracisco Zorzo, and Henry Cabral Nunes. | 2020 | A03 |
