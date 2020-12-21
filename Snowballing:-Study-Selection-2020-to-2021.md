@@ -6,4 +6,7 @@ For select the studies was used the strategy search present in [[Strategy Search
 #### Included in Backwards
 | ID | Title | Authors | Year | Cited By |
 | -- | ----- | ------- | ---- | -------------- |
-| A78 | Example Title. | Example Author. | YEAR | EXTERNAL ID |
+| A78 | Model-Based Testing in Agile Projects: An Approach Based on Domain-Specific Languages. | Aline Zanin, Avelino Fracisco Zorzo, and Henry Cabral Nunes. | 2020 | A03 |
+| A79 | Making Model-Based Testing More Agile: A Use Case Driven Approach. | Mika Katara and Antti Kervinen. | 2006 | A78 |
+| A80 | Towards Deploying Model-Based Testing with a Domain-Specific Modeling Approach. | M. Katara, A. Kervinen, M. Maunumaa, T. Paakkonen, M. Satama. | 2006 | A79 |
+| A81 | RTCM: a natural language based, automated, and practical test case generation framework. | Tao Yue, Shaukat Ali and Man Zhang. | 2015 | A78 |
