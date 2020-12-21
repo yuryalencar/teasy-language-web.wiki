@@ -12,6 +12,6 @@ Activity  | Period | Status|
 |Teasy Implementation| 21/03/2020 - 19/07/2020| Finalized |
 |Teasy Generator| 19/07/2020 - 17/10/2020| Finalized |
 |Planning Teasy Validation| 18/10/2020 - 18/12/2020| Finalized |
-|Teasy Validation| 19/12/2020 - 29/01/2021 (Estimated)| In Progress |
-|Snowballing To Update Study| 23/09/2018 - 22/12/2020 (Estimated) | In Progress |
+|Teasy Validation| 19/12/2020 - 09/01/2021 (Estimated)| In Progress |
+|Snowballing To Update Study| 23/09/2018 - 31/12/2020 (Estimated) | In Progress |
 |Teasy Report| 10/01/2021 - 10/02/2021 (Estimated)| @TODO |
