@@ -13,7 +13,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Use or propose a DSL? | Propose. |
 | DSL Features | Scripts Generation, Sequence generation |
 | Which DSL focus domain? | Web Applications. |
-| Technologies and Notations used in DSL development | #TODO. |
+| Technologies and Notations used in DSL development | Java. |
 | DSL type | Textual. |
 | Technique/approach/method to ensure coverage of the system with test cases | Use of the Depth-First Search algorithm (DFS). |
 | System Under Testing (SUT) data are represented in the models and how they are represented | This language is an extension of the Gherkin language. SUT data is entered equally using Gherkin with minor differences. |
