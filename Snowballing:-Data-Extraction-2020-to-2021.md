@@ -43,7 +43,28 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | Link requirements with automation tests. |
 | Others comments about study | Is an DSL without scripts generation |
 ---------------------------------------------
-#### A78 - #TODO (2016)
+#### A80 - Advantageous Usage of Textual Domain-Specific Languages for Scenario-Driven Development of Automated Driving Functions (2019)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Advantageous Usage of Textual Domain-Specific Languages for Scenario-Driven Development of Automated Driving Functions. |
+| Authors | Christoph Sippl, Florian Bock, Christoph Lauer, Aaron Heinz, Thomas Neumayer, and Reinhard German. |
+| Year of publication | 2019. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Evaluation is not most detailed. |
+| DSL Name | Not is presented. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Describe test scenarios, export o OpenXML to OpenDrive. (Transpiled language)  |
+| Which DSL focus domain? | Automotive Applications. |
+| Technologies and Notations used in DSL development | Jetbrains MPS. |
+| DSL type | Projecional/ Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | Not contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Using specific keywords. |
+| Benefits in using DSL | Not is Ambiguos, facilitate test description evolution. |
+| Drawbacks in using DSL | Require most evaluation. |
+| Trends in using DSL | Make an evaluation. |
+| Others comments about study | Is an extension of the OpenSCENARIO. |
+---------------------------------------------
+#### AXX - #TODO (XXXX)
 | Data | Response |
 | ---- | -------- |
 | Title of Study | #TODO. |
