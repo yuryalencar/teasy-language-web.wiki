@@ -5,7 +5,7 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Data | Response |
 | ---- | -------- |
 | Title of Study | Model-Based Testing in Agile Projects: An Approach Based on Domain-Specific Languages. |
-| Authors | Aline Zanin, Avelino Fracisco Zorzo, and Henry Cabral Nunes.. |
+| Authors | Aline Zanin, Avelino Fracisco Zorzo, and Henry Cabral Nunes. |
 | Year of publication | 2020. |
 | Study objective clearly stated? | Yes. |
 | Are there enough data to assess the validity of the findings? If not, what are they missing? | Not contains an evaluation better how Study of Case, Proof of concept, experiment or quasi-experiment, only contains Focus Group and Survey. |
@@ -22,7 +22,27 @@ To Extract data of the studies was used data extraction form present in [[Data E
 | Trends in using DSL | A DSL usability assessment. |
 | Others comments about study | This DSL requires a better evaluation. |
 ---------------------------------------------
-
+#### A78 - Implementation of the simple domain-specific language for system testing in V-Model development lifecycle (2020)
+| Data | Response |
+| ---- | -------- |
+| Title of Study | Implementation of the simple domain-specific language for system testing in V-Model development lifecycle. |
+| Authors | Katharina Juhnke, Matthias Tichy. |
+| Year of publication | 2020. |
+| Study objective clearly stated? | Yes. |
+| Are there enough data to assess the validity of the findings? If not, what are they missing? | Not contains evaluation. |
+| DSL Name | Not Specified. |
+| Use or propose a DSL? | Propose. |
+| DSL Features | Speficied test cases, link with requirements (without validation), report test cases results in JUnit XML. |
+| Which DSL focus domain? | All domains because this DSL not contains executable scripts. |
+| Technologies and Notations used in DSL development | XML. |
+| DSL type | Textual. |
+| Technique/approach/method to ensure coverage of the system with test cases | Not contains. |
+| System Under Testing (SUT) data are represented in the models and how they are represented | Using specifics tags in XML. |
+| Benefits in using DSL | Eliminates miscommunications between testers and requirement engineers making the testing closer to the requirement engineers. |
+| Drawbacks in using DSL | Not contains validation in link with test case and requirement id. |
+| Trends in using DSL | Link requirements with automation tests. |
+| Others comments about study | Is an DSL without scripts generation |
+---------------------------------------------
 #### A78 - #TODO (2016)
 | Data | Response |
 | ---- | -------- |
