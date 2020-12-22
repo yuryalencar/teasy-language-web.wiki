@@ -7,4 +7,4 @@ To qualify the studies was used quality criteria and responses present in [[Qual
 
 | ID | Title | QA01 | QA02 | QA03 | QA04 | TOTAL |
 | -- | ----- | ---- | ---- | ---- | ---- | ----- |
-| A78 |Example Title.| Y | P | Y | P | 3.0 |
+| A78 |Model-Based Testing in Agile Projects: An Approach Based on Domain-Specific Languages.| Y | Y | Y | Y | 4.0 |
