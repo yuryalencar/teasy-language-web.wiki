@@ -23,5 +23,5 @@ _Ps.: For more articles details view in SMS branch._
 | IEEE Digital Library | 642 |
 | Science Direct | 308 |
 | Scopus | 46 |
-| Springer Link | 957 |
+| Springer Link | 638 |
 | EI Compendex | 31 |
