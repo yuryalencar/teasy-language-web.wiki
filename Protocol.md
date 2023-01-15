@@ -56,3 +56,5 @@ This Systematic Mapping is intended to map the DSLs to software functional tests
 | ------------- | ------------- |
 | EC01 | Articles written in languages ​other than English. |
 | EC02 | The study does not present a DSL for software functional tests or the use of one. |
+
+ps.: In the 2023 version, we insert a new exclusion criteria EC03: Previously reviewed article
