@@ -1,7 +1,5 @@
 SUMMARY
-1. [Home](https://github.com/yuryalencar/Teasy/wiki#todo)
-2. [Roadmap](https://github.com/yuryalencar/Teasy/wiki/Roadmap)
-3. [Theoretical Reference](https://github.com/yuryalencar/Teasy/wiki/Theoretical-Reference)
+1. [Theoretical Reference](https://github.com/yuryalencar/Teasy/wiki/Theoretical-Reference)
    - [Systematic Mapping Study 2018/2023](https://github.com/yuryalencar/Teasy/wiki/Systematic-Mapping-Study)
      - Planning
         - [Protocol](https://github.com/yuryalencar/Teasy/wiki/Protocol)
