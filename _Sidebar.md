@@ -1,5 +1,5 @@
 SUMMARY
-1. [Home **REQUIRE UPDATE**](https://github.com/yuryalencar/Teasy/wiki#todo)
+1. [Home](https://github.com/yuryalencar/Teasy/wiki#todo)
 2. [Roadmap](https://github.com/yuryalencar/Teasy/wiki/Roadmap)
 3. [Theoretical Reference](https://github.com/yuryalencar/Teasy/wiki/Theoretical-Reference)
    - [Systematic Mapping Study 2018/2023](https://github.com/yuryalencar/Teasy/wiki/Systematic-Mapping-Study)
@@ -27,24 +27,6 @@ SUMMARY
         - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection)
         - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment)
         - [Data Extraction](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Data-Extraction)
-   - [Snowballing 2020-2021](https://github.com/yuryalencar/Teasy/wiki/Snowballing-2020-to-2021)
-        - [Study Selection](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Study-Selection-2020-to-2021)
-        - [Quality Assessment](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Quality-Assessment-2020-to-2021)
-        - [Data Extraction](https://github.com/yuryalencar/Teasy/wiki/Snowballing:-Data-Extraction-2020-to-2021)
-   - [Data Analysis **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Data-Analysis-(SMS-and-Snowballing))
-4. [Language Definition **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Language-Definition)
-   - [Configuration File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Configuration-File)
-   - [Declarations File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Declarations-File)
-   - [Verifier Element File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Verifier-Element-File)
-   - [Action File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Action-File)
-   - [Active Action Element File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Active-Action-Element-File)
-   - [Block Action File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Block-Action-File)
-   - [Data for Action File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Data-for-Action-File)
-   - [Actor File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Actor-File)
-   - [Element to receive data **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Element-to-Receive-Data)
-   - [Flows File **DEPRECATED**](https://github.com/yuryalencar/Teasy/wiki/Flows-File)
-5. [How Modeling Your Application **TODO**](https://github.com/yuryalencar/Teasy/wiki/How-Modeling-Your-Application)
-5. [Test Project Architecture **TODO**](https://github.com/yuryalencar/Teasy/wiki/Test-Project-Architecture)
 
 Contacts:
 * Yury Alencar: _yuryalencar19@gmail.com_
