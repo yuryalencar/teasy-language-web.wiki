@@ -108,5 +108,106 @@ S55 - Pattern-based gui testing: Bridging the gap between design and quality ass
 
 S56 - Test patterns for android mobile applications. (https://dl.acm.org/doi/10.1145/2855321.2855354)
 
-S57 - 
+S57 - Appflow: using machine learning to synthesize robust, reusable ui tests. (https://dl.acm.org/doi/10.1145/3236024.3236055)
 
+S58 - Model refactoring within a sequencer. (https://dl.acm.org/doi/10.5555/2230596.2230613)
+
+S59 - Pbgt tool: an integrated modeling and testing environment for pattern-based gui testing. (https://dl.acm.org/doi/10.1145/2642937.2648618)
+
+S60 - Multidimensional test coverage analysis: Paradigm-cov tool. (https://link.springer.com/article/10.1007/s10586-017-0728-4)
+
+S61 - Pattern-based usability testing. (https://ieeexplore.ieee.org/document/7899082)
+
+S62 - Guicop: Approach and toolset for specification-based gui testing. (https://onlinelibrary.wiley.com/doi/abs/10.1002/stvr.1642)
+
+S63 - Towards a test specification language for information systems: Focus on data entity and state machine tests. (https://dl.acm.org/doi/10.5220/0006608002130224)
+
+S64 - A test specification language for information systems based on data entities, use cases and state machines. (https://link.springer.com/chapter/10.1007/978-3-030-11030-7_20?fromPaywallRec=false)
+
+S65 - Towards a pattern language for model-based gui testing. (https://dl.acm.org/doi/10.1145/2721956.2721972)
+
+S66 - Automated test case generation from high-level logic requirements using model transformation techniques. (https://ieeexplore.ieee.org/document/8101621)
+
+S67 - A domain specific test language for systems integration. (https://dl.acm.org/doi/10.1145/2962695.2962711)
+
+S68 - From use case maps to executable test procedures: a scenario-based approach. (https://dl.acm.org/doi/10.1007/s10270-017-0620-y)
+
+S69 - Testing and gherkin in agile projects. (https://www.semanticscholar.org/paper/Testing-and-Gherkin-in-agile-projects-H%C3%A4rlin/3c798735f640c8e62422e935c809dd494071b038)
+
+S70 - A behavior-driven approach for specifying and testing user requirements in interactive systems. (https://www.researchgate.net/publication/328450669_A_Behavior-Driven_Approach_for_Specifying_and_Testing_User_Requirements_in_Interactive_Systems)
+
+S71 - A comparative study of gui testing approaches. (https://repositorio-aberto.up.pt/handle/10216/85357?locale=pt)
+
+S72 - Reverse engineering of interaction patterns. (https://repositorio-aberto.up.pt/bitstream/10216/75097/2/31393.pdf)
+
+S73 - Pattern based usability testing. (https://repositorio-aberto.up.pt/handle/10216/114092)
+
+S74 - Test coverage analysis. (https://repositorio-aberto.up.pt/handle/10216/68496)
+
+S75 - Model based testing-from requirements to tests. (https://repositorio-aberto.up.pt/bitstream/10216/106157/2/203488.pdf)
+
+S76 - Model based testing-from requirements to tests. (https://repositorio-aberto.up.pt/bitstream/10216/119129/2/317167.pdf)
+
+S77 - Web application model generation through reverse engineering and ui pattern inferring. (https://ieeexplore.ieee.org/document/6984098)
+
+S78 - Orchestration of domain specific test languages with a behavior driven development approach. (https://ieeexplore.ieee.org/document/8428788)
+
+S79 - Tiddle: A trace description language for generating concurrent benchmarks to test dynamic analyses. (https://dl.acm.org/doi/abs/10.1145/2134243.2134248)
+
+S80 - Towards a behavior-oriented specification and testing language for multimodal applications. (https://dl.acm.org/doi/10.1145/2607023.2610278)
+
+S81 - A model-based approach to test automation for context-aware mobile applications. (https://dl.acm.org/doi/abs/10.1145/2554850.2554942)
+
+S82 - Online model-based testing under uncertainty. (https://www.researchgate.net/publication/329069638_Online_Model-Based_Testing_under_Uncertainty)
+
+S83 - Enhancing acceptance test-driven development with model-based test generation. (https://ieeexplore.ieee.org/document/8859410)
+
+S84 - Spl-at gherkin: A gherkin extension for feature oriented testing of software product lines. (https://ieeexplore.ieee.org/document/8754465)
+
+S85 - Scenario-based systems engineering: An approach towards automated driving function development. (https://ieeexplore.ieee.org/document/8836763)
+
+S86 - The behavior driven development applied to the software quality test. (https://ieeexplore.ieee.org/document/8760965)
+
+S87 - Graph-based and scenario-driven microservice analysis, retrieval, and testing. (https://dl.acm.org/doi/10.1016/j.future.2019.05.048)
+
+S88 - Ensuring the consistency between user requirements and graphical user interfaces: A behavior-based automated approach. (https://link.springer.com/chapter/10.1007/978-3-030-24289-3_46)
+
+S89 - Generating test data for blackbox testing from uml-based web engineering content and presentation models. (https://link.springer.com/chapter/10.1007/978-3-030-30149-1_17)
+
+S100 - Hyppotest: Hypothesis testing toolkit for uncertain service-based web applications. (https://www.researchgate.net/publication/337441145_HYPpOTesT_Hypothesis_Testing_Toolkit_for_Uncertain_Service-Based_Web_Applications)
+
+S101 - Ensuring the consistency between user requirements and gui prototypes: A behavior-based automated approach. (https://link.springer.com/chapter/10.1007/978-3-030-29381-9_39)
+
+S102 - Ensuring the consistency between user requirements and task models: A behavior-based automated approach. (https://dl.acm.org/doi/10.1145/3394979)
+
+S103 - Data quality model-based testing of information systems: the use-case of e-scooters. (https://ieeexplore.ieee.org/document/9340228)
+
+S104 - Model-based testing in agile projects: An approach based on domain-specific languages. (https://cibse2020.ppgia.pucpr.br/images/artigos/15/S15_P2.pdf)
+
+S105 - Profipy: Programmable software fault injection as-a-service. (https://ieeexplore.ieee.org/document/9153386)
+
+S106 - Using tdl for standardised test purpose definitions. (https://ieeexplore.ieee.org/document/9282667)
+
+S107 - Behavior-driven re-engineering for testing the cloud. (https://ieeexplore.ieee.org/document/9143910)
+
+S108 - Efficient test case generation from product and process model properties and preconditions. (https://ieeexplore.ieee.org/document/9212003)
+
+S109 - Domain-specific scenarios for refinement-based methods. (https://www.researchgate.net/publication/336586732_Domain-Specific_Scenarios_for_Refinement-Based_Methods)
+
+S110 - Nlp-assisted web element identification toward script-free testing. (https://ieeexplore.ieee.org/document/9609160)
+
+S111 - Automated regression tests: a no-code approach for bpmn-based process-driven applications. (https://ieeexplore.ieee.org/document/9626192)
+
+S112 - Advanced testing and debugging support for reactive executable dsls. (https://www.researchgate.net/publication/362322476_Advanced_Testing_and_Debugging_Support_for_Reactive_Executable_DSLs)
+
+S113 - Automatic test amplification for executable models. (https://dl.acm.org/doi/10.1145/3550355.3552451)
+
+S114 - Scafi: A scala dsl and toolkit for aggregate programming. (https://www.sciencedirect.com/science/article/pii/S2352711022001662)
+
+S115 - Development of a self-diagnostic system integrated into a cyber-physical system. (https://repositorium.sdum.uminho.pt/handle/1822/80707)
+
+S116 - Test case auto-generation for web applications: A model-based approach. (https://ieeexplore.ieee.org/document/9932797)
+
+S117 - Approach to generating functional test cases from bpmn process diagrams. (https://ieeexplore.ieee.org/document/9920124)
+
+S118 - Web element identification by combining nlp and heuristic search for web testing. (https://ieeexplore.ieee.org/document/9825814)
